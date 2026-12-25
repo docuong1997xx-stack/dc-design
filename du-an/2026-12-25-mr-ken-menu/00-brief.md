@@ -35,3 +35,7 @@ Nguyên văn: "Lấy nội dung anh mới gỡ sang đổi nội dung cũ." / "N
 Nguyên văn: "Tạo ly bự. Chữ nhỏ lại." / "Tạo ly nước." / "Tạo ly nước càng lớn càng tốt."
 - Mỗi món một ô, ly cao gần hết ô (khoảng 8 cm khi in), chữ và giá nhỏ bên phải. Nội dung và giá giữ nguyên 34 món.
 - 17 món nước ép: hình ghép, dùng ly nước trong ảnh chủ gửi, đổi màu theo món và ghép trái cây từ ảnh của chủ. Không phải ảnh chụp món thật.
+
+## Chỉnh: trừ mép 3 cm
+Nguyên văn: "Nên bỏ từ ngoài vô cho anh 3 3 cm." / "Trừ mép 3 cm."
+- Nền cam vẫn đủ 70 x 100 cm. Mọi chữ, ảnh, ô món cách mép 3 cm cả bốn cạnh. Đo trên bản xuất: trái 30,3; phải 30,3; trên 30,0; dưới 30,3 mm.
