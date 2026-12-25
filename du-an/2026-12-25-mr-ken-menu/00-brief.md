@@ -25,3 +25,8 @@ Nguyên văn: "ĐỔI NỘI DUNG NÀY QUA CHO A" (kèm ảnh menu MR.KEN 34 món
 - Đã sửa lỗi chữ của ảnh gốc: Pomergranate thành Pomegranate, chữ thừa sau Cantaloupe Juice, tiếng Nga bị lỗi font (Смузи, Сок), "драконьего".
 - Tên Anh và Nga của 3 món thêm do đội dịch. [CẦN KHÁCH XÁC NHẬN]
 - Ảnh món cắt từ ảnh nhỏ 611 x 700 điểm, phần nước ép còn mờ. [CẦN KHÁCH CUNG CẤP: ảnh gốc]
+
+## Bản hiện tại: đúng 34 món theo ảnh mới
+Nguyên văn: "Lấy nội dung anh mới gỡ sang đổi nội dung cũ." / "Nội dung cũ bỏ."
+- Quản lý hiểu là: chỉ dùng nội dung trong ảnh mới, bỏ cả 3 món thêm ở phần trên (sinh tố dừa, dứa mix chanh dây bên sinh tố mix, nước ép xoài). Bản 37 món còn trong lịch sử kho, commit 01ebb8d.
+- "Dứa mix chanh dây" chỉ còn ở NƯỚC ÉP MIX, đúng như ảnh.
