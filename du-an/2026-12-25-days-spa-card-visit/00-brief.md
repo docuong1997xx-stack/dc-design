@@ -22,3 +22,9 @@
 Nguyên văn: "Chọn mẫu 2 của Dice Bar." / "Của Dice Bar. Card V-Ship." (nói bằng giọng, hiểu là card visit Days Spa).
 - Chốt mẫu 2: xanh ngọc, chữ vàng. Đã soát lại nội dung hai mặt so với ảnh gốc: đúng.
 - Chưa gửi in. Còn chờ: khổ card 90 x 54 mm hay dài hơn như card trong ảnh; số lượng và loại giấy; hiệu ứng vàng in thường hay ép kim.
+
+## Mẫu 2 thêm tiếng Nga và Trung (bản riêng)
+Nguyên văn: "Thêm tiếng nga và trung". Chủ không nói rõ menu hay card; làm cả hai.
+- Dịch dòng khẩu hiệu và dòng dịch vụ sang Nga và Trung giản thể, do đội dịch. [CẦN KHÁCH XÁC NHẬN]
+- Mặt sau: hình cô gái thu nhỏ lại, biểu tượng nhắn tin chuyển sang phải để đủ chỗ. Số điện thoại vẫn lớn nhất.
+- Mẫu 2 bản tiếng Anh vẫn giữ.

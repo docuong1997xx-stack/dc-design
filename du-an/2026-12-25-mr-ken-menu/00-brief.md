@@ -53,3 +53,8 @@ Nguyên văn: "Bỏ tiếng Việt thêm tiếng Hàn." / "Chỉnh lại những
 - Ô món đổi từ trắng kem sang trắng để ảnh liền nền. Font tiếng Hàn: Jua.
 - Bản tiếng Việt 38 món còn trong lịch sử kho, commit 54252ba.
 - Đã kiểm trên file xuất: 38 món, 38 giá, không còn chữ Việt, lề 30 mm bốn cạnh, PDF 1 trang 700 x 1000 mm. Chưa mở thử trong CorelDRAW, chưa in thử.
+
+## Thêm tiếng Trung (bản riêng, 4 thứ tiếng)
+Nguyên văn: "Thêm tiếng nga và trung". Chủ không nói rõ menu hay card; làm cả hai. Menu đã có tiếng Nga nên chỉ thêm tiếng Trung giản thể.
+- File có chữ HAN-TRUNG-ANH-NGA trong tên. Bản 3 thứ tiếng vẫn giữ.
+- 38 món, giá không đổi. Tên tiếng Trung do đội dịch. [CẦN KHÁCH XÁC NHẬN]. Font: Noto Sans SC.
