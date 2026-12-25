@@ -2,6 +2,8 @@
 
 Lưu ý: chủ có gửi card "San Spa" cùng số điện thoại. Tên trên biển đang ghi Ken Spa theo brief, [CẦN KHÁCH XÁC NHẬN: tên là Ken Spa hay San Spa] trước khi làm tiếp.
 
+**Cập nhật: nền cả 5 mẫu là alu EV2019, chữ trắng FS425, tên là KEN SPA. Bảng màu nền bên dưới là bản cũ, xem `00-brief.md`.**
+
 File SVG và PDF vẽ tỷ lệ 1:10, khổ 500 x 60 mm. Số đo dưới đây là mm ngoài đời.
 
 ## Chủ đã chốt

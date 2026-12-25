@@ -65,3 +65,9 @@ Mẫu 3 bỏ xanh rêu, mẫu 5 bỏ đỏ đô: chưa tìm thấy mã alu cho h
 - File mới ở `thiet-ke/do-do/`. Các file cũ trong `thiet-ke/` là màu cũ, không dùng.
 - [CẦN KHÁCH XÁC NHẬN: chữ KEN SPA trắng như ảnh hay mica vàng như dặn lúc đầu]
 - [CẦN XƯỞNG XÁC NHẬN: chưa tìm thấy mã alu đỏ đô trong dòng EV20; EV2010 là đỏ tươi]
+
+## Chốt màu nền: alu EV2019 (thay phần đỏ đô ở trên)
+- Chủ gửi ảnh tấm mẫu alu ghi mã EV2019, nguyên văn: "Màu nền alu ken spa".
+- Cả 5 mẫu dùng nền EV2019. Màu trên bản vẽ #8F2C4A đo từ ảnh chụp trong tối, chỉ để xem; khi làm lấy theo mã EV2019.
+- File ở `thiet-ke/nen-alu-EV2019/`, thay thư mục `do-do`. Chữ mica FS425 trắng, viền EV2003 hoặc EV2005 giữ như cũ.
+- [CẦN KHÁCH XÁC NHẬN: chọn mẫu nào; chữ KEN SPA trắng hay vàng]
