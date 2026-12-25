@@ -32,3 +32,4 @@ Mặt sau
 ## Lưu ý
 Số 0902277515 trùng với số trên biển "Ken Spa". [CẦN KHÁCH XÁC NHẬN: tên trên biển là Ken Spa hay San Spa]
 - Chủ muốn xem bản thử trước, nguyên văn: "Ra thiết kế thử tiền giùm mình." (hiểu là "thử trước giùm")
+- Chủ yêu cầu bản 2, nguyên văn: "Anh muốn những chữ nào có thể lớn là tạo cho lớn nhất để có dễ thấy, khách có dễ thấy." Đã xếp lại cả 5 mẫu: chữ lớn, hình thu nhỏ.
