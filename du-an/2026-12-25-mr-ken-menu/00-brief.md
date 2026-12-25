@@ -30,3 +30,8 @@ Nguyên văn: "ĐỔI NỘI DUNG NÀY QUA CHO A" (kèm ảnh menu MR.KEN 34 món
 Nguyên văn: "Lấy nội dung anh mới gỡ sang đổi nội dung cũ." / "Nội dung cũ bỏ."
 - Quản lý hiểu là: chỉ dùng nội dung trong ảnh mới, bỏ cả 3 món thêm ở phần trên (sinh tố dừa, dứa mix chanh dây bên sinh tố mix, nước ép xoài). Bản 37 món còn trong lịch sử kho, commit 01ebb8d.
 - "Dứa mix chanh dây" chỉ còn ở NƯỚC ÉP MIX, đúng như ảnh.
+
+## Chỉnh: ly lớn, chữ nhỏ
+Nguyên văn: "Tạo ly bự. Chữ nhỏ lại." / "Tạo ly nước." / "Tạo ly nước càng lớn càng tốt."
+- Mỗi món một ô, ly cao gần hết ô (khoảng 8 cm khi in), chữ và giá nhỏ bên phải. Nội dung và giá giữ nguyên 34 món.
+- 17 món nước ép: hình ghép, dùng ly nước trong ảnh chủ gửi, đổi màu theo món và ghép trái cây từ ảnh của chủ. Không phải ảnh chụp món thật.
