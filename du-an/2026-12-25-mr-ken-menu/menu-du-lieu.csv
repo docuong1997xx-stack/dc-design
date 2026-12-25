@@ -6,6 +6,8 @@ SINH TỐ,SINH TỐ SAPÔ CHÊ,Sapodilla Smoothie,Смузи из саподил
 SINH TỐ,SINH TỐ CHANH DÂY,Passion Fruit Smoothie,Смузи из маракуйи,30.000,
 SINH TỐ,SINH TỐ CAM,Orange Smoothie,Апельсиновый смузи,30.000,
 SINH TỐ,SINH TỐ KHÓM,Pineapple Smoothie,Ананасовый смузи,30.000,
+SINH TỐ,SINH TỐ DỪA,Coconut Smoothie,Кокосовый смузи,35.000,Món chủ dặn thêm
+SINH TỐ,SINH TỐ ĐU ĐỦ,Papaya Smoothie,Смузи из папайи,35.000,Món chủ dặn thêm
 SINH TỐ,SINH TỐ BƠ,Avocado Smoothie,Смузи из авокадо,35.000,
 SINH TỐ,SINH TỐ MÃNG CẦU,Soursop Smoothie,Смузи из гуанабаны,35.000,
 SINH TỐ,SINH TỐ DÂU,Strawberry Smoothie,Клубничный смузи,40.000,
@@ -16,12 +18,14 @@ NƯỚC ÉP,CÀ RỐT ÉP,Carrot Juice,Морковный сок,30.000,
 NƯỚC ÉP,CHANH DÂY ÉP,Passion Fruit Juice,Сок из маракуйи,30.000,
 NƯỚC ÉP,ỔI ÉP,Guava Juice,Сок из гуавы,30.000,
 NƯỚC ÉP,DỨA ÉP,Pineapple Juice,Ананасовый сок,30.000,
+NƯỚC ÉP,XOÀI ÉP,Mango Juice,Манговый сок,30.000,Món chủ dặn thêm
 NƯỚC ÉP,TÁO ÉP,Apple Juice,Яблочный сок,35.000,
 NƯỚC ÉP,LỰU ÉP,Pomegranate Juice,Гранатовый сок,35.000,
 NƯỚC ÉP,DƯA LƯỚI ÉP,Cantaloupe Juice,Сок из дыни,35.000,
 SINH TỐ MIX,Xoài mix chanh dây,Mango & Passion Fruit Smoothie,Смузи манго и маракуйя,35.000,
 SINH TỐ MIX,Xoài mix khóm,Mango & Pineapple Smoothie,Смузи манго и ананас,35.000,
 SINH TỐ MIX,Xoài mix chuối,Mango & Banana Smoothie,Смузи манго и банан,35.000,
+SINH TỐ MIX,Khóm mix chanh dây,Pineapple & Passion Fruit Smoothie,Смузи ананас и маракуйя,35.000,Món chủ dặn thêm
 SINH TỐ MIX,Xoài mix mãng cầu,Mango & Soursop Smoothie,Смузи манго и гуанабана,40.000,
 SINH TỐ MIX,Xoài mix bơ,Mango & Avocado Smoothie,Смузи манго и авокадо,40.000,
 SINH TỐ MIX,Xoài mix dâu,Mango & Strawberry Smoothie,Смузи манго и клубника,40.000,

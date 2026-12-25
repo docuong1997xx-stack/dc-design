@@ -39,3 +39,9 @@ Nguyên văn: "Tạo ly bự. Chữ nhỏ lại." / "Tạo ly nước." / "Tạo
 ## Chỉnh: trừ mép 3 cm
 Nguyên văn: "Nên bỏ từ ngoài vô cho anh 3 3 cm." / "Trừ mép 3 cm."
 - Nền cam vẫn đủ 70 x 100 cm. Mọi chữ, ảnh, ô món cách mép 3 cm cả bốn cạnh. Đo trên bản xuất: trái 30,3; phải 30,3; trên 30,0; dưới 30,3 mm.
+
+## Chỉnh: thêm 4 món, tổng 38 món
+Nguyên văn: "Thêm nước ép xoài,,, Sinh tố dừa 35,,, Sinh tố đu đủ 35 , sinh tố khóm mix chanh dây" / "Thêm vào menu Cannes." (hiểu là menu Ken).
+- Sinh tố dừa 35.000, sinh tố đu đủ 35.000, xoài ép 30.000, khóm mix chanh dây 35.000 (xếp vào SINH TỐ MIX).
+- Lần này chủ không ghi giá xoài ép và khóm mix chanh dây; lấy theo lời dặn trước: "Sinh tố dứa mix chanh day 35, Nước ép xoài 30". [CẦN KHÁCH XÁC NHẬN]
+- Hình ly sinh tố đu đủ là hình dựng, không phải ảnh chụp. Tên Anh và Nga của 4 món do đội dịch. [CẦN KHÁCH XÁC NHẬN]
