@@ -3,6 +3,7 @@
 ## Chủ đã nói
 - Gửi ảnh menu MR.KEN đang làm (18 món).
 - Nguyên văn: "Thêm Sinh tố dừa 35,, Sinh tố dứa mix chanh day 35, Nước ép xoài 30"
+- Kích thước, nguyên văn: "Chỉnh lại kích thước ngang 70, cao 1 mét." Hiểu là 70 x 100 cm, khổ đứng.
 
 ## Đã làm
 - Giữ màu cam, tên món Anh và Nga, giá các món cũ. Dàn lại 20 ô đều nhau.
@@ -13,6 +14,6 @@
 
 ## Cần xác nhận
 - [CẦN KHÁCH XÁC NHẬN: dứa mix chanh dây 35.000 thay cho 40.000]
-- [CẦN KHÁCH XÁC NHẬN: kích thước thật; bản này tạm A3 ngang 420 x 297 mm, chưa chừa mép cắt]
+- File đúng 700 x 1000 mm, chưa cộng mép cắt; hỏi nhà in có cần thêm không.
 - [CẦN KHÁCH XÁC NHẬN: chữ Hàn bên trái 부드러운 음료 nghĩa là "đồ uống mềm mịn"; sinh tố thường ghi 스무디]
 - Chưa mở thử trong CorelDRAW.
