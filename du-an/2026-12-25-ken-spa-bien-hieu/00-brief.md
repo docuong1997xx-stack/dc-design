@@ -56,3 +56,4 @@ KEN SPA cả 5 mẫu: mica FS235 vàng đậm. Nhạt hơn thì FS215, ngả cam
 Mẫu 3 bỏ xanh rêu, mẫu 5 bỏ đỏ đô: chưa tìm thấy mã alu cho hai màu này.
 - [CẦN KHÁCH XÁC NHẬN: đối chiếu bảng màu thật, thử đèn sau mica trước khi cắt]
 - Hãng mica: FS, chủ chốt lại bằng chữ: "Fs". Các lần ghi "FH" trước đó là nghe nhầm, bỏ.
+- Phối cảnh: tạm dừng, có 3/10 ảnh (mẫu 1 ngày, đêm; mẫu 2 ngày). Card San Spa có cùng số 0902277515 nên cần xác nhận tên biển trước khi dựng tiếp. [CẦN KHÁCH XÁC NHẬN: Ken Spa hay San Spa]
