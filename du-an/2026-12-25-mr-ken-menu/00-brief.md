@@ -17,3 +17,11 @@
 - File đúng 700 x 1000 mm, chưa cộng mép cắt; hỏi nhà in có cần thêm không.
 - [CẦN KHÁCH XÁC NHẬN: chữ Hàn bên trái 부드러운 음료 nghĩa là "đồ uống mềm mịn"; sinh tố thường ghi 스무디]
 - Chưa mở thử trong CorelDRAW.
+
+## Cập nhật: đổi nội dung theo menu Việt, Anh, Nga (thay bản 20 món)
+Nguyên văn: "ĐỔI NỘI DUNG NÀY QUA CHO A" (kèm ảnh menu MR.KEN 34 món).
+- Giữ khổ 70 x 100 cm. 34 món theo ảnh + 3 món chủ dặn thêm trước đó: sinh tố dừa 35, dứa mix chanh dây 35 (xếp vào SINH TỐ MIX), nước ép xoài 30. Tổng 37 món. Bỏ tiếng Hàn vì ảnh mới dùng tiếng Nga.
+- Ảnh mới đã có "Dứa mix chanh dây" 35.000 ở NƯỚC ÉP MIX. [CẦN KHÁCH XÁC NHẬN: giữ cả hai hay chỉ một]
+- Đã sửa lỗi chữ của ảnh gốc: Pomergranate thành Pomegranate, chữ thừa sau Cantaloupe Juice, tiếng Nga bị lỗi font (Смузи, Сок), "драконьего".
+- Tên Anh và Nga của 3 món thêm do đội dịch. [CẦN KHÁCH XÁC NHẬN]
+- Ảnh món cắt từ ảnh nhỏ 611 x 700 điểm, phần nước ép còn mờ. [CẦN KHÁCH CUNG CẤP: ảnh gốc]

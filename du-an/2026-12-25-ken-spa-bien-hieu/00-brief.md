@@ -19,9 +19,12 @@
 - Chữ tên có đèn, nguyên văn: "Ken Shiba có led." / "Sáng mặt."
   Quản lý hiểu là: chữ KEN SPA có LED bên trong, mặt mica vàng sáng lên.
 
+- Vật liệu, nguyên văn: "Nền alu chữ Mica." / "Mica Mica bóng hơn alu."
+  Quản lý hiểu là: mọi chữ trên biển có mặt mica; mặt mica bóng, nền alu ít bóng hơn.
+
 ## Quản lý tạm chọn, chủ chưa xác nhận
 - Mica vàng trên nền kem sữa dễ chìm, nên đề xuất hông chữ và một đường viền mảnh quanh chữ KEN SPA màu nâu đậm. [CẦN KHÁCH XÁC NHẬN]
-- Dòng dịch vụ và số điện thoại: màu nâu đậm, không đèn. [CẦN KHÁCH XÁC NHẬN: màu và mặt chữ bồi mica hay decal]
+- Dòng dịch vụ và số điện thoại: màu nâu đậm, không đèn. Mặt chữ là mica bồi trên formex 8 mm.
 - Viền nâu đồng, bản rộng tạm 4 cm bằng độ nổi. [CẦN KHÁCH XÁC NHẬN: màu và bản rộng viền]
 - Biểu tượng do đội đề xuất; khách chưa gửi logo.
 
@@ -32,8 +35,23 @@
 ## Sản phẩm
 Chủ yêu cầu 5 MẪU, nguyên văn: "Tạo cho anh 5 mẫu." / "Form chữ khác nhau và nền khác nhau." / "Đều có viền."
 Mỗi mẫu một kiểu chữ và một màu nền alu khác nhau, mẫu nào cũng có viền nổi 4 cm. Mẫu 1 giữ nền kem sữa chủ nêu ban đầu; 4 màu còn lại do đội đề xuất.
+- Màu phải lấy theo màu alu và mica có bán thật. Nguyên văn: "thiết kế biển hiệu chữ nổi là Nalu nên chọn những màu của Alu, chính xác. Và những màu của Mica."
 Thông số còn lại giữ như chủ đã chốt.
 Mỗi mẫu (mau-1 đến mau-5):
 1. Bản vẽ biển tỷ lệ 1:10, SVG và PDF, chữ đã chuyển thành nét.
 2. Ảnh phối cảnh ban ngày và ban đêm, PNG.
 Thêm một ảnh tổng hợp 5 mẫu có đánh số để chủ chọn.
+
+## Bảng màu vật liệu dùng cho 5 mẫu
+Mã alu: Alcorest ngoài trời PVDF. Mã mica: Đài Loan FS. Tên màu lấy từ trang đại lý, chưa có bảng màu chính hãng; HEX chỉ để xem màn hình.
+| Mẫu | Nền alu | Viền alu | Chữ nhỏ bồi formex 8 mm |
+|---|---|---|---|
+| 1 | EV3003 trắng sữa (có đại lý ghi trắng kem) | EV3035 nâu ánh kim | mica FS814 nâu đục |
+| 2 | EV3016 đen | EV3005 vàng nhũ | mica FS425 trắng sữa |
+| 3 | EV3007 xanh tím | EV3001 nhũ bạc | mica FS425 trắng sữa |
+| 4 | EV3035 nâu ánh kim | EV3005 vàng nhũ | mica FS425 trắng sữa |
+| 5 | EV3010 đỏ | EV3003 trắng sữa | mica FS425 trắng sữa |
+
+KEN SPA cả 5 mẫu: mica FS235 vàng đậm. Nhạt hơn thì FS215, ngả cam thì FS226.
+Mẫu 3 bỏ xanh rêu, mẫu 5 bỏ đỏ đô: chưa tìm thấy mã alu ngoài trời cho hai màu này.
+- [CẦN KHÁCH XÁC NHẬN: hãng alu và mica xưởng đang dùng; đối chiếu bảng màu thật, thử đèn sau mica trước khi cắt]
