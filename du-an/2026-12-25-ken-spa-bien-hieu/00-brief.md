@@ -57,3 +57,11 @@ Mẫu 3 bỏ xanh rêu, mẫu 5 bỏ đỏ đô: chưa tìm thấy mã alu cho h
 - [CẦN KHÁCH XÁC NHẬN: đối chiếu bảng màu thật, thử đèn sau mica trước khi cắt]
 - Hãng mica: FS, chủ chốt lại bằng chữ: "Fs". Các lần ghi "FH" trước đó là nghe nhầm, bỏ.
 - Phối cảnh: tạm dừng, có 3/10 ảnh (mẫu 1 ngày, đêm; mẫu 2 ngày). Card San Spa có cùng số 0902277515 nên cần xác nhận tên biển trước khi dựng tiếp. [CẦN KHÁCH XÁC NHẬN: Ken Spa hay San Spa]
+
+## Cập nhật màu và tên (mới nhất, thay các phần trên)
+- Chủ gửi ảnh một biển nền đỏ đô, chữ nổi trắng, nẹp kem, ghi nguyên văn: "MÀU BIỂN HIỆU CỦA KEN SPA".
+- Tên trên biển: KEN SPA (chủ tự ghi), không phải San Spa.
+- Cả 5 mẫu đổi sang nền đỏ đô (đo trên ảnh khoảng #9B1B33 chỗ sáng, #792031 chỗ tối; bản vẽ dùng #8E1B31), chữ trắng mica FS425. Viền trắng sữa EV2003 (mẫu 1, 3, 5) hoặc vàng nhũ EV2005 (mẫu 2, 4). Bỏ đế quanh chữ.
+- File mới ở `thiet-ke/do-do/`. Các file cũ trong `thiet-ke/` là màu cũ, không dùng.
+- [CẦN KHÁCH XÁC NHẬN: chữ KEN SPA trắng như ảnh hay mica vàng như dặn lúc đầu]
+- [CẦN XƯỞNG XÁC NHẬN: chưa tìm thấy mã alu đỏ đô trong dòng EV20; EV2010 là đỏ tươi]
