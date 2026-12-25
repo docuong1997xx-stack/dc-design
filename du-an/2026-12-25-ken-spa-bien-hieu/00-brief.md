@@ -1,0 +1,39 @@
+# Brief: Biển hiệu Ken Spa — BẢN DUYỆT
+
+## Chủ đã nói
+- Biển hiệu nền alu ("nền alo"), chữ nổi.
+- Tên: Ken Spa
+- Dòng dịch vụ, nguyên văn chủ nhắn: "Hai Salon Night Me."
+  Chủ nhắn thêm, nguyên văn: "Chữ hai có R." / "Salon Na Now." / "Now chứ không phải nai."
+  Quản lý hiểu là: Hair (có R) Salon – Nail (có L) – Mi. [CẦN KHÁCH XÁC NHẬN: chữ "Nail" và chữ "Mi"]
+- Số điện thoại: 0902 277 515
+- Kích thước: ngang 5 mét, cao 60 cm (5000 x 600 mm)
+- Màu nền: alu màu kem sữa, có viền. Nguyên văn: "Nền nền alo và kem sữa. Có viền."
+- Viền nổi 4 phân (4 cm). Nguyên văn: "Có viền viền nổi 4 phân."
+- Đèn, nguyên văn: "Có mica nằm bên trong hắt vô chữ."
+  Quản lý hiểu là: mặt trong của viền là mica có đèn phía sau, ánh sáng hắt từ viền vào chữ. Chủ đã xác nhận, nguyên văn: "Viền nổi và có mica bên bên trong để sáng hắt vô chữ." Áp dụng cho cả 5 mẫu.
+- Chữ tên, nguyên văn: "Ken Ken Shiba chữ nổi uống chữ mica mica vàng." / "Uống Formix. 5 cm."
+  Quản lý hiểu là: tên vẫn là Ken Spa; chữ nổi uốn, mặt mica vàng, hông formex, nổi 5 cm. [CẦN KHÁCH XÁC NHẬN: cách hiểu này]
+- Các chữ còn lại, nguyên văn: "Còn mấy chữ kia là bòi Formix 8 ly."
+  Quản lý hiểu là: dòng dịch vụ và số điện thoại bồi formex dày 8 mm.
+- Chữ tên có đèn, nguyên văn: "Ken Shiba có led." / "Sáng mặt."
+  Quản lý hiểu là: chữ KEN SPA có LED bên trong, mặt mica vàng sáng lên.
+
+## Quản lý tạm chọn, chủ chưa xác nhận
+- Mica vàng trên nền kem sữa dễ chìm, nên đề xuất hông chữ và một đường viền mảnh quanh chữ KEN SPA màu nâu đậm. [CẦN KHÁCH XÁC NHẬN]
+- Dòng dịch vụ và số điện thoại: màu nâu đậm, không đèn. [CẦN KHÁCH XÁC NHẬN: màu và mặt chữ bồi mica hay decal]
+- Viền nâu đồng, bản rộng tạm 4 cm bằng độ nổi. [CẦN KHÁCH XÁC NHẬN: màu và bản rộng viền]
+- Biểu tượng do đội đề xuất; khách chưa gửi logo.
+
+## Còn thiếu
+- [CẦN KHÁCH XÁC NHẬN: địa chỉ]
+- Ảnh mặt tiền, logo (nếu có)
+
+## Sản phẩm
+Chủ yêu cầu 5 MẪU, nguyên văn: "Tạo cho anh 5 mẫu." / "Form chữ khác nhau và nền khác nhau." / "Đều có viền."
+Mỗi mẫu một kiểu chữ và một màu nền alu khác nhau, mẫu nào cũng có viền nổi 4 cm. Mẫu 1 giữ nền kem sữa chủ nêu ban đầu; 4 màu còn lại do đội đề xuất.
+Thông số còn lại giữ như chủ đã chốt.
+Mỗi mẫu (mau-1 đến mau-5):
+1. Bản vẽ biển tỷ lệ 1:10, SVG và PDF, chữ đã chuyển thành nét.
+2. Ảnh phối cảnh ban ngày và ban đêm, PNG.
+Thêm một ảnh tổng hợp 5 mẫu có đánh số để chủ chọn.
