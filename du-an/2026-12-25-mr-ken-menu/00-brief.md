@@ -45,3 +45,11 @@ Nguyên văn: "Thêm nước ép xoài,,, Sinh tố dừa 35,,, Sinh tố đu đ
 - Sinh tố dừa 35.000, sinh tố đu đủ 35.000, xoài ép 30.000, khóm mix chanh dây 35.000 (xếp vào SINH TỐ MIX).
 - Lần này chủ không ghi giá xoài ép và khóm mix chanh dây; lấy theo lời dặn trước: "Sinh tố dứa mix chanh day 35, Nước ép xoài 30". [CẦN KHÁCH XÁC NHẬN]
 - Hình ly sinh tố đu đủ là hình dựng, không phải ảnh chụp. Tên Anh và Nga của 4 món do đội dịch. [CẦN KHÁCH XÁC NHẬN]
+
+## Chỉnh: tiếng Hàn thay tiếng Việt, ly nước như thật
+Nguyên văn: "Bỏ tiếng Việt thêm tiếng Hàn." / "Chỉnh lại những ly nước. cho nhìn giống thật." / "Trăm phần trăm."
+- Menu còn 3 thứ tiếng: Hàn, Anh, Nga. 38 món và giá giữ nguyên. Tên Hàn do đội dịch. [CẦN KHÁCH XÁC NHẬN]
+- Thay hết 38 ảnh món bằng ảnh tạo bằng AI trên Canva (kiểu ảnh chụp thật, cùng một loại ly). Đây không phải ảnh chụp món của quán. Độ nét khi in từ 276 điểm/inch.
+- Ô món đổi từ trắng kem sang trắng để ảnh liền nền. Font tiếng Hàn: Jua.
+- Bản tiếng Việt 38 món còn trong lịch sử kho, commit 54252ba.
+- Đã kiểm trên file xuất: 38 món, 38 giá, không còn chữ Việt, lề 30 mm bốn cạnh, PDF 1 trang 700 x 1000 mm. Chưa mở thử trong CorelDRAW, chưa in thử.
