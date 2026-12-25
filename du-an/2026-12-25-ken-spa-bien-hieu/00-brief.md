@@ -43,15 +43,16 @@ Mỗi mẫu (mau-1 đến mau-5):
 Thêm một ảnh tổng hợp 5 mẫu có đánh số để chủ chọn.
 
 ## Bảng màu vật liệu dùng cho 5 mẫu
-Mã alu: Alcorest ngoài trời PVDF. Mã mica: Đài Loan FS. Tên màu lấy từ trang đại lý, chưa có bảng màu chính hãng; HEX chỉ để xem màn hình.
+Mã alu: chỉ dùng Alcorest dòng EV20, không dùng EV30. Nguyên văn: "Alo chỉ dùng AV 20 thôi, không dùng AV 30." Theo trang đại lý, EV20 là dòng trong nhà, ngoài nắng mưa dễ phai hơn EV30; chủ đã chọn. Mã mica: Đài Loan FS. Tên màu lấy từ trang đại lý, chưa có bảng màu chính hãng; HEX chỉ để xem màn hình.
 | Mẫu | Nền alu | Viền alu | Chữ nhỏ bồi formex 8 mm |
 |---|---|---|---|
-| 1 | EV3003 trắng sữa (có đại lý ghi trắng kem) | EV3035 nâu ánh kim | mica FS814 nâu đục |
-| 2 | EV3016 đen | EV3005 vàng nhũ | mica FS425 trắng sữa |
-| 3 | EV3007 xanh tím | EV3001 nhũ bạc | mica FS425 trắng sữa |
-| 4 | EV3035 nâu ánh kim | EV3005 vàng nhũ | mica FS425 trắng sữa |
-| 5 | EV3010 đỏ | EV3003 trắng sữa | mica FS425 trắng sữa |
+| 1 | EV2003 trắng sữa (có đại lý ghi trắng kem) | EV2020 nâu cà phê | mica FS814 nâu đục |
+| 2 | EV2016 đen | EV2005 vàng nhũ | mica FS425 trắng sữa |
+| 3 | EV2007 xanh tím | EV2001 nhũ bạc | mica FS425 trắng sữa |
+| 4 | EV2020 nâu cà phê | EV2005 vàng nhũ | mica FS425 trắng sữa |
+| 5 | EV2010 đỏ | EV2003 trắng sữa | mica FS425 trắng sữa |
 
 KEN SPA cả 5 mẫu: mica FS235 vàng đậm. Nhạt hơn thì FS215, ngả cam thì FS226.
-Mẫu 3 bỏ xanh rêu, mẫu 5 bỏ đỏ đô: chưa tìm thấy mã alu ngoài trời cho hai màu này.
+Mẫu 3 bỏ xanh rêu, mẫu 5 bỏ đỏ đô: chưa tìm thấy mã alu cho hai màu này.
 - [CẦN KHÁCH XÁC NHẬN: hãng alu và mica xưởng đang dùng; đối chiếu bảng màu thật, thử đèn sau mica trước khi cắt]
+- Hãng mica, nguyên văn: "Dùng Mica của FH." Chưa tìm thấy hãng FH; gần nhất là FS (Fusheng) hoặc SH (Sơn Hà, "đầu ngựa"). Bản vẽ đang ghi FS; theo một trang đại lý, FS và SH dùng chung số mã (235, 425, 814). [CẦN KHÁCH XÁC NHẬN: FS hay SH]
