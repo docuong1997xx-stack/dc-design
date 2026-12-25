@@ -17,3 +17,8 @@
 - Mỗi mẫu một bố cục và một kiểu chữ. Mẫu 1 sát ảnh gốc nhất.
 - Khi xuống dòng ở phần dịch vụ (mẫu 1, 2, 5), dấu gạch giữa BODY và THAI được bỏ.
 - Hình cô gái, hoa sen, trăng, lá: vẽ lại thành nét từ ảnh chủ gửi.
+
+## Chủ chọn mẫu
+Nguyên văn: "Chọn mẫu 2 của Dice Bar." / "Của Dice Bar. Card V-Ship." (nói bằng giọng, hiểu là card visit Days Spa).
+- Chốt mẫu 2: xanh ngọc, chữ vàng. Đã soát lại nội dung hai mặt so với ảnh gốc: đúng.
+- Chưa gửi in. Còn chờ: khổ card 90 x 54 mm hay dài hơn như card trong ảnh; số lượng và loại giấy; hiệu ứng vàng in thường hay ép kim.
