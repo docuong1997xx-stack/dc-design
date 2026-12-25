@@ -79,3 +79,12 @@ Nguyên văn: "Tạo mẫu số 2 cho anh."
 - Phối cảnh trên mặt tiền giả định, không phải mặt tiền thật.
 - Đã sửa số đo sai trong bảng thông số mẫu 2: chữ KEN SPA cao 337 (trước ghi 346), số điện thoại cao 116 (trước ghi 127).
 - Còn chờ: dòng "HAIR SALON • NAIL • MI", địa chỉ, độ bền màu của alu dòng EV20 khi treo ngoài trời.
+
+## Thêm logo, dời dịch vụ, bỏ số điện thoại (BẢN MỚI NHẤT)
+Chủ gửi ảnh logo dạng thêu, nguyên văn (nhắn bằng giọng nói): "Bỏ số điện thoại qua 2 lần gạch." / "Giờ chữ hai salon nai mi qua bên phải." / "Đưa logo này qua bên trái."
+- Cách hiểu: bỏ số điện thoại VÀ hai lằn gạch; HAIR SALON • NAIL • MI qua bên phải; logo bên trái. [CẦN KHÁCH XÁC NHẬN: bỏ hẳn số điện thoại 0902 277 515]
+- Logo chỉ lấy phần hình (vương miện, cô gái, hoa sen, bướm). Không đưa chữ "Ken Spa" kiểu viết tay lên vì tên đã có chữ lớn ở giữa. [CẦN KHÁCH XÁC NHẬN]
+- Logo do đội vẽ lại theo ảnh thêu, hai bên hoa sen lấy đối xứng, có khe hở giữa các miếng để cắt. Có file gốc thì thay bằng file gốc.
+- Logo: mica FS235 vàng đậm, bồi formex 8, không đèn (đội chọn theo màu chỉ thêu). [CẦN KHÁCH XÁC NHẬN]
+- Kích thước (mm): logo 725 x 430; KEN SPA 2484 rộng, cao 371 (trước 337); chữ dịch vụ cao 118 (trước 111).
+- File: `thiet-ke/nen-alu-EV2019/mau-2-co-logo/`, logo riêng ở `thiet-ke/logo/`. Thư mục `mau-2-chu-chon/` là bản trước.
