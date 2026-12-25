@@ -41,7 +41,7 @@ KEN SPA cao hơn mặt viền 10.
 | Mẫu | Font tên | Chữ hoa của tên cao | Nét mảnh nhất chữ LED | Chữ dịch vụ cao / nét mảnh nhất | Số điện thoại cao / nét mảnh nhất | Font chữ nhỏ |
 |---|---|---|---|---|---|---|
 | 1 | Philosopher Bold, làm dày 2 mỗi bên | 340 | 24 | 109 / 17 | 187 / 32 | Montserrat |
-| 2 | Fraunces Bold | 346 | 25 | 111 / 18 | 127 / 20 | Josefin Sans |
+| 2 | Fraunces Bold | 337 | 25 | 111 / 18 | 116 / 20 | Josefin Sans |
 | 3 | Lexend Bold | 330 | 63 | 100 / 15 | 168 / 25 | Lexend |
 | 4 | Sansita Swashed Bold, làm dày 4 mỗi bên | 326 | 30 | 122 / 17 | 204 / 29 | Quicksand |
 | 5 | Comfortaa Bold, làm dày 4 mỗi bên | 320 | 39 | 101 / 15 | 183 / 19 | Be Vietnam Pro |

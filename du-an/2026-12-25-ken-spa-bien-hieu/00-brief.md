@@ -71,3 +71,11 @@ Mẫu 3 bỏ xanh rêu, mẫu 5 bỏ đỏ đô: chưa tìm thấy mã alu cho h
 - Cả 5 mẫu dùng nền EV2019. Màu trên bản vẽ #8F2C4A đo từ ảnh chụp trong tối, chỉ để xem; khi làm lấy theo mã EV2019.
 - File ở `thiet-ke/nen-alu-EV2019/`, thay thư mục `do-do`. Chữ mica FS425 trắng, viền EV2003 hoặc EV2005 giữ như cũ.
 - [CẦN KHÁCH XÁC NHẬN: chọn mẫu nào; chữ KEN SPA trắng hay vàng]
+
+## Chủ chọn mẫu 2
+Nguyên văn: "Tạo mẫu số 2 cho anh."
+- Bộ file ở `thiet-ke/nen-alu-EV2019/mau-2-chu-chon/`: bản vẽ 1:10, tờ kích thước, hình ban ngày, hình ban đêm.
+- Chữ KEN SPA để trắng FS425 theo mẫu 2 đã trình; hông chữ formex trắng do đội chọn. [CẦN KHÁCH XÁC NHẬN: trắng hay vàng]
+- Phối cảnh trên mặt tiền giả định, không phải mặt tiền thật.
+- Đã sửa số đo sai trong bảng thông số mẫu 2: chữ KEN SPA cao 337 (trước ghi 346), số điện thoại cao 116 (trước ghi 127).
+- Còn chờ: dòng "HAIR SALON • NAIL • MI", địa chỉ, độ bền màu của alu dòng EV20 khi treo ngoài trời.
