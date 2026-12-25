@@ -80,7 +80,7 @@ Nguyên văn: "Tạo mẫu số 2 cho anh."
 - Đã sửa số đo sai trong bảng thông số mẫu 2: chữ KEN SPA cao 337 (trước ghi 346), số điện thoại cao 116 (trước ghi 127).
 - Còn chờ: dòng "HAIR SALON • NAIL • MI", địa chỉ, độ bền màu của alu dòng EV20 khi treo ngoài trời.
 
-## Thêm logo, dời dịch vụ, bỏ số điện thoại (BẢN MỚI NHẤT)
+## Thêm logo, dời dịch vụ, bỏ số điện thoại (bản trước)
 Chủ gửi ảnh logo dạng thêu, nguyên văn (nhắn bằng giọng nói): "Bỏ số điện thoại qua 2 lần gạch." / "Giờ chữ hai salon nai mi qua bên phải." / "Đưa logo này qua bên trái."
 - Cách hiểu: bỏ số điện thoại VÀ hai lằn gạch; HAIR SALON • NAIL • MI qua bên phải; logo bên trái. [CẦN KHÁCH XÁC NHẬN: bỏ hẳn số điện thoại 0902 277 515]
 - Logo chỉ lấy phần hình (vương miện, cô gái, hoa sen, bướm). Không đưa chữ "Ken Spa" kiểu viết tay lên vì tên đã có chữ lớn ở giữa. [CẦN KHÁCH XÁC NHẬN]
@@ -88,3 +88,16 @@ Chủ gửi ảnh logo dạng thêu, nguyên văn (nhắn bằng giọng nói): 
 - Logo: mica FS235 vàng đậm, bồi formex 8, không đèn (đội chọn theo màu chỉ thêu). [CẦN KHÁCH XÁC NHẬN]
 - Kích thước (mm): logo 725 x 430; KEN SPA 2484 rộng, cao 371 (trước 337); chữ dịch vụ cao 118 (trước 111).
 - File: `thiet-ke/nen-alu-EV2019/mau-2-co-logo/`, logo riêng ở `thiet-ke/logo/`. Thư mục `mau-2-chu-chon/` là bản trước.
+
+## Đổi logo sang trắng (đã thay bằng phần hộp đèn bên dưới)
+Nguyên văn: "Đổi logo màu trắng."
+- Logo: mica FS425 trắng, bồi formex 8, không đèn, thay cho mica vàng FS235. Kích thước và vị trí giữ nguyên.
+
+## Logo và dịch vụ làm hộp đèn (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "Anh muốn làm logo hộp đèn tròn." / "nền hộp đèn sáng âm." / "Nền alu lộng chữ." / "Dán mica bên trong." / "Sáng hát ra." / "Chữ nai salon và nail cũng làm tương tự như vậy." / "Chữ hai Salon Nice Mi. Cũng làm hộp đèn. Sáng âm. Nền alu."
+- Hộp logo: tròn, đường kính 490, nổi 80. Hộp dịch vụ: 1342 x 490, nổi 80, bo góc 60, ghi HAIR SALON / NAIL • MI.
+- Cả hai: mặt alu EV2019 lộng hình và chữ, dán mica FS425 trắng bên trong, đèn hắt ra; hông và viền alu EV2005 vàng nhũ, viền rộng 12. Độ nổi, bo góc, màu viền do đội chọn. [CẦN KHÁCH XÁC NHẬN]
+- KEN SPA giữ chữ nổi 50 sáng mặt, rộng 2664 cao 398. Chữ dịch vụ cao 128. Hình logo 421 x 250.
+- Khe alu nhỏ nhất giữa các miếng logo khoảng 3,7 mm. [CẦN XƯỞNG XÁC NHẬN: cắt được không, khoảng cách đèn]
+- Chưa đo tại tiệm. Trước khi cắt phải đo lại chỗ treo.
+- File: `thiet-ke/nen-alu-EV2019/mau-2-hop-den/`. Thư mục `mau-2-co-logo/` là bản trước, logo còn màu vàng.
