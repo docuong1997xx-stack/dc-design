@@ -58,3 +58,9 @@ Nguyên văn: "Bỏ tiếng Việt thêm tiếng Hàn." / "Chỉnh lại những
 Nguyên văn: "Thêm tiếng nga và trung". Chủ không nói rõ menu hay card; làm cả hai. Menu đã có tiếng Nga nên chỉ thêm tiếng Trung giản thể.
 - File có chữ HAN-TRUNG-ANH-NGA trong tên. Bản 3 thứ tiếng vẫn giữ.
 - 38 món, giá không đổi. Tên tiếng Trung do đội dịch. [CẦN KHÁCH XÁC NHẬN]. Font: Noto Sans SC.
+
+## Chỉnh: tiếng Nga lên đầu, chữ lớn; mỗi ly một trái một miếng (BẢN MỚI NHẤT)
+Nguyên văn: "Ờ, cho tiếng Nga." / "Và tiếng Anh lên đầu." / "Tiếng Nga chữ bự." / "Tiếng Hàn tiếng Hàn chữ nhỏ. Xuống dưới." / "Mỗi ly nước. Có một miếng. Và một trái."
+- Thứ tự chữ: Nga (lớn nhất), Anh, Hàn, Trung (nhỏ). File có chữ NGA-ANH-HAN-TRUNG trong tên.
+- Thay cả 38 ảnh (ảnh tạo bằng AI trên Canva, không phải ảnh chụp món của quán): mỗi món một ly, một trái nguyên, một miếng cắt. Món mix: một trái nguyên của món này, một miếng cắt của món kia. Dừa lạnh nay là ly nước dừa có đá, một trái dừa, một miếng cùi.
+- Đã kiểm: 38 món, 38 giá giữ nguyên, lề 30 mm bốn cạnh, PDF 1 trang 700 x 1000 mm, ảnh từ 275 điểm/inch. Chưa mở thử trong CorelDRAW, chưa in thử.
