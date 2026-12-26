@@ -33,4 +33,4 @@ Nhân viên tư vấn chỉ báo giá theo bảng này.
 - Xuất SVG/PDF dùng được cho in ấn; phần mềm công ty dùng: CorelDRAW.
 
 ## Cách làm việc
-- Chỉ xuất file PDF, SVG hay file in khi chủ nói "lên file" hoặc "xuất file". Chưa kêu thì chỉ gửi ảnh xem trước. Xem `CLAUDE.md`.
+- Chủ nói "chốt" rồi mới được lên file PDF, SVG hay file in. Chưa chốt thì chỉ gửi ảnh xem trước. Xem `CLAUDE.md`.
