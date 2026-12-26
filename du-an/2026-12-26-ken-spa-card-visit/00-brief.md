@@ -29,3 +29,5 @@ Chủ dặn thêm: "Lấy mấy chữ bên menu mấy chữ ở dưới Kenshiba
 ## CHỐT
 Chủ duyệt: "Duyệt card Ken Spa, khổ 90 × 54 mm". File chốt ở `thiet-ke/CHOT-card-ken-spa/`: PDF 2 trang, khổ sau xén 90 x 54 mm, chừa xén 2 mm mỗi cạnh, chữ đã chuyển thành nét.
 Chưa gửi in. Ảnh vẫn từ hình chụp card cũ, có thể không nét. Chưa in thử, chưa mở thử trong CorelDRAW, màu là màu màn hình. Tiếng Hàn, Nga chép từ card cũ.
+
+Chủ dặn thêm sau khi chốt: "Thêm cho anh cắt tóc bên dịch vụ." Mặt sau thêm 헤어컷 / Стрижка (chép từ menu Ken Spa), ảnh cắt tóc của menu (ảnh máy tạo). Xếp lại 7 dịch vụ, câu tiếng Việt chuyển sang ô góc dưới phải. Mặt trước giữ nguyên. File trong `CHOT-card-ken-spa/` đã cập nhật, ĐANG CHỜ CHỦ XEM LẠI MẶT SAU. Bản duyệt trung gian `tong-mau-menu/` đã bỏ.
