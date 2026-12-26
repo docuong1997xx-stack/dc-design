@@ -70,7 +70,13 @@ Nguyên văn: "Đổi nửa trái ổi màu màu hồng thành màu trắng cho 
 - Đổi ở cả 4 chỗ có hình ổi: ô góc trên phải, ổi ép, dứa mix ổi, ô hình góc dưới phải. Chỉ chỉnh màu ruột ổi trên ảnh cũ, hạt vẫn vàng.
 - Đã kiểm: 38 món, 38 giá, chữ giữ nguyên, lề 30 mm bốn cạnh, PDF 1 trang. Chưa in thử, chưa mở thử trong CorelDRAW.
 
-## Chỉnh: thêm trái cây cho 4 món chủ khoanh đỏ (BẢN MỚI NHẤT)
+## Chỉnh: thêm trái cây cho 4 món chủ khoanh đỏ
 Nguyên văn: "Thêm trái, những trái, món vô, chỗ anh đã khoanh."
 - 4 món: cam mix cà rốt, xoài mix chuối, xoài mix dâu, chuối mix dâu. Thay ảnh mới (tạo bằng AI trên Canva), có đủ cả hai loại trái, vừa trái nguyên vừa miếng cắt.
 - Các món còn lại, tên, giá giữ nguyên. Đã kiểm: 38 món, 38 giá, lề 30 mm, PDF 1 trang 700 x 1000 mm. Chưa in thử, chưa mở thử trong CorelDRAW.
+
+## Chỉnh: thêm món đặc biệt Mango Tower (BẢN MỚI NHẤT)
+Nguyên văn: gửi hình poster MANGO TOWER của quán khác; "special dish"; "Món đó 70. Bảy mươi ngàn."; "Rồi thêm vô cho anh."; "Bỏ cái tô xoài trên đầu cho anh."; "Lấy mẫu ly giống như menu."
+- Ô đỏ viền vàng, nhãn SPECIAL DISH, cuối cột nước ép, thay ô hình trang trí. Giá 70.000.
+- Ly thủy tinh giống các ly trong menu, không có tô xoài ở trên (hình tạo bằng AI trên Canva).
+- Đã kiểm: 39 món, 39 giá, chỉ ô này khác bản trước, lề 30 mm, PDF 1 trang. Tên Nga, Hàn, Trung do em dịch, cần người rành tiếng xem lại. Chưa in thử, chưa mở thử trong CorelDRAW.
