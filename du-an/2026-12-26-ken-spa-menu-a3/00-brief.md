@@ -55,3 +55,7 @@ Nguyên văn: "Lấy cái menu anh mới vừa gỡ lấy nội dung qua bên me
 - Xếp ba cột, nhóm phun nằm hàng dưới. Khổ vẫn A3 ngang 420 x 297 mm, chừa xén 3 mm. Số điện thoại và địa chỉ của Ken Spa giữ nguyên.
 - Đã đối chiếu bằng máy: đủ tên, bản dịch, phút, giá. Chưa in thử, chưa mở thử trong CorelDRAW.
 - Bản 14 dịch vụ cũ còn trong lịch sử kho.
+
+## Đưa CẮT TÓC lên trên GỘI ĐẦU - SẤY (BẢN MỚI NHẤT)
+Nguyên văn: "Em giờ cắt tóc lên, gọi đầu sấy cho anh. Lên trên gọi đầu sấy."
+- Nhóm GỘI ĐẦU: 1. Cắt tóc, 2. Gội đầu - sấy, 3. Gội đầu, massage cổ, vai, gáy. Áp dụng cả menu ngang và menu dọc, hai màu nền. Giá và các món khác giữ nguyên.

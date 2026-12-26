@@ -52,3 +52,7 @@ Nguyên văn: "Anh đưa em menu này. Em coi menu trước coi cái nào kiểm
 - Massage bốn tay: chữ Nga, Trung vẫn bị lá che một phần trên ảnh, đội tự điền. Giác hơi: ảnh không có tiếng Hàn, để nguyên.
 - Mới làm trên menu dọc 1000 x 1500, cả hai mẫu nền. Chủ đã dặn đưa qua menu A3 ngang luôn, đã làm.
 - Chủ dặn thêm: "Lấy tất cả nội dung bên sang xì ba qua Ken xì ba cho anh." và "Coi và coi thêm cắt tóc và phun xăm cho anh." Bản 25 dịch vụ này đã đúng như vậy: đủ 21 món San Spa, thêm cắt tóc và phun mí, mày, môi.
+
+## Đưa CẮT TÓC lên trên GỘI ĐẦU - SẤY (BẢN MỚI NHẤT)
+Nguyên văn: "Em giờ cắt tóc lên, gọi đầu sấy cho anh. Lên trên gọi đầu sấy."
+- Nhóm GỘI ĐẦU: 1. Cắt tóc, 2. Gội đầu - sấy, 3. Gội đầu, massage cổ, vai, gáy. Áp dụng cả menu ngang và menu dọc, hai màu nền. Giá và các món khác giữ nguyên.
