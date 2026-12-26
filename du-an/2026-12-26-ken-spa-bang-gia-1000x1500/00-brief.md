@@ -56,3 +56,8 @@ Nguyên văn: "Anh đưa em menu này. Em coi menu trước coi cái nào kiểm
 ## Đưa CẮT TÓC lên trên GỘI ĐẦU - SẤY (BẢN MỚI NHẤT)
 Nguyên văn: "Em giờ cắt tóc lên, gọi đầu sấy cho anh. Lên trên gọi đầu sấy."
 - Nhóm GỘI ĐẦU: 1. Cắt tóc, 2. Gội đầu - sấy, 3. Gội đầu, massage cổ, vai, gáy. Áp dụng cả menu ngang và menu dọc, hai màu nền. Giá và các món khác giữ nguyên.
+
+## CHỌN NỀN ĐỎ ĐÔ (BẢN MỚI NHẤT)
+Nguyên văn: "Anh lấy nền đỡ đô, bỏ hai nền ken thôi." Hiểu là lấy nền đỏ đô, bỏ hai bản nền kem.
+- Đã bỏ hai bản nền kem (còn trong lịch sử kho). File nền đỏ đô: PDF và SVG, chữ và logo là nét vector, ảnh dịch vụ là ảnh thường nhúng trong file.
+- Trước khi in cần: xác nhận giá phun, người rành tiếng Nga, Hàn, Trung đọc lại, khổ lọt lòng khung của menu dọc. Chưa gửi in, chưa in thử, chưa mở thử trong CorelDRAW.
