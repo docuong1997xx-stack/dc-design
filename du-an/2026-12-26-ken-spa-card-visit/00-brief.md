@@ -23,3 +23,5 @@ Nguyên văn: "Tìm lại cái thiết kế card visit Ken Spa cho anh. Làm tô
 - 5 mẫu cũ để nguyên trong `thiet-ke/`, còn địa chỉ và số cũ, KHÔNG dùng để in.
 
 Chủ dặn thêm: "chỉ tạo anh một mẫu thôi." Giữ một mẫu: trên kem, dưới đỏ đô (mẫu 3 ở trên). Hai mẫu kia đã bỏ khỏi thư mục, còn trong lịch sử lưu.
+
+Chủ dặn thêm: "Lấy mấy chữ bên menu mấy chữ ở dưới Kenshiba, đem qua cặt visit". Thêm hai dòng "HAIR SALON • NAIL • MI" và "MASSAGE - BEAUTY - WELLNESS" dưới chữ KEN SPA, đúng phông của menu. Xếp logo bên trái, chữ bên phải như đầu menu.
