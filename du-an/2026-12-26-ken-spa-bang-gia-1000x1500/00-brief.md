@@ -16,3 +16,8 @@ Hiểu là: San Spa đổi thành Ken Spa, giống menu và card.
 - Giác hơi: bảng cũ không có tiếng Hàn, để nguyên.
 - Khổ lọt lòng của khung bảng và cách in (có đèn phía sau hay không).
 - Hình dịch vụ do máy tạo, thay được bằng hình thật.
+
+## Đổi số điện thoại (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "0902277515", "Xóa hai số cũ, thêm số này vô cho anh.", "Đổi số điện thoại biển dọc luôn cho anh.", "Anh nói, cái menu không phải biển hiệu."
+- Bỏ hai số cũ, chỉ còn một số 0902 277 515, chữ lớn hơn. Áp dụng cho menu A3 ngang và bảng giá dọc 1000 x 1500, cả hai mẫu.
+- Biển hiệu đã chốt giữ nguyên, không có số điện thoại.

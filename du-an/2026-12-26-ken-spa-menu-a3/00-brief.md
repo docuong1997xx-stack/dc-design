@@ -29,3 +29,8 @@ Nguyên văn: "Giá phun mí mắt 1000 đến 1500 / Mày 1500 đến 2000 / M�
 - Có thêm 2 nhóm chưa có trên menu A3: BODY THƯ GIÃN (7 món), GÓI KẾT HỢP (4 món). Đã chép vào `../2026-12-26-ken-spa-bang-gia-1000x1500/noi-dung-bang-gia.csv`.
 - Xác nhận được các giá: massage chân 90 phút 500.000; đá nóng 30 phút 250.000; móng gel 500.000.
 - Bảng đứng không có CẮT TÓC và nhóm PHUN.
+
+## Đổi số điện thoại (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "0902277515", "Xóa hai số cũ, thêm số này vô cho anh.", "Đổi số điện thoại biển dọc luôn cho anh.", "Anh nói, cái menu không phải biển hiệu."
+- Bỏ hai số cũ, chỉ còn một số 0902 277 515, chữ lớn hơn. Áp dụng cho menu A3 ngang và bảng giá dọc 1000 x 1500, cả hai mẫu.
+- Biển hiệu đã chốt giữ nguyên, không có số điện thoại.
