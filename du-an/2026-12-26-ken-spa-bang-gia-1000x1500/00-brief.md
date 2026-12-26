@@ -26,3 +26,7 @@ Nguyên văn (nhắn bằng giọng nói): "0902277515", "Xóa hai số cũ, th�
 Nguyên văn (nhắn bằng giọng nói): "Lấy nội dung của thằng biển hiệu ngang á là Ha Sla- Ha Sa Long đó. Chanel đó. Thêm vô menu.", "Menu ngang và dọc rồi thêm ở dưới cái chữ Kenshiba.", "Ừ. Chữ Ha Long Sapa Nai Mi đúng rồi đó.", "Sơ lộ địa chỉ là tỉnh An Giang."
 - Thêm dòng HAIR SALON • NAIL • MI ngay dưới chữ KEN SPA. Dòng MASSAGE - BEAUTY - WELLNESS giữ lại, nhỏ hơn.
 - Địa chỉ: B2-401 Waterfront Marina, Bãi Trường, Đặc Khu Phú Quốc, Tỉnh An Giang (cách hiểu: "sửa lại địa chỉ là tỉnh An Giang").
+
+## Bỏ chữ CƠ SỞ 2 (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "Quay lại menu ngan và dọc cho anh. Bỏ chữ cơ sở 2."
+- Bỏ ô CƠ SỞ 2 ở menu ngang và menu dọc, cả hai mẫu. Số 0902 277 515 phóng lớn hơn. Nội dung khác giữ nguyên.
