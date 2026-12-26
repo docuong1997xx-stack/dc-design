@@ -21,3 +21,5 @@ Nguyên văn: "Tìm lại cái thiết kế card visit Ken Spa cho anh. Làm tô
 - Chữ KEN SPA và logo tròn lấy đúng nét từ file biển hiệu đã chốt.
 - Dịch vụ mặt sau giữ nguyên. Ảnh vẫn lấy từ ảnh chụp card cũ, cần ảnh gốc trước khi in. Khổ 90 x 54 mm chưa xác nhận.
 - 5 mẫu cũ để nguyên trong `thiet-ke/`, còn địa chỉ và số cũ, KHÔNG dùng để in.
+
+Chủ dặn thêm: "chỉ tạo anh một mẫu thôi." Giữ một mẫu: trên kem, dưới đỏ đô (mẫu 3 ở trên). Hai mẫu kia đã bỏ khỏi thư mục, còn trong lịch sử lưu.
