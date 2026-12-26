@@ -104,5 +104,5 @@ Nguyên văn (nhắn bằng giọng nói): "Anh muốn làm logo hộp đèn tr�
 
 ## Viền không có LED (BẢN MỚI NHẤT)
 Nguyên văn (nhắn bằng giọng nói): "Tạo ra cho anh vì không có LED á."
-- Cách hiểu: "viền không có LED". Bỏ đèn và dải mica trong viền, viền alu EV2005 trơn, rộng 40, nổi 40. KEN SPA và hai hộp đèn vẫn sáng. [CẦN KHÁCH XÁC NHẬN: chỉ viền không đèn, hay cả biển không đèn]
+- Cách hiểu: "viền không có LED". Bỏ đèn và dải mica trong viền, viền alu EV2005 trơn, rộng 40, nổi 40. KEN SPA và hai hộp đèn vẫn sáng. Chủ xác nhận: "Chỉ viền không có LED thôi".
 - Kích thước khác giữ nguyên. File: `thiet-ke/nen-alu-EV2019/mau-2-vien-khong-den/`.
