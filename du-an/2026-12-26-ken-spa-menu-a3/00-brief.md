@@ -18,3 +18,9 @@ Chỗ ảnh bị lóa đèn:
 Thiết kế: logo, tên và màu lấy từ biển Ken Spa đã chốt. Mẫu 1 nền kem, mẫu 2 nền đỏ đô. File có chừa xén 3 mm mỗi cạnh (426 x 303 mm), chữ đã chuyển thành nét.
 Ảnh dịch vụ do máy tạo để minh họa, không phải ảnh chụp tại tiệm.
 Chưa mở thử trong CorelDRAW. Màu đang là màu màn hình, nhà in cần chuyển màu in.
+
+## Thêm giá phun mí, mày, môi
+Nguyên văn: "Giá phun mí mắt 1000 đến 1500 / Mày 1500 đến 2000 / Môi 3000đến 5000" và "Đổi lại giá cho anh."
+- Hiểu đơn vị là nghìn đồng: 1.000.000 - 1.500.000; 1.500.000 - 2.000.000; 3.000.000 - 5.000.000. [CẦN CHỦ XÁC NHẬN]
+- Menu cũ không có mục phun nên thêm thành nhóm riêng ở dưới. Các giá khác giữ nguyên.
+- Tên nhóm và phần dịch 4 thứ tiếng do đội viết, cần người biết tiếng đọc lại. Ảnh minh họa do máy tạo.
