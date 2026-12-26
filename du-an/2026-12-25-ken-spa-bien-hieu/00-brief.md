@@ -93,7 +93,7 @@ Chủ gửi ảnh logo dạng thêu, nguyên văn (nhắn bằng giọng nói): 
 Nguyên văn: "Đổi logo màu trắng."
 - Logo: mica FS425 trắng, bồi formex 8, không đèn, thay cho mica vàng FS235. Kích thước và vị trí giữ nguyên.
 
-## Logo và dịch vụ làm hộp đèn (BẢN MỚI NHẤT)
+## Logo và dịch vụ làm hộp đèn (bản trước, viền còn đèn)
 Nguyên văn (nhắn bằng giọng nói): "Anh muốn làm logo hộp đèn tròn." / "nền hộp đèn sáng âm." / "Nền alu lộng chữ." / "Dán mica bên trong." / "Sáng hát ra." / "Chữ nai salon và nail cũng làm tương tự như vậy." / "Chữ hai Salon Nice Mi. Cũng làm hộp đèn. Sáng âm. Nền alu."
 - Hộp logo: tròn, đường kính 490, nổi 80. Hộp dịch vụ: 1342 x 490, nổi 80, bo góc 60, ghi HAIR SALON / NAIL • MI.
 - Cả hai: mặt alu EV2019 lộng hình và chữ, dán mica FS425 trắng bên trong, đèn hắt ra; hông và viền alu EV2005 vàng nhũ, viền rộng 12. Độ nổi, bo góc, màu viền do đội chọn. [CẦN KHÁCH XÁC NHẬN]
@@ -101,3 +101,8 @@ Nguyên văn (nhắn bằng giọng nói): "Anh muốn làm logo hộp đèn tr�
 - Khe alu nhỏ nhất giữa các miếng logo khoảng 3,7 mm. [CẦN XƯỞNG XÁC NHẬN: cắt được không, khoảng cách đèn]
 - Chưa đo tại tiệm. Trước khi cắt phải đo lại chỗ treo.
 - File: `thiet-ke/nen-alu-EV2019/mau-2-hop-den/`. Thư mục `mau-2-co-logo/` là bản trước, logo còn màu vàng.
+
+## Viền không có LED (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "Tạo ra cho anh vì không có LED á."
+- Cách hiểu: "viền không có LED". Bỏ đèn và dải mica trong viền, viền alu EV2005 trơn, rộng 40, nổi 40. KEN SPA và hai hộp đèn vẫn sáng. [CẦN KHÁCH XÁC NHẬN: chỉ viền không đèn, hay cả biển không đèn]
+- Kích thước khác giữ nguyên. File: `thiet-ke/nen-alu-EV2019/mau-2-vien-khong-den/`.
