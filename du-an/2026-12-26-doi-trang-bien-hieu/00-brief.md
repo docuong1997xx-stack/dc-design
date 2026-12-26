@@ -1,0 +1,17 @@
+# Đồi Trăng Bakery & Coffee: vẽ lại chữ
+
+Nguyên văn của chủ:
+- "Em tạo lại bản hiệu và thiết kế phông chữ Bakery với Coffee y gan vậy cho anh. Tạo lại bản hiệu với tên."
+- "không viền, chữ đen,"
+- "Chỉnh đường vector cho mình không méo mó chữ." / "Vẫn giữ nguyên form chữ."
+- "Chỉ tạo lại ảnh Bakery và cà phê."
+- "Em phải làm chững như vector, vector luôn, không được chữ, không được méo mó."
+- "Gỡ mẫu trước khi xuất file." (hiểu là: gửi mẫu trước khi xuất file)
+
+Phạm vi: chỉ phần chữ "Bakery & Coffee" và đường lượn dưới. Logo, địa chỉ, nền chưa làm lại.
+
+- Chữ vẽ lại theo tờ quy cách chủ gửi, đen, không viền trắng, không dùng phông gõ sẵn.
+- Cỡ: 2620 × 557 mm. Tờ cũ ghi 2620 × 586 mm, tính cả viền trắng. [CẦN KHÁCH XÁC NHẬN cỡ chữ]
+- Các góc trong chữ và lỗ nhỏ vẽ bén lại, vì hình gốc chỗ đó bị vuông, rỗ.
+- Trạng thái: BẢN DUYỆT, chưa xuất file chính thức. Bản nháp svg và pdf để trong `thiet-ke/`. Chưa mở thử trong CorelDRAW.
+- Lưu ý cho biển cũ: "Duong Đông" thiếu dấu, phải là "Dương Đông".
