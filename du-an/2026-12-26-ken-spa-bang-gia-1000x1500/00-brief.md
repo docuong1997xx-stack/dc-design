@@ -21,3 +21,8 @@ Hiểu là: San Spa đổi thành Ken Spa, giống menu và card.
 Nguyên văn (nhắn bằng giọng nói): "0902277515", "Xóa hai số cũ, thêm số này vô cho anh.", "Đổi số điện thoại biển dọc luôn cho anh.", "Anh nói, cái menu không phải biển hiệu."
 - Bỏ hai số cũ, chỉ còn một số 0902 277 515, chữ lớn hơn. Áp dụng cho menu A3 ngang và bảng giá dọc 1000 x 1500, cả hai mẫu.
 - Biển hiệu đã chốt giữ nguyên, không có số điện thoại.
+
+## Thêm Hair Salon • Nail • Mi, sửa địa chỉ (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "Lấy nội dung của thằng biển hiệu ngang á là Ha Sla- Ha Sa Long đó. Chanel đó. Thêm vô menu.", "Menu ngang và dọc rồi thêm ở dưới cái chữ Kenshiba.", "Ừ. Chữ Ha Long Sapa Nai Mi đúng rồi đó.", "Sơ lộ địa chỉ là tỉnh An Giang."
+- Thêm dòng HAIR SALON • NAIL • MI ngay dưới chữ KEN SPA. Dòng MASSAGE - BEAUTY - WELLNESS giữ lại, nhỏ hơn.
+- Địa chỉ: B2-401 Waterfront Marina, Bãi Trường, Đặc Khu Phú Quốc, Tỉnh An Giang (cách hiểu: "sửa lại địa chỉ là tỉnh An Giang").
