@@ -30,3 +30,11 @@ Nguyên văn (nhắn bằng giọng nói): "Lấy nội dung của thằng biể
 ## Bỏ chữ CƠ SỞ 2 (BẢN MỚI NHẤT)
 Nguyên văn (nhắn bằng giọng nói): "Quay lại menu ngan và dọc cho anh. Bỏ chữ cơ sở 2."
 - Bỏ ô CƠ SỞ 2 ở menu ngang và menu dọc, cả hai mẫu. Số 0902 277 515 phóng lớn hơn. Nội dung khác giữ nguyên.
+
+## Thay hết nội dung bằng nội dung menu ngang (BẢN MỚI NHẤT)
+Nguyên văn: "Lấy nội dung của menu ngang đổi qua tất cả qua menu dọc, bỏ nội dung menu dọc,"
+- Menu dọc nay có đúng 14 dịch vụ của menu A3 ngang: FOOT MASSAGE 5, GỘI ĐẦU 3 (có cắt tóc), NAIL 3, PHUN MÍ - MÀY - MÔI 3. Bỏ BODY THƯ GIÃN và GÓI KẾT HỢP.
+- Ít món hơn nên chữ và giá phóng lớn. Khổ, đầu trang, số điện thoại, địa chỉ giữ nguyên. Hai mẫu nền kem và nền đỏ đô.
+- Đã đối chiếu bằng máy với menu-du-lieu.csv của menu ngang: đủ tên, bản dịch, phút, 22 giá.
+- Bản 21 dịch vụ cũ còn trong lịch sử kho, commit a6c8b67.
+- Vẫn cần chủ xác nhận: giá phun, người rành tiếng Nga, Hàn, Trung đọc lại, khổ lọt lòng khung và cách in.
