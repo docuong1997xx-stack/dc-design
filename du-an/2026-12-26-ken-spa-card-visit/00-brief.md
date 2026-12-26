@@ -31,3 +31,8 @@ Chủ duyệt: "Duyệt card Ken Spa, khổ 90 × 54 mm". File chốt ở `thiet
 Chưa gửi in. Ảnh vẫn từ hình chụp card cũ, có thể không nét. Chưa in thử, chưa mở thử trong CorelDRAW, màu là màu màn hình. Tiếng Hàn, Nga chép từ card cũ.
 
 Chủ dặn thêm sau khi chốt: "Thêm cho anh cắt tóc bên dịch vụ." Mặt sau thêm 헤어컷 / Стрижка (chép từ menu Ken Spa), ảnh cắt tóc của menu (ảnh máy tạo). Xếp lại 7 dịch vụ, câu tiếng Việt chuyển sang ô góc dưới phải. Mặt trước giữ nguyên. File trong `CHOT-card-ken-spa/` đã cập nhật, ĐANG CHỜ CHỦ XEM LẠI MẶT SAU. Bản duyệt trung gian `tong-mau-menu/` đã bỏ.
+
+## CHỐT LẦN CUỐI
+Nguyên văn: "Chốt mẫu card visit, em lên file cho anh." và "Lên file vector." Bản có cắt tóc là bản chốt.
+File giao: PDF 2 mặt và 2 file SVG, khổ 90 x 54 mm sau xén, chừa xén 2 mm mỗi cạnh. Chữ, logo, nền là nét vector, không còn chữ sống. Ảnh hoa và 7 ảnh dịch vụ là ảnh thường nhúng trong file. Giữ ảnh hiện tại.
+Chưa gửi in, chưa in thử, chưa mở thử trong CorelDRAW, màu là màu màn hình.
