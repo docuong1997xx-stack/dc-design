@@ -25,3 +25,7 @@ Nguyên văn: "Tìm lại cái thiết kế card visit Ken Spa cho anh. Làm tô
 Chủ dặn thêm: "chỉ tạo anh một mẫu thôi." Giữ một mẫu: trên kem, dưới đỏ đô (mẫu 3 ở trên). Hai mẫu kia đã bỏ khỏi thư mục, còn trong lịch sử lưu.
 
 Chủ dặn thêm: "Lấy mấy chữ bên menu mấy chữ ở dưới Kenshiba, đem qua cặt visit". Thêm hai dòng "HAIR SALON • NAIL • MI" và "MASSAGE - BEAUTY - WELLNESS" dưới chữ KEN SPA, đúng phông của menu. Xếp logo bên trái, chữ bên phải như đầu menu.
+
+## CHỐT
+Chủ duyệt: "Duyệt card Ken Spa, khổ 90 × 54 mm". File chốt ở `thiet-ke/CHOT-card-ken-spa/`: PDF 2 trang, khổ sau xén 90 x 54 mm, chừa xén 2 mm mỗi cạnh, chữ đã chuyển thành nét.
+Chưa gửi in. Ảnh vẫn từ hình chụp card cũ, có thể không nét. Chưa in thử, chưa mở thử trong CorelDRAW, màu là màu màn hình. Tiếng Hàn, Nga chép từ card cũ.
