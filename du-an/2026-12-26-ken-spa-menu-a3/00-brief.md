@@ -26,7 +26,6 @@ Nguyên văn: "Giá phun mí mắt 1000 đến 1500 / Mày 1500 đến 2000 / M�
 - Tên nhóm và phần dịch 4 thứ tiếng do đội viết, cần người biết tiếng đọc lại. Ảnh minh họa do máy tạo.
 
 ## Ảnh bảng đứng San Spa cơ sở 2 (chủ gửi, không kèm chữ)
-- Có thêm 2 nhóm chưa có trên menu A3: BODY THƯ GIÃN (7 món), GÓI KẾT HỢP (4 món). Đã chép vào `bang-dung-du-lieu-day-du.csv`.
+- Có thêm 2 nhóm chưa có trên menu A3: BODY THƯ GIÃN (7 món), GÓI KẾT HỢP (4 món). Đã chép vào `../2026-12-26-ken-spa-bang-gia-1000x1500/noi-dung-bang-gia.csv`.
 - Xác nhận được các giá: massage chân 90 phút 500.000; đá nóng 30 phút 250.000; móng gel 500.000.
 - Bảng đứng không có CẮT TÓC và nhóm PHUN.
-- [CẦN CHỦ XÁC NHẬN] Làm lại bảng đứng (khổ bao nhiêu) hay thêm 2 nhóm vào mặt sau menu A3.
