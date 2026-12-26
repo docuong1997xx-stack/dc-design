@@ -64,3 +64,8 @@ Nguyên văn: "Ờ, cho tiếng Nga." / "Và tiếng Anh lên đầu." / "Tiến
 - Thứ tự chữ: Nga (lớn nhất), Anh, Hàn, Trung (nhỏ). File có chữ NGA-ANH-HAN-TRUNG trong tên.
 - Thay cả 38 ảnh (ảnh tạo bằng AI trên Canva, không phải ảnh chụp món của quán): mỗi món một ly, một trái nguyên, một miếng cắt. Món mix: một trái nguyên của món này, một miếng cắt của món kia. Dừa lạnh nay là ly nước dừa có đá, một trái dừa, một miếng cùi.
 - Đã kiểm: 38 món, 38 giá giữ nguyên, lề 30 mm bốn cạnh, PDF 1 trang 700 x 1000 mm, ảnh từ 275 điểm/inch. Chưa mở thử trong CorelDRAW, chưa in thử.
+
+## Chỉnh: ruột ổi hồng thành trắng (BẢN MỚI NHẤT)
+Nguyên văn: "Đổi nửa trái ổi màu màu hồng thành màu trắng cho anh."
+- Đổi ở cả 4 chỗ có hình ổi: ô góc trên phải, ổi ép, dứa mix ổi, ô hình góc dưới phải. Chỉ chỉnh màu ruột ổi trên ảnh cũ, hạt vẫn vàng.
+- Đã kiểm: 38 món, 38 giá, chữ giữ nguyên, lề 30 mm bốn cạnh, PDF 1 trang. Chưa in thử, chưa mở thử trong CorelDRAW.
