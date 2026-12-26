@@ -67,3 +67,10 @@ Nguyên văn: "Anh lấy nền đỡ đô, bỏ hai nền ken thôi." Hiểu là
 
 ## Xác nhận giá phun
 Chủ trả lời "Ok." khi được hỏi lại: mí 1.000.000 - 1.500.000, mày 1.500.000 - 2.000.000, môi 3.000.000 - 5.000.000. Menu CHƯA CHỐT, chưa gửi in.
+
+## Đổi dòng dưới chữ KEN SPA (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn: "Hai salon nai mi. Chữ mi đổi là thành tiếng Anh." và "Còn chữ hai salon đổi là thành chữ massage. Chứ chữ Canxiba."
+- Dòng dưới KEN SPA trên hai menu: MASSAGE • NAIL • EYELASH. Chữ KEN SPA giữ nguyên.
+- Dòng MASSAGE - BEAUTY - WELLNESS ở dưới giữ nguyên, nên chữ MASSAGE bị lặp hai lần. [CẦN CHỦ XÁC NHẬN]
+- Biển hiệu và card visit đã chốt vẫn ghi HAIR SALON • NAIL • MI, chưa đổi.
+- Đã bỏ file PDF, SVG cũ vì nội dung cũ. Chủ chốt mới lên file lại.
