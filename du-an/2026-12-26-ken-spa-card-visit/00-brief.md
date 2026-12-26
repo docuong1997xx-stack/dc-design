@@ -13,3 +13,11 @@
 
 ## Đang chờ
 Chủ chọn mẫu.
+
+## Chỉnh: nền theo menu Ken Spa (BẢN MỚI NHẤT, thư mục `thiet-ke/tong-mau-menu/`)
+Nguyên văn: "Tìm lại cái thiết kế card visit Ken Spa cho anh. Làm tông nền giống như tông nền menu."; "Vỏ cơ sở 2." (hiểu là bỏ cơ sở 2); "Với thay số điện thoại và địa chỉ địa chỉ."; "Số điện thoại giống như menu mới. Và địa chỉ mới anh mới gỡ hồi nãy."; "Phông chữ em Ken Spa em cho giống như là biển hiệu á."
+- 3 mẫu theo màu menu: 1 nền kem, 2 nền đỏ đô, 3 trên kem dưới đỏ đô (#FBF4E8, #8F2C4A, vàng #C39B4E). Từ mẫu 1, 2, 3 cũ.
+- Bỏ "Cơ sở 2" ở cả hai mặt. Chỉ còn số 0902 277 515. Địa chỉ: S10 - SONASEA - 8, Tổ 5, Ấp Đường Bào, Xã Dương Tơ, Đặc Khu Phú Quốc, An Giang.
+- Chữ KEN SPA và logo tròn lấy đúng nét từ file biển hiệu đã chốt.
+- Dịch vụ mặt sau giữ nguyên. Ảnh vẫn lấy từ ảnh chụp card cũ, cần ảnh gốc trước khi in. Khổ 90 x 54 mm chưa xác nhận.
+- 5 mẫu cũ để nguyên trong `thiet-ke/`, còn địa chỉ và số cũ, KHÔNG dùng để in.
