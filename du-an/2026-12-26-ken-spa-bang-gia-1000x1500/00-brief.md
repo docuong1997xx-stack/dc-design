@@ -38,3 +38,8 @@ Nguyên văn: "Lấy nội dung của menu ngang đổi qua tất cả qua menu 
 - Đã đối chiếu bằng máy với menu-du-lieu.csv của menu ngang: đủ tên, bản dịch, phút, 22 giá.
 - Bản 21 dịch vụ cũ còn trong lịch sử kho, commit a6c8b67.
 - Vẫn cần chủ xác nhận: giá phun, người rành tiếng Nga, Hàn, Trung đọc lại, khổ lọt lòng khung và cách in.
+
+## Đổi địa chỉ (BẢN MỚI NHẤT)
+Nguyên văn: "S10 -SONASEA - 8 - tổ 5 ấp đường bào - xã dương tơ- đặc khu phú quốc -An giang"
+- Thay địa chỉ Waterfront Marina cũ ở menu ngang và menu dọc, cả hai mẫu. Ghi trên menu: S10 - SONASEA - 8, Tổ 5, Ấp Đường Bào, Xã Dương Tơ, Đặc Khu Phú Quốc, An Giang. Các chữ khác giữ nguyên.
+- Quản lý hiểu đây là địa chỉ mới của Ken Spa. [CẦN CHỦ XÁC NHẬN]

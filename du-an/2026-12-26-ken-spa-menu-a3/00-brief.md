@@ -43,3 +43,8 @@ Nguyên văn (nhắn bằng giọng nói): "Lấy nội dung của thằng biể
 ## Bỏ chữ CƠ SỞ 2 (BẢN MỚI NHẤT)
 Nguyên văn (nhắn bằng giọng nói): "Quay lại menu ngan và dọc cho anh. Bỏ chữ cơ sở 2."
 - Bỏ ô CƠ SỞ 2 ở menu ngang và menu dọc, cả hai mẫu. Số 0902 277 515 phóng lớn hơn. Nội dung khác giữ nguyên.
+
+## Đổi địa chỉ (BẢN MỚI NHẤT)
+Nguyên văn: "S10 -SONASEA - 8 - tổ 5 ấp đường bào - xã dương tơ- đặc khu phú quốc -An giang"
+- Thay địa chỉ Waterfront Marina cũ ở menu ngang và menu dọc, cả hai mẫu. Ghi trên menu: S10 - SONASEA - 8, Tổ 5, Ấp Đường Bào, Xã Dương Tơ, Đặc Khu Phú Quốc, An Giang. Các chữ khác giữ nguyên.
+- Quản lý hiểu đây là địa chỉ mới của Ken Spa. [CẦN CHỦ XÁC NHẬN]
