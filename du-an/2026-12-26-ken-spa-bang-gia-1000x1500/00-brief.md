@@ -50,5 +50,5 @@ Nguyên văn: "Anh đưa em menu này. Em coi menu trước coi cái nào kiểm
 - Ken Spa giữ riêng CẮT TÓC và PHUN MÍ - MÀY - MÔI. Tổng: 25 dịch vụ, 6 nhóm.
 - Không lấy số điện thoại và địa chỉ của San Spa. Đầu bảng thu lại chút để đủ chỗ.
 - Massage bốn tay: chữ Nga, Trung vẫn bị lá che một phần trên ảnh, đội tự điền. Giác hơi: ảnh không có tiếng Hàn, để nguyên.
-- Mới làm trên menu dọc 1000 x 1500, cả hai mẫu nền. Menu A3 ngang chưa thêm. [CẦN CHỦ XÁC NHẬN]
+- Mới làm trên menu dọc 1000 x 1500, cả hai mẫu nền. Chủ đã dặn đưa qua menu A3 ngang luôn, đã làm.
 - Chủ dặn thêm: "Lấy tất cả nội dung bên sang xì ba qua Ken xì ba cho anh." và "Coi và coi thêm cắt tóc và phun xăm cho anh." Bản 25 dịch vụ này đã đúng như vậy: đủ 21 món San Spa, thêm cắt tóc và phun mí, mày, môi.

@@ -48,3 +48,10 @@ Nguyên văn (nhắn bằng giọng nói): "Quay lại menu ngan và dọc cho a
 Nguyên văn: "S10 -SONASEA - 8 - tổ 5 ấp đường bào - xã dương tơ- đặc khu phú quốc -An giang"
 - Thay địa chỉ Waterfront Marina cũ ở menu ngang và menu dọc, cả hai mẫu. Ghi trên menu: S10 - SONASEA - 8, Tổ 5, Ấp Đường Bào, Xã Dương Tơ, Đặc Khu Phú Quốc, An Giang. Các chữ khác giữ nguyên.
 - Quản lý hiểu đây là địa chỉ mới của Ken Spa. [CẦN CHỦ XÁC NHẬN]
+
+## Đưa đủ 25 dịch vụ qua menu ngang (BẢN MỚI NHẤT)
+Nguyên văn: "Lấy cái menu anh mới vừa gỡ lấy nội dung qua bên menu ngang luôn." và "Và thêm cắt tóc và phun sâm."
+- Menu ngang nay cùng nội dung với menu dọc: BODY THƯ GIÃN 7, FOOT MASSAGE 5, GÓI KẾT HỢP 4, GỘI ĐẦU 3 (có cắt tóc), NAIL 3, PHUN MÍ - MÀY - MÔI 3. Tổng 25 dịch vụ, 46 giá.
+- Xếp ba cột, nhóm phun nằm hàng dưới. Khổ vẫn A3 ngang 420 x 297 mm, chừa xén 3 mm. Số điện thoại và địa chỉ của Ken Spa giữ nguyên.
+- Đã đối chiếu bằng máy: đủ tên, bản dịch, phút, giá. Chưa in thử, chưa mở thử trong CorelDRAW.
+- Bản 14 dịch vụ cũ còn trong lịch sử kho.
