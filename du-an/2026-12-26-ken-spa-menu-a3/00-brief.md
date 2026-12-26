@@ -7,7 +7,7 @@ Nguyên văn của chủ (nhắn bằng giọng nói, kèm ảnh menu San Spa c�
 Nội dung chép từ ảnh: xem `menu-du-lieu.csv`. Giữ dòng CƠ SỞ 2, hai số điện thoại và địa chỉ như menu cũ. [CẦN CHỦ XÁC NHẬN: Ken Spa dùng đúng số và địa chỉ này]
 
 Chỗ ảnh bị lóa đèn:
-- Massage chân 90 phút: không đọc được giá, đang để trống.
+- Massage chân 90 phút: 500.000 (đọc từ ảnh bảng đứng chủ gửi sau).
 - Massage chân đá nóng 30 phút: đọc ra 250.000, nét mờ. [CẦN CHỦ XÁC NHẬN]
 - Làm móng gel: đọc ra 500.000, nét mờ. [CẦN CHỦ XÁC NHẬN]
 - Cắt tóc: phần dịch bị hình chậu che, đội tự dịch: Haircut / Стрижка / 헤어컷 / 剪髮.
@@ -24,3 +24,9 @@ Nguyên văn: "Giá phun mí mắt 1000 đến 1500 / Mày 1500 đến 2000 / M�
 - Hiểu đơn vị là nghìn đồng: 1.000.000 - 1.500.000; 1.500.000 - 2.000.000; 3.000.000 - 5.000.000. [CẦN CHỦ XÁC NHẬN]
 - Menu cũ không có mục phun nên thêm thành nhóm riêng ở dưới. Các giá khác giữ nguyên.
 - Tên nhóm và phần dịch 4 thứ tiếng do đội viết, cần người biết tiếng đọc lại. Ảnh minh họa do máy tạo.
+
+## Ảnh bảng đứng San Spa cơ sở 2 (chủ gửi, không kèm chữ)
+- Có thêm 2 nhóm chưa có trên menu A3: BODY THƯ GIÃN (7 món), GÓI KẾT HỢP (4 món). Đã chép vào `bang-dung-du-lieu-day-du.csv`.
+- Xác nhận được các giá: massage chân 90 phút 500.000; đá nóng 30 phút 250.000; móng gel 500.000.
+- Bảng đứng không có CẮT TÓC và nhóm PHUN.
+- [CẦN CHỦ XÁC NHẬN] Làm lại bảng đứng (khổ bao nhiêu) hay thêm 2 nhóm vào mặt sau menu A3.
