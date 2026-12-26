@@ -106,3 +106,8 @@ Nguyên văn (nhắn bằng giọng nói): "Anh muốn làm logo hộp đèn tr�
 Nguyên văn (nhắn bằng giọng nói): "Tạo ra cho anh vì không có LED á."
 - Cách hiểu: "viền không có LED". Bỏ đèn và dải mica trong viền, viền alu EV2005 trơn, rộng 40, nổi 40. KEN SPA và hai hộp đèn vẫn sáng. Chủ xác nhận: "Chỉ viền không có LED thôi".
 - Kích thước khác giữ nguyên. File: `thiet-ke/nen-alu-EV2019/mau-2-vien-khong-den/`.
+
+## CHỦ ĐÃ CHỐT MẪU
+Nguyên văn: "Chốt biển này" (bản viền không có LED).
+- Bộ file cho xưởng: `thiet-ke/CHOT-bien-ken-spa/` (bản vẽ cỡ thật 1:1 svg và pdf, tờ kích thước và vật liệu, hình ngày và đêm).
+- Chốt mẫu chưa phải lệnh cắt. Còn phải: đo chỗ treo tại tiệm; xưởng xác nhận cắt được nét logo hẹp nhất khoảng 3,7 mm; xưởng xác nhận độ bền ngoài trời của alu EV2019. Chưa mở thử trong CorelDRAW.
