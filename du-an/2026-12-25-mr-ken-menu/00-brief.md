@@ -59,13 +59,18 @@ Nguyên văn: "Thêm tiếng nga và trung". Chủ không nói rõ menu hay card
 - File có chữ HAN-TRUNG-ANH-NGA trong tên. Bản 3 thứ tiếng vẫn giữ.
 - 38 món, giá không đổi. Tên tiếng Trung do đội dịch. [CẦN KHÁCH XÁC NHẬN]. Font: Noto Sans SC.
 
-## Chỉnh: tiếng Nga lên đầu, chữ lớn; mỗi ly một trái một miếng (BẢN MỚI NHẤT)
+## Chỉnh: tiếng Nga lên đầu, chữ lớn; mỗi ly một trái một miếng
 Nguyên văn: "Ờ, cho tiếng Nga." / "Và tiếng Anh lên đầu." / "Tiếng Nga chữ bự." / "Tiếng Hàn tiếng Hàn chữ nhỏ. Xuống dưới." / "Mỗi ly nước. Có một miếng. Và một trái."
 - Thứ tự chữ: Nga (lớn nhất), Anh, Hàn, Trung (nhỏ). File có chữ NGA-ANH-HAN-TRUNG trong tên.
 - Thay cả 38 ảnh (ảnh tạo bằng AI trên Canva, không phải ảnh chụp món của quán): mỗi món một ly, một trái nguyên, một miếng cắt. Món mix: một trái nguyên của món này, một miếng cắt của món kia. Dừa lạnh nay là ly nước dừa có đá, một trái dừa, một miếng cùi.
 - Đã kiểm: 38 món, 38 giá giữ nguyên, lề 30 mm bốn cạnh, PDF 1 trang 700 x 1000 mm, ảnh từ 275 điểm/inch. Chưa mở thử trong CorelDRAW, chưa in thử.
 
-## Chỉnh: ruột ổi hồng thành trắng (BẢN MỚI NHẤT)
+## Chỉnh: ruột ổi hồng thành trắng
 Nguyên văn: "Đổi nửa trái ổi màu màu hồng thành màu trắng cho anh."
 - Đổi ở cả 4 chỗ có hình ổi: ô góc trên phải, ổi ép, dứa mix ổi, ô hình góc dưới phải. Chỉ chỉnh màu ruột ổi trên ảnh cũ, hạt vẫn vàng.
 - Đã kiểm: 38 món, 38 giá, chữ giữ nguyên, lề 30 mm bốn cạnh, PDF 1 trang. Chưa in thử, chưa mở thử trong CorelDRAW.
+
+## Chỉnh: thêm trái cây cho 4 món chủ khoanh đỏ (BẢN MỚI NHẤT)
+Nguyên văn: "Thêm trái, những trái, món vô, chỗ anh đã khoanh."
+- 4 món: cam mix cà rốt, xoài mix chuối, xoài mix dâu, chuối mix dâu. Thay ảnh mới (tạo bằng AI trên Canva), có đủ cả hai loại trái, vừa trái nguyên vừa miếng cắt.
+- Các món còn lại, tên, giá giữ nguyên. Đã kiểm: 38 món, 38 giá, lề 30 mm, PDF 1 trang 700 x 1000 mm. Chưa in thử, chưa mở thử trong CorelDRAW.
