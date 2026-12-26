@@ -74,3 +74,9 @@ Nguyên văn: "Hai salon nai mi. Chữ mi đổi là thành tiếng Anh." và "C
 - Dòng MASSAGE - BEAUTY - WELLNESS ở dưới giữ nguyên, nên chữ MASSAGE bị lặp hai lần. [CẦN CHỦ XÁC NHẬN]
 - Biển hiệu và card visit đã chốt vẫn ghi HAIR SALON • NAIL • MI, chưa đổi.
 - Đã bỏ file PDF, SVG cũ vì nội dung cũ. Chủ chốt mới lên file lại.
+
+## Bỏ chữ MASSAGE ở dòng nhỏ, thêm chữ Tỉnh (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn: "Ờ, Bỏ cho anh một chữ massage phía dưới đi. Chữ nhỏ đi." và "Anh đang nói menu là chữ An Giang là đổi thành tỉnh, để đổi thành chữ tỉnh An Giang."
+- Dòng nhỏ trên hai menu còn BEAUTY - WELLNESS.
+- Địa chỉ trên hai menu: S10 - SONASEA - 8, Tổ 5, Ấp Đường Bào, Xã Dương Tơ, Đặc Khu Phú Quốc, Tỉnh An Giang.
+- Card visit đã chốt vẫn ghi "An Giang", chưa đổi.
