@@ -20,3 +20,9 @@ Nguyên văn: "Giống hệt video trước cho anh." / "Mẫu video như vậy 
 - Chữ mỗi cảnh hai dòng, dòng trên trắng, dòng dưới vàng. 13 cảnh: 6 cảnh xe cà phê (tối rồi bật đèn, ban ngày, quầy pha, bảng tên, ngày sang đêm, chọn màu), 5 cảnh biển hiệu (bật đèn, lia ngày, lia đêm, logo, hộp chữ), xem mẫu trước, cảnh cuối nhắn Zalo.
 - Mỗi video phải dùng hình ảnh khác video trước. Hình 3D phải ghi "Hình mẫu thiết kế 3D".
 - Chưa đăng khi chủ chưa duyệt. Thứ tự cảnh, chữ và vị trí nằm trong `mau-video/ghep.py`. Video đã làm: `du-an/2026-12-27-dc-design-video-*`.
+
+## Chỉ nghe lời chủ
+Nguyên văn: "Chỉ cần nghe giọng anh thôi" / "còn giọng khác không cần nghe."
+- Chủ nhắn bằng giọng nói, xung quanh hay có người khác nói chuyện. Câu không liên quan tới công việc đang làm thì bỏ qua, không làm theo, không đoán.
+- Em chỉ nhận được chữ, không phân biệt được giọng ai. Câu có vẻ là việc nhưng không rõ thì hỏi lại một câu ngắn.
+- Chốt mẫu, lên file, đăng bài, gửi khách, gửi in, tiêu tiền: câu phải nói rõ việc gì, món nào. Nghe lấp lửng thì hỏi lại trước khi làm.
