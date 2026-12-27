@@ -7,17 +7,25 @@ Nguyên văn chủ: "Lấy các đổi lại hình ảnh các menu và các visi
 - [CẦN CHỦ XÁC NHẬN] Zalo 0373.93.24.27 và địa chỉ; các khách đồng ý cho dùng mẫu.
 - Chưa đăng: trang In Ấn Phú Quốc chưa nối vào Metricool (hiện chỉ có trang CHÓ & MÈO TUDIO). Đăng khi chủ xem video và bài viết rồi đồng ý.
 
-## Bài đăng (chờ duyệt)
-📋 MENU, BẢNG GIÁ, CARD VISIT TẠI PHÚ QUỐC
+Chủ (sau khi xem): "đăng cho anh Hòa thêm nội dung mô tả quảng cáo, mô tả video nữa nha." Bài dưới đây đã thêm hai phần đó.
 
-Quán nước, spa, tiệm nail cần menu rõ ràng, khách nhìn là chọn được ngay?
+## Bài đăng (bản 2)
+Tiêu đề video: Làm menu, bảng giá, card visit tại Phú Quốc | DC Design
 
-✅ Menu treo tường, menu ngang, menu A4 để bàn
-✅ Bảng giá đứng đặt trước cửa
+📋 LÀM MENU, BẢNG GIÁ, CARD VISIT TẠI PHÚ QUỐC
+
+Khách đứng trước quán mà không biết có món gì, giá bao nhiêu thì rất dễ đi luôn. Một tấm menu rõ ràng, có hình, có giá sẽ giúp khách chọn nhanh hơn.
+
+DC Design nhận thiết kế và làm:
+✅ Menu quán nước: món nào có hình món đó
+✅ Bảng giá đứng đặt trước cửa cho spa, tiệm nail
+✅ Menu ngang, menu A4 để bàn, cầm tay
 ✅ Card visit hai mặt, nhiều màu, nhiều kiểu
-✅ Làm được nhiều thứ tiếng: Việt, Anh, Nga, Hàn, Trung
+✅ Nhiều thứ tiếng: Việt, Anh, Nga, Hàn, Trung
 
-Xem mẫu trước, chốt mới làm.
+🎬 Trong video: menu nước treo tường, bảng giá spa đặt trước cửa, menu tiệm nail để bàn và các mẫu card visit. Đây là hình mẫu thiết kế, tên quán, màu sắc và nội dung đổi theo ý bạn.
+
+👉 Cách làm: gửi nội dung và kích thước, xem mẫu trước, chốt mới làm.
 
 📲 Nhắn Zalo: 0373.93.24.27
 📍 Xưởng Quảng Cáo Phú Quốc – DC Design
