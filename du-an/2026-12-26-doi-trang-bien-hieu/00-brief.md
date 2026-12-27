@@ -15,3 +15,15 @@ Phạm vi: chỉ phần chữ "Bakery & Coffee" và đường lượn dưới. L
 - Các góc trong chữ và lỗ nhỏ vẽ bén lại, vì hình gốc chỗ đó bị vuông, rỗ.
 - Trạng thái: BẢN DUYỆT, chưa xuất file chính thức. Bản nháp svg và pdf để trong `thiet-ke/`. Chưa mở thử trong CorelDRAW.
 - Lưu ý cho biển cũ: "Duong Đông" thiếu dấu, phải là "Dương Đông".
+
+## Sửa ngày 27/12: nét mập, tròn
+Nguyên văn của chủ:
+- "Chỉnh lại đường vector cho thẳng và nét chữ mập cho anh." / "Gỡ mẫu trước khi vector cho anh."
+- "Anh lấy ảnh ở trên." (hiểu là: theo chữ vàng gốc) / "Có thể làm đường nét vector đẹp hơn một tí cho anh."
+- "Em chỉnh lại đường nét của Coffee cho anh." / "em cho đúng chữ ghép và hai hai lỗ ở trên" (hiểu là: hai chữ f, mỗi chữ có lỗ ở vòng trên)
+- "Đường, đường nét mượt. Và tròn." / "Anh thấy chữ coffee chưa tròn á." / "Và chữ và. Chỉnh lại cho anh để tròn lại." / "Chữ Bakery cũng vậy luôn."
+- "Hai lần gạch em tách riêng ra chữ y cho anh." / "Không trùng với chữ y."
+
+- Mẫu mới: `thiet-ke/chu-bakery-coffee-net-map-tron-BAN-DUYET.png`. Cỡ 2620 × 563 mm. Thân chữ k từ khoảng 42 lên 51 mm. Nét gạch cách chữ y khoảng 16 mm.
+- Trạng thái: BẢN DUYỆT, CHƯA CHỐT, chưa xuất vector. Hình chữ đang làm lưu ở `nguon/`. Bản nét mỏng cũ nằm trong `thiet-ke/ban-cu-net-mong/`, không dùng nữa.
+- [CẦN XÁC NHẬN] cỡ chữ: tờ cũ ghi 2620 × 586 mm, tính cả viền trắng.
