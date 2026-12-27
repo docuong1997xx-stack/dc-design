@@ -112,7 +112,7 @@ Nguyên văn: "Chốt biển này" (bản viền không có LED).
 - Bộ file cho xưởng: `thiet-ke/CHOT-bien-ken-spa/` (bản vẽ cỡ thật 1:1 svg và pdf, tờ kích thước và vật liệu, hình ngày và đêm).
 - Chốt mẫu chưa phải lệnh cắt. Còn phải: đo chỗ treo tại tiệm; xưởng xác nhận cắt được nét logo hẹp nhất khoảng 3,7 mm; xưởng xác nhận độ bền ngoài trời của alu EV2019. Chưa mở thử trong CorelDRAW.
 
-## Thêm chữ PHUN MÔI, CẮT TÓC (BẢN MỚI NHẤT, CHƯA CHỐT)
+## Thêm chữ PHUN MÔI, CẮT TÓC (CHỦ ĐÃ BỎ)
 Nguyên văn (nhắn bằng giọng nói): "Anh thêm chữ vô." / "Thêm chữ phùng mồi phía dưới chữ này mi." / "Và cắt tóc."
 - Cách hiểu: thêm dòng PHUN MÔI • CẮT TÓC dưới dòng NAIL • MI, trong hộp đèn bên phải. [CẦN CHỦ XÁC NHẬN]
 - Hộp giữ 1342 x 490. Chữ HAIR SALON và NAIL • MI cao 105 (trước 128) để đủ chỗ; dòng mới cao 76, rộng 1220.
@@ -120,3 +120,9 @@ Nguyên văn (nhắn bằng giọng nói): "Anh thêm chữ vô." / "Thêm chữ
 - Dấu trên chữ nhỏ, xưởng cần xem cắt lộng được không. [CẦN XƯỞNG XÁC NHẬN]
 - Ảnh xem trước: `thiet-ke/them-chu-CHUA-CHOT/`.
 - Nguyên văn: "Lên 3D có đèn cho anh." / "Lên 3D nguyên cái bảng cho anh." Đã dựng hai hình ban đêm có đèn, trong cùng thư mục. Mặt tiền trong hình là giả định, không phải mặt tiền thật.
+
+## Quay lại biển cũ, MI đổi thành EYELASH, bản 2D kích thước (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn (nhắn bằng giọng nói): "Quay lại biển cũ cho anh." / "Bỏ khung mồi với cắt tóc." / "Đổi chữ mi thành tiếng Anh." / "Chỉ lên 2D kích thước." / "Kích thước chữ này qua chữ kia." / "Từ dưới lên mấy chữ bao nhiêu." / "Chữ tổng chữ Ken bao nhiêu, chữ ba bao nhiêu." / "Và tổng chữ Ken ba bao nhiêu."
+- Bỏ dòng PHUN MÔI • CẮT TÓC. Hộp bên phải: HAIR SALON (cao 127) / NAIL • EYELASH (cao 99), cùng rộng 1220. Hộp giữ 1342 x 490.
+- KEN rộng 1286, SPA rộng 1184, cách nhau 194, tổng 2664. Rộng K 434, E 345, N 401, S 309, P 369, A 407. Khoảng cách K-E 52, E-N 54, S-P 74, P-A 25. Từ đáy biển lên chân chữ 101 (E và S thấp hơn 10).
+- Ảnh: `thiet-ke/doi-eyelash-CHUA-CHOT/`. Bộ file `thiet-ke/CHOT-bien-ken-spa/` vẫn ghi MI: chờ chủ chốt bản này mới lên file vector mới.
