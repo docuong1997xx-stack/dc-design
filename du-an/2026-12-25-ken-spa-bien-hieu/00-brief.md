@@ -111,3 +111,11 @@ Nguyên văn (nhắn bằng giọng nói): "Tạo ra cho anh vì không có LED 
 Nguyên văn: "Chốt biển này" (bản viền không có LED).
 - Bộ file cho xưởng: `thiet-ke/CHOT-bien-ken-spa/` (bản vẽ cỡ thật 1:1 svg và pdf, tờ kích thước và vật liệu, hình ngày và đêm).
 - Chốt mẫu chưa phải lệnh cắt. Còn phải: đo chỗ treo tại tiệm; xưởng xác nhận cắt được nét logo hẹp nhất khoảng 3,7 mm; xưởng xác nhận độ bền ngoài trời của alu EV2019. Chưa mở thử trong CorelDRAW.
+
+## Thêm chữ PHUN MÔI, CẮT TÓC (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn (nhắn bằng giọng nói): "Anh thêm chữ vô." / "Thêm chữ phùng mồi phía dưới chữ này mi." / "Và cắt tóc."
+- Cách hiểu: thêm dòng PHUN MÔI • CẮT TÓC dưới dòng NAIL • MI, trong hộp đèn bên phải. [CẦN CHỦ XÁC NHẬN]
+- Hộp giữ 1342 x 490. Chữ HAIR SALON và NAIL • MI cao 105 (trước 128) để đủ chỗ; dòng mới cao 76, rộng 1220.
+- Các phần khác giữ nguyên. Bộ file trong `thiet-ke/CHOT-bien-ken-spa/` là bản chốt trước, chưa có dòng này: chưa đưa xưởng cắt khi chủ chưa chốt lại.
+- Dấu trên chữ nhỏ, xưởng cần xem cắt lộng được không. [CẦN XƯỞNG XÁC NHẬN]
+- Ảnh xem trước: `thiet-ke/them-chu-CHUA-CHOT/`.
