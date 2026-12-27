@@ -126,3 +126,4 @@ Nguyên văn (nhắn bằng giọng nói): "Quay lại biển cũ cho anh." / "B
 - Bỏ dòng PHUN MÔI • CẮT TÓC. Hộp bên phải: HAIR SALON (cao 127) / NAIL • EYELASH (cao 99), cùng rộng 1220. Hộp giữ 1342 x 490.
 - KEN rộng 1286, SPA rộng 1184, cách nhau 194, tổng 2664. Rộng K 434, E 345, N 401, S 309, P 369, A 407. Khoảng cách K-E 52, E-N 54, S-P 74, P-A 25. Từ đáy biển lên chân chữ 101 (E và S thấp hơn 10).
 - Ảnh: `thiet-ke/doi-eyelash-CHUA-CHOT/`. Bộ file `thiet-ke/CHOT-bien-ken-spa/` vẫn ghi MI: chờ chủ chốt bản này mới lên file vector mới.
+- "Đo luôn kích thước chữ can. Riêng chữ spa riêng.": thêm hình đo riêng chữ KEN và riêng chữ SPA, trong cùng thư mục.
