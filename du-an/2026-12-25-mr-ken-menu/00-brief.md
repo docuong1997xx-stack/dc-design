@@ -81,8 +81,16 @@ Nguyên văn: gửi hình poster MANGO TOWER của quán khác; "special dish"; 
 - Ly thủy tinh giống các ly trong menu, không có tô xoài ở trên (hình tạo bằng AI trên Canva).
 - Đã kiểm: 39 món, 39 giá, chỉ ô này khác bản trước, lề 30 mm, PDF 1 trang. Tên Nga, Hàn, Trung do em dịch, cần người rành tiếng xem lại. Chưa in thử, chưa mở thử trong CorelDRAW.
 
-## Chỉnh: ly Mango Tower có tô xoài trở lại (BẢN MỚI NHẤT, CHƯA CHỐT)
+## Chỉnh: ly Mango Tower có tô xoài trở lại
 Nguyên văn: gửi lại hình poster MANGO TOWER; "Thay ly này vào"; "vào ly nước màu đỏ cho anh. Nền màu đỏ."; "Không không, đổi vào ly 70k nè."
 - Ô đỏ 70.000: ly có tô xoài ở trên và ống hút, thay ly thủy tinh. Bỏ nhãn của quán khác trên ly. Hình tạo bằng AI trên Canva.
 - 39 món và giá giữ nguyên, chỉ hình trong ô này đổi.
 - Đã bỏ PDF, SVG cũ của bản bốn thứ tiếng vì còn ly cũ. Chủ chốt mới lên file lại.
+
+## Chỉnh: thêm 7 loại trái cây cắt sẵn (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn: gửi hình các tô trái cây cắt sẵn, gạch đỏ bỏ một loại; "Thêm cái này vô chỗ trống giùm anh, thay thế mấy liên Ghê á." (hiểu là "thay thế mấy ly kia")
+- Đặt vào ô góc dưới bên phải, thay ba ly trang trí không phải món. 7 loại: xoài chín, thơm, táo, dưa hấu, ổi, thanh long, dưa lưới. Bỏ loại chủ gạch đỏ.
+- Tên Nga, Anh, Hàn chép theo hình chủ gửi. Tiếng Trung do em thêm, cần người rành tiếng xem lại.
+- Chưa có giá: [CẦN CHỦ CHO GIÁ]. Trong hình cạnh dưa lưới có "+ 15.0…" bị cắt mất, chưa đưa vào menu.
+- Hình trái cây cắt từ ảnh chủ gửi, ảnh nhỏ, in ra khoảng 21 mm mỗi tô. Có ảnh gốc nét hơn thì thay.
+- Đã so với bản trước: chỉ ô này đổi, 39 món và giá giữ nguyên.
