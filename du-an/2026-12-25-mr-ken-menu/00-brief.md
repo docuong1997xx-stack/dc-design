@@ -75,8 +75,14 @@ Nguyên văn: "Thêm trái, những trái, món vô, chỗ anh đã khoanh."
 - 4 món: cam mix cà rốt, xoài mix chuối, xoài mix dâu, chuối mix dâu. Thay ảnh mới (tạo bằng AI trên Canva), có đủ cả hai loại trái, vừa trái nguyên vừa miếng cắt.
 - Các món còn lại, tên, giá giữ nguyên. Đã kiểm: 38 món, 38 giá, lề 30 mm, PDF 1 trang 700 x 1000 mm. Chưa in thử, chưa mở thử trong CorelDRAW.
 
-## Chỉnh: thêm món đặc biệt Mango Tower (BẢN MỚI NHẤT)
+## Chỉnh: thêm món đặc biệt Mango Tower
 Nguyên văn: gửi hình poster MANGO TOWER của quán khác; "special dish"; "Món đó 70. Bảy mươi ngàn."; "Rồi thêm vô cho anh."; "Bỏ cái tô xoài trên đầu cho anh."; "Lấy mẫu ly giống như menu."
 - Ô đỏ viền vàng, nhãn SPECIAL DISH, cuối cột nước ép, thay ô hình trang trí. Giá 70.000.
 - Ly thủy tinh giống các ly trong menu, không có tô xoài ở trên (hình tạo bằng AI trên Canva).
 - Đã kiểm: 39 món, 39 giá, chỉ ô này khác bản trước, lề 30 mm, PDF 1 trang. Tên Nga, Hàn, Trung do em dịch, cần người rành tiếng xem lại. Chưa in thử, chưa mở thử trong CorelDRAW.
+
+## Chỉnh: ly Mango Tower có tô xoài trở lại (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn: gửi lại hình poster MANGO TOWER; "Thay ly này vào"; "vào ly nước màu đỏ cho anh. Nền màu đỏ."; "Không không, đổi vào ly 70k nè."
+- Ô đỏ 70.000: ly có tô xoài ở trên và ống hút, thay ly thủy tinh. Bỏ nhãn của quán khác trên ly. Hình tạo bằng AI trên Canva.
+- 39 món và giá giữ nguyên, chỉ hình trong ô này đổi.
+- Đã bỏ PDF, SVG cũ của bản bốn thứ tiếng vì còn ly cũ. Chủ chốt mới lên file lại.
