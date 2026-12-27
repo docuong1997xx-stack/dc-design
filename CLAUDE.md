@@ -12,3 +12,11 @@ Nguyên văn: "Chỉ khi giờ nào chốt mới được lên file."
 Nguyên văn: "Chỉ tạo mỗi thứ một file, đừng tạo file nhiều quá tốn token."
 - Xem trước: mỗi món gửi một ảnh. Sau khi chốt: mỗi món giao một file PDF vector (nhiều mặt thì gộp chung một PDF).
 - Không tự làm thêm SVG, hình ngày đêm, tờ kích thước riêng hay bản phụ, trừ khi chủ yêu cầu.
+
+## Mẫu video quảng cáo DC Design
+Nguyên văn: "Giống hệt video trước cho anh." / "Mẫu video như vậy em ghi nhớ vào." / "Lấy hình ảnh khác cho anh nhé."
+- Chủ nói làm thêm video thì làm theo đúng mẫu này, không hỏi lại kiểu: dọc 1080 x 1920 toàn màn hình, 60 giây, không nhạc, đăng Facebook. Một file MP4.
+- Trên cùng: ô đỏ "DC DESIGN" và "Xưởng Quảng Cáo Phú Quốc". Dưới: thanh đỏ Zalo 0373.93.24.27. Hai phần này hiện suốt video.
+- Chữ mỗi cảnh hai dòng, dòng trên trắng, dòng dưới vàng. 13 cảnh: 6 cảnh xe cà phê (tối rồi bật đèn, ban ngày, quầy pha, bảng tên, ngày sang đêm, chọn màu), 5 cảnh biển hiệu (bật đèn, lia ngày, lia đêm, logo, hộp chữ), xem mẫu trước, cảnh cuối nhắn Zalo.
+- Mỗi video phải dùng hình ảnh khác video trước. Hình 3D phải ghi "Hình mẫu thiết kế 3D".
+- Chưa đăng khi chủ chưa duyệt. Thứ tự cảnh, chữ và vị trí nằm trong `mau-video/ghep.py`. Video đã làm: `du-an/2026-12-27-dc-design-video-*`.
