@@ -121,9 +121,15 @@ Nguyên văn (nhắn bằng giọng nói): "Anh thêm chữ vô." / "Thêm chữ
 - Ảnh xem trước: `thiet-ke/them-chu-CHUA-CHOT/`.
 - Nguyên văn: "Lên 3D có đèn cho anh." / "Lên 3D nguyên cái bảng cho anh." Đã dựng hai hình ban đêm có đèn, trong cùng thư mục. Mặt tiền trong hình là giả định, không phải mặt tiền thật.
 
-## Quay lại biển cũ, MI đổi thành EYELASH, bản 2D kích thước (BẢN MỚI NHẤT, CHƯA CHỐT)
+## Quay lại biển cũ, MI đổi thành EYELASH, bản 2D kích thước (đã chốt, xem phần dưới)
 Nguyên văn (nhắn bằng giọng nói): "Quay lại biển cũ cho anh." / "Bỏ khung mồi với cắt tóc." / "Đổi chữ mi thành tiếng Anh." / "Chỉ lên 2D kích thước." / "Kích thước chữ này qua chữ kia." / "Từ dưới lên mấy chữ bao nhiêu." / "Chữ tổng chữ Ken bao nhiêu, chữ ba bao nhiêu." / "Và tổng chữ Ken ba bao nhiêu."
 - Bỏ dòng PHUN MÔI • CẮT TÓC. Hộp bên phải: HAIR SALON (cao 127) / NAIL • EYELASH (cao 99), cùng rộng 1220. Hộp giữ 1342 x 490.
 - KEN rộng 1286, SPA rộng 1184, cách nhau 194, tổng 2664. Rộng K 434, E 345, N 401, S 309, P 369, A 407. Khoảng cách K-E 52, E-N 54, S-P 74, P-A 25. Từ đáy biển lên chân chữ 101 (E và S thấp hơn 10).
 - Ảnh: `thiet-ke/doi-eyelash-CHUA-CHOT/`. Bộ file `thiet-ke/CHOT-bien-ken-spa/` vẫn ghi MI: chờ chủ chốt bản này mới lên file vector mới.
 - "Đo luôn kích thước chữ can. Riêng chữ spa riêng.": thêm hình đo riêng chữ KEN và riêng chữ SPA, trong cùng thư mục.
+
+## CHỦ CHỐT BẢN EYELASH, ĐÃ LÊN FILE VECTOR (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "Lên Firewater cho anh." Trả lời câu hỏi chốt để lên file vector; hiểu là "lên file vector".
+- Bộ file `thiet-ke/CHOT-bien-ken-spa/` đã thay bằng bản HAIR SALON / NAIL • EYELASH: svg và pdf cỡ thật 5000 x 600, tờ kích thước vật liệu, tờ đo riêng KEN và SPA, hình ngày và đêm. Bản ghi MI chỉ còn trong lịch sử kho.
+- Đã kiểm: toàn bộ là nét vector, không còn chữ sống, không ảnh nhúng, không nét chồng trong hộp dịch vụ, pdf giống ảnh đã duyệt.
+- Chưa làm: mở thử trong CorelDRAW; đo chỗ treo tại tiệm; xưởng xác nhận khe logo hẹp nhất khoảng 3,7 mm và độ bền ngoài trời của alu EV2019. Chốt mẫu chưa phải lệnh cắt.
