@@ -14,6 +14,9 @@ import sua
 import tron; tron.tron(S)
 S['B'][0][1]=[143,427,58]
 G={k:unary_union([N.quet(q) for q in v]) for k,v in S.items()}
+import coffee
+for k in('C','o','f1','f2','ngang','e2','e3'): G.pop(k)
+G.update(coffee.coffee())
 Y=G['y']; chu=N.don(unary_union([g for k,g in G.items() if k!='luon']),sua.LOM,3)
 gach=G['luon'].difference(Y.buffer(HO)) if (HO:=16) else 0
 gan=Y.buffer(70); xa=gach.difference(gan.buffer(-25)); gach=unary_union([gach.buffer(-13,quad_segs=48).buffer(13,quad_segs=48).intersection(gan),xa])
@@ -27,7 +30,7 @@ def vuottron(G,sg):
     for p in getattr(G,'geoms',[G]):
         R=[]
         for r in [p.exterior,*p.interiors]:
-            n=int(r.length); q=np.array([r.interpolate(i/n,normalized=True).coords[0] for i in range(n)]); a=gaussian_filter1d(q,sg,axis=0,mode='wrap'); b=gaussian_filter1d(a,sg,axis=0,mode='wrap'); R.append(2*a-b)
+            n=int(r.length); q=np.array([r.interpolate(i/n,normalized=True).coords[0] for i in range(n)]); a=gaussian_filter1d(q,sg,axis=0,mode='wrap'); b=gaussian_filter1d(a,sg,axis=0,mode='wrap'); R.append(a)
         out.append(Polygon(R[0],R[1:]))
     return unary_union(out)
 chu=vuottron(chu,sua.TRON); gach=vuottron(gach,3)

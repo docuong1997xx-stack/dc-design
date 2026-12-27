@@ -27,3 +27,4 @@ Nguyên văn của chủ:
 - Mẫu mới: `thiet-ke/chu-bakery-coffee-net-map-tron-BAN-DUYET.png`. Cỡ 2620 × 563 mm. Thân chữ k từ khoảng 42 lên 51 mm. Nét gạch cách chữ y khoảng 16 mm.
 - Trạng thái: BẢN DUYỆT, CHƯA CHỐT, chưa xuất vector. Hình chữ đang làm lưu ở `nguon/`. Bản nét mỏng cũ nằm trong `thiet-ke/ban-cu-net-mong/`, không dùng nữa.
 - [CẦN XÁC NHẬN] cỡ chữ: tờ cũ ghi 2620 × 586 mm, tính cả viền trắng.
+- Sửa tiếp: "Chỉnh dừng nét lại cấp phi lại cho anh." (hiểu là: chỉnh đường nét chữ Coffee lại). Đã vẽ lại hẳn chữ Coffee bằng đường cong liền, cỡ vẫn 2620 × 563 mm. Vẫn BẢN DUYỆT, CHƯA CHỐT.
