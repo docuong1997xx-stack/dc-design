@@ -37,8 +37,14 @@ Nguyên văn: "Chốt mẫu card visit, em lên file cho anh." và "Lên file ve
 File giao: PDF 2 mặt và 2 file SVG, khổ 90 x 54 mm sau xén, chừa xén 2 mm mỗi cạnh. Chữ, logo, nền là nét vector, không còn chữ sống. Ảnh hoa và 7 ảnh dịch vụ là ảnh thường nhúng trong file. Giữ ảnh hiện tại.
 Chưa gửi in, chưa in thử, chưa mở thử trong CorelDRAW, màu là màu màn hình.
 
-## MI đổi thành EYELASH (BẢN MỚI NHẤT, CHƯA CHỐT)
+## MI đổi thành EYELASH (đã chốt, xem phần cuối)
 Nguyên văn (nhắn bằng giọng nói): "Chữ My đổi lại thành tiếng Anh cho anh."
 - Mặt trước: dòng dưới tên thành "HAIR SALON • NAIL • EYELASH". Mặt sau và mọi thứ khác giữ nguyên.
 - Địa chỉ vẫn ghi "An Giang" vì chủ chưa trả lời có thêm chữ "Tỉnh" hay không.
 - Ảnh xem: `thiet-ke/doi-eyelash-CHUA-CHOT/`. Bộ `thiet-ke/CHOT-card-ken-spa/` vẫn ghi MI, đừng in. Chờ chủ chốt mới lên file mới.
+
+## CHỦ CHỐT BẢN EYELASH, ĐÃ LÊN FILE VECTOR (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "Bạn mở tất cả đều chốt, lên thiết kế file vector trên." Trả lời câu hỏi chốt hai menu và card visit Ken Spa.
+- Bộ `thiet-ke/CHOT-card-ken-spa/` đã thay bằng bản HAIR SALON • NAIL • EYELASH: PDF 2 mặt, 2 SVG, khổ sau xén 90 x 54 mm, chừa xén 2 mm. Bản MI chỉ còn trong lịch sử kho.
+- Địa chỉ ghi "An Giang" đúng như bản chủ chốt (menu ghi "Tỉnh An Giang").
+- Trước khi in: in thử một tấm vì ảnh lấy từ ảnh chụp card cũ. Chưa gửi in.

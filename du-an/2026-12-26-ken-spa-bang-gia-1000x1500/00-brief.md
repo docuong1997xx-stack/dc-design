@@ -65,15 +65,21 @@ Nguyên văn: "Anh lấy nền đỡ đô, bỏ hai nền ken thôi." Hiểu là
 ## Xác nhận giá phun
 Chủ trả lời "Ok." khi được hỏi lại: mí 1.000.000 - 1.500.000, mày 1.500.000 - 2.000.000, môi 3.000.000 - 5.000.000. Menu CHƯA CHỐT, chưa gửi in.
 
-## Đổi dòng dưới chữ KEN SPA (BẢN MỚI NHẤT, CHƯA CHỐT)
+## Đổi dòng dưới chữ KEN SPA (đã chốt, xem phần cuối)
 Nguyên văn: "Hai salon nai mi. Chữ mi đổi là thành tiếng Anh." và "Còn chữ hai salon đổi là thành chữ massage. Chứ chữ Canxiba."
 - Dòng dưới KEN SPA trên hai menu: MASSAGE • NAIL • EYELASH. Chữ KEN SPA giữ nguyên.
 - Dòng MASSAGE - BEAUTY - WELLNESS ở dưới giữ nguyên, nên chữ MASSAGE bị lặp hai lần. [CẦN CHỦ XÁC NHẬN]
 - Biển hiệu và card visit đã chốt vẫn ghi HAIR SALON • NAIL • MI, chưa đổi.
 - Đã bỏ file PDF, SVG cũ vì nội dung cũ. Chủ chốt mới lên file lại.
 
-## Bỏ chữ MASSAGE ở dòng nhỏ, thêm chữ Tỉnh (BẢN MỚI NHẤT, CHƯA CHỐT)
+## Bỏ chữ MASSAGE ở dòng nhỏ, thêm chữ Tỉnh (đã chốt, xem phần cuối)
 Nguyên văn: "Ờ, Bỏ cho anh một chữ massage phía dưới đi. Chữ nhỏ đi." và "Anh đang nói menu là chữ An Giang là đổi thành tỉnh, để đổi thành chữ tỉnh An Giang."
 - Dòng nhỏ trên hai menu còn BEAUTY - WELLNESS.
 - Địa chỉ trên hai menu: S10 - SONASEA - 8, Tổ 5, Ấp Đường Bào, Xã Dương Tơ, Đặc Khu Phú Quốc, Tỉnh An Giang.
 - Card visit đã chốt vẫn ghi "An Giang", chưa đổi.
+
+## CHỦ CHỐT, ĐÃ LÊN FILE VECTOR (BẢN MỚI NHẤT)
+Nguyên văn (nhắn bằng giọng nói): "Bạn mở tất cả đều chốt, lên thiết kế file vector trên." Trả lời câu hỏi chốt hai menu và card visit Ken Spa.
+- File: `thiet-ke/CHOT-menu-doc-ken-spa/`, PDF và SVG, khổ sau xén 1000 x 1500 mm, chừa xén 10 mm mỗi cạnh. 25 dịch vụ, 46 giá khớp bảng nội dung.
+- Chữ, logo, khung là nét vector; ảnh dịch vụ là ảnh thường nhúng trong file.
+- Trước khi in: đo lọt lòng khung treo; người rành tiếng Nga, Hàn, Trung đọc lại; mở thử CorelDRAW; in thử màu. Chưa gửi in.
