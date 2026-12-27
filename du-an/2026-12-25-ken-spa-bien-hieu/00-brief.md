@@ -140,3 +140,9 @@ Nguyên văn (nhắn bằng giọng nói): "Đổi lại, lên, 2D kích thướ
 - Từ trái qua: 75, logo 390, 45, KEN SPA 1680, 45, hộp dịch vụ 690 x 300, 75. Chữ KEN SPA cao khoảng 250 (bản 5 mét: 398). HAIR SALON cao 65, NAIL • EYELASH cao 50.
 - Khe logo hẹp nhất còn khoảng 2,9 mm (bản 5 mét: 3,7). [CẦN XƯỞNG XÁC NHẬN cắt được không]
 - File vector trong `thiet-ke/CHOT-bien-ken-spa/` vẫn là khổ 5 mét. Chỉ lên vector khổ 3 mét khi chủ chốt.
+
+## Gộp 4 file Ken Spa thành một, có kích thước
+Nguyên văn (nhắn bằng giọng nói): "Em tạo 4 file, gộp chung là tạo một file Corel X7 cho anh." / "Có để kích thước tất cả cho anh." / "Em gấp gọn, chỉ ít hình ảnh thôi." / "Cái nào cần thiết phải làm."
+- File: `thiet-ke/GOP-4-file-ken-spa/ken-spa-gop-4-file-co-kich-thuoc.pdf`, một trang 5080 x 2890 mm, cỡ thật 1:1: biển 5 m, menu dọc, menu ngang, card 2 mặt (đều là bản đã chốt, không đổi nội dung).
+- Kích thước màu xanh nằm ngoài hình, đã chuyển thành nét. Xóa phần xanh trước khi in, cắt.
+- Đây là PDF vector, chưa phải file .cdr. Muốn có .cdr bản X7: mở bằng Corel 2022 trên máy chủ rồi lưu xuống phiên bản 17. Chưa mở thử trong CorelDRAW.
