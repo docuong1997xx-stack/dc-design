@@ -133,3 +133,10 @@ Nguyên văn (nhắn bằng giọng nói): "Lên Firewater cho anh." Trả lời
 - Bộ file `thiet-ke/CHOT-bien-ken-spa/` đã thay bằng bản HAIR SALON / NAIL • EYELASH: svg và pdf cỡ thật 5000 x 600, tờ kích thước vật liệu, tờ đo riêng KEN và SPA, hình ngày và đêm. Bản ghi MI chỉ còn trong lịch sử kho.
 - Đã kiểm: toàn bộ là nét vector, không còn chữ sống, không ảnh nhúng, không nét chồng trong hộp dịch vụ, pdf giống ảnh đã duyệt.
 - Chưa làm: mở thử trong CorelDRAW; đo chỗ treo tại tiệm; xưởng xác nhận khe logo hẹp nhất khoảng 3,7 mm và độ bền ngoài trời của alu EV2019. Chốt mẫu chưa phải lệnh cắt.
+
+## Đổi khổ 3 mét x 60 cm (CHƯA CHỐT)
+Nguyên văn (nhắn bằng giọng nói): "Đổi lại, lên, 2D kích thước đổi lại cho anh là ngang 3 mét." / "Cao 60 cm." / "Lên 2D kích thước cho anh."
+- Giữ cách xếp cũ: logo trái, KEN SPA giữa, hộp dịch vụ phải. Vật liệu, độ nổi, viền giữ nguyên.
+- Từ trái qua: 75, logo 390, 45, KEN SPA 1680, 45, hộp dịch vụ 690 x 300, 75. Chữ KEN SPA cao khoảng 250 (bản 5 mét: 398). HAIR SALON cao 65, NAIL • EYELASH cao 50.
+- Khe logo hẹp nhất còn khoảng 2,9 mm (bản 5 mét: 3,7). [CẦN XƯỞNG XÁC NHẬN cắt được không]
+- File vector trong `thiet-ke/CHOT-bien-ken-spa/` vẫn là khổ 5 mét. Chỉ lên vector khổ 3 mét khi chủ chốt.
