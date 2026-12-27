@@ -7,3 +7,8 @@ Nguyên văn chủ (nhắn bằng giọng nói): "Tạo cho anh một video qu�
 - Toàn bộ là hình 3D, có ghi "Hình mẫu thiết kế 3D". Xe cà phê là mẫu tự dựng, chưa phải xe đã làm.
 - Có dùng mẫu biển Ken Spa ở giây 33 đến 52. [CẦN CHỦ XÁC NHẬN được dùng]
 - Chưa đăng. Chỉ đăng khi chủ duyệt video, bài viết, trang và giờ đăng.
+
+## Video 2 (BẢN DUYỆT)
+Nguyên văn chủ: "Tạo cho anh thêm một video quảng cáo nữa." / "Giống hệt video trước cho anh." / "Lấy hình ảnh khác cho anh nhé." / "Mẫu giữ nguyên nhưng mà lấy hình ảnh khác."
+- File: `video-xe-ca-phe-bien-hieu-2.mp4`. Chữ, bố cục, thời lượng như video 1; hình mới: xe gỗ đen cam COFFEE, xe xanh dương CÀ PHÊ SỮA ĐÁ, biển DC DESIGN nền đen viền đỏ, biển nhà hàng HẢI SẢN (tiệm mẫu tự đặt, không phải khách thật).
+- Chưa đăng.
