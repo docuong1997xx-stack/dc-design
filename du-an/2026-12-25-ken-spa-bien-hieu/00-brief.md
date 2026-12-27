@@ -119,3 +119,4 @@ Nguyên văn (nhắn bằng giọng nói): "Anh thêm chữ vô." / "Thêm chữ
 - Các phần khác giữ nguyên. Bộ file trong `thiet-ke/CHOT-bien-ken-spa/` là bản chốt trước, chưa có dòng này: chưa đưa xưởng cắt khi chủ chưa chốt lại.
 - Dấu trên chữ nhỏ, xưởng cần xem cắt lộng được không. [CẦN XƯỞNG XÁC NHẬN]
 - Ảnh xem trước: `thiet-ke/them-chu-CHUA-CHOT/`.
+- Nguyên văn: "Lên 3D có đèn cho anh." / "Lên 3D nguyên cái bảng cho anh." Đã dựng hai hình ban đêm có đèn, trong cùng thư mục. Mặt tiền trong hình là giả định, không phải mặt tiền thật.
