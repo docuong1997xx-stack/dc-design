@@ -36,3 +36,9 @@ Chủ dặn thêm sau khi chốt: "Thêm cho anh cắt tóc bên dịch vụ." M
 Nguyên văn: "Chốt mẫu card visit, em lên file cho anh." và "Lên file vector." Bản có cắt tóc là bản chốt.
 File giao: PDF 2 mặt và 2 file SVG, khổ 90 x 54 mm sau xén, chừa xén 2 mm mỗi cạnh. Chữ, logo, nền là nét vector, không còn chữ sống. Ảnh hoa và 7 ảnh dịch vụ là ảnh thường nhúng trong file. Giữ ảnh hiện tại.
 Chưa gửi in, chưa in thử, chưa mở thử trong CorelDRAW, màu là màu màn hình.
+
+## MI đổi thành EYELASH (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn (nhắn bằng giọng nói): "Chữ My đổi lại thành tiếng Anh cho anh."
+- Mặt trước: dòng dưới tên thành "HAIR SALON • NAIL • EYELASH". Mặt sau và mọi thứ khác giữ nguyên.
+- Địa chỉ vẫn ghi "An Giang" vì chủ chưa trả lời có thêm chữ "Tỉnh" hay không.
+- Ảnh xem: `thiet-ke/doi-eyelash-CHUA-CHOT/`. Bộ `thiet-ke/CHOT-card-ken-spa/` vẫn ghi MI, đừng in. Chờ chủ chốt mới lên file mới.
