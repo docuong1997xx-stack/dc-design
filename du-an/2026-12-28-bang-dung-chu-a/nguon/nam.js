@@ -1,0 +1,1 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:2920,height:2600}});await p.goto('file://'+__dirname+'/to.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);await(await p.$('#a')).screenshot({path:'bang-dung-chu-a-5-mau.png'});await b.close()})()

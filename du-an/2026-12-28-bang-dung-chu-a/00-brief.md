@@ -17,3 +17,8 @@ Nguyên văn chủ: "Bỏ cái hộp màu xanh cho anh."
 ## Chỉ tấm biển
 Nguyên văn chủ: "Thiết kế bảng hiệu chữ A đó cho anh." / "Không cần phải thiết kế luôn nguyên khung, chỉ thiết kế nguyên tấm biển menu là được." / "Thiết kế mẫu là được."
 - Từ đây chỉ làm 2 tấm tranh, không vẽ khung và đế. Chưa có tên món, giá, tên tiệm.
+
+## 5 mẫu tấm biển
+Nguyên văn chủ: "Em cho anh 5 mẫu." / "Lấy nội dung anh mới vừa gửi."
+- Đã làm 5 mẫu, mỗi mẫu 2 mặt: 1 xanh đậm, 2 vàng, 3 hồng, 4 xanh biển, 5 kem màu nước.
+- Nội dung chủ nói mới gửi: em chỉ nhận được một cái tên, không có chữ hay hình khác. Tạm dùng chữ trong ảnh bảng "hello SUMMER". [CẦN CHỦ CHO] gửi lại nội dung.
