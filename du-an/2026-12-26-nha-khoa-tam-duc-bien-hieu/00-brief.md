@@ -24,3 +24,8 @@ Nguyên văn (nhắn bằng giọng nói): "Nổi em nổi 5 5 cm." / "Em ghi r�
 - Mép trái vào chữ T ≈1855; mép phải vào chữ C ≈1850; đáy biển lên chân chữ TÂM ≈515; nóc xuống đầu chữ TÂM ≈985 (chưa tính dấu).
 - Địa chỉ: chữ ngang ≈4375, cao ≈90, cách mép trái ≈240 (tính cả hình), cách đáy ≈165. Số điện thoại: ngang ≈1025, cao ≈110, cách mép phải ≈550.
 - Đã bỏ câu hỏi chữ nổi hay phẳng. Còn thiếu: đèn, độ dày mica, hình logo, cỡ khung thật.
+
+## Logo tròn 800 mm (5 MẪU, BẢN DUYỆT)
+Nguyên văn (nhắn bằng giọng nói): "Thiết kế, cái logo của, nhà khoa Tâm Đức chứ anh." / "Của bảng, hiệu chữ nổi."
+- 5 mẫu trong thiet-ke/logo-tam-duc-5-mau.png: 1 răng và trái tim nền xanh; 2 vòng chữ NHA KHOA TÂM ĐỨC; 3 trái tim hai màu ôm răng; 4 răng chữ TĐ và nụ cười; 5 trái tim, răng và hai lá.
+- Nền mica trắng sữa theo bản vẽ gốc, hình màu xanh và đỏ cùng màu chữ. Em đề xuất mẫu 1. Chưa chốt, chưa có file cắt.
