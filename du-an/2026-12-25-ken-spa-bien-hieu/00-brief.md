@@ -156,3 +156,7 @@ Nguyên văn: "Em giảm file của Kenshiba xuống giúp anh." / "Kích thư�
 Nguyên văn: "Thôi tách ra từng file vô anh." / "Tách ra file card cho anh." / "Card với ship." (= card visit)
 - `thiet-ke/TACH-RIENG-ken-spa/`: 4 file riêng. Biển, menu dọc, menu ngang khổ giảm 10%. Card để 90 × 54 mm đúng khổ chủ đã duyệt, chưa giảm. [CẦN CHỦ XÁC NHẬN]
 - Chủ chốt khổ card: "Card giữ 90 x 54". File đúng: `thiet-ke/TACH-RIENG-ken-spa/4-card-visit-ken-spa-90x54mm-2-mat.pdf`. Không dùng card 81 × 48,6 trong tờ gộp giảm 10%.
+
+Nguyên văn: "Anh tải không được." / "Import vô Corel nó toàn là quay mà nó không có hiện nổi lên được."
+- Làm lại 4 file kiểu gọn cho Corel, thay thư mục TACH-RIENG: `thiet-ke/CHO-COREL-ken-spa/`. Không còn lớp cắt, không trong suốt, chữ gộp theo dòng (card mặt trước 138 mảnh còn 19, menu khoảng 2.460 còn 297). Card 90 × 54 mm, ba món kia khổ giảm 10%.
+- Chưa mở thử bằng Corel, chờ chủ báo lại.

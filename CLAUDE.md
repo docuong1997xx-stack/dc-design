@@ -19,6 +19,7 @@ Nguyên văn: "Sau này chỉ tạo file nhẹ. Giảm 10% kích thước."
 - Ảnh chụp trong PDF: lưu JPEG chất lượng cao, không lưu kiểu nguyên khối. Chữ và nét giữ vector, không đổi.
 - Video: nén lại ở mức crf 23 trước khi giao. Ảnh xem trước: gửi JPG.
 - Nén xong phải so với bản cũ, chữ và hình không được mờ.
+- File đưa vào Corel: chạy qua `du-an/2026-12-25-ken-spa-bien-hieu/nguon/lam-pdf-gon-cho-corel.py` trước khi giao (chủ báo file cũ import vô Corel cứ quay mãi).
 
 ## Mẫu video quảng cáo DC Design
 Nguyên văn: "Giống hệt video trước cho anh." / "Mẫu video như vậy em ghi nhớ vào." / "Lấy hình ảnh khác cho anh nhé."
