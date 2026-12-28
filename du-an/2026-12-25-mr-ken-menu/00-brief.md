@@ -87,10 +87,17 @@ Nguyên văn: gửi lại hình poster MANGO TOWER; "Thay ly này vào"; "vào l
 - 39 món và giá giữ nguyên, chỉ hình trong ô này đổi.
 - Đã bỏ PDF, SVG cũ của bản bốn thứ tiếng vì còn ly cũ. Chủ chốt mới lên file lại.
 
-## Chỉnh: thêm 7 loại trái cây cắt sẵn (BẢN MỚI NHẤT, CHƯA CHỐT)
+## Chỉnh: thêm 7 loại trái cây cắt sẵn
 Nguyên văn: gửi hình các tô trái cây cắt sẵn, gạch đỏ bỏ một loại; "Thêm cái này vô chỗ trống giùm anh, thay thế mấy liên Ghê á." (hiểu là "thay thế mấy ly kia")
 - Đặt vào ô góc dưới bên phải, thay ba ly trang trí không phải món. 7 loại: xoài chín, thơm, táo, dưa hấu, ổi, thanh long, dưa lưới. Bỏ loại chủ gạch đỏ.
 - Tên Nga, Anh, Hàn chép theo hình chủ gửi. Tiếng Trung do em thêm, cần người rành tiếng xem lại.
 - Chưa có giá: [CẦN CHỦ CHO GIÁ]. Trong hình cạnh dưa lưới có "+ 15.0…" bị cắt mất, chưa đưa vào menu.
 - Hình trái cây cắt từ ảnh chủ gửi, ảnh nhỏ, in ra khoảng 21 mm mỗi tô. Có ảnh gốc nét hơn thì thay.
 - Đã so với bản trước: chỉ ô này đổi, 39 món và giá giữ nguyên.
+
+## Chỉnh: đưa hai ô lên đầu cột nước ép (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn: "Anh đưa hai món ở dưới lên trên cho anh. Ngay chỗ mũi tên anh chỉ." / "Không, không cần giá em."
+- Ô 7 loại trái cây cắt sẵn và ô Mango Tower 70.000 lên hàng đầu mục Fruit Juices. Các món khác lùi xuống một hàng.
+- Nước ép dưa lưới 35.000 hết chỗ nên nằm ở ô cuối mục Juice Blends, dù không phải món mix.
+- Trái cây cắt sẵn: chủ dặn không ghi giá, không hỏi lại.
+- Đã kiểm: chữ, giá và số món y như bản trước, chỉ cột phải đổi chỗ.
