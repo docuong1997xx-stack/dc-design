@@ -8,3 +8,8 @@ Nguyên văn chủ: "Nội dung card visit Kelly Spa: KELLY SPA / MASSAGE TẠI 
 - Tài khoản Instagram trong mã: tên tài khoản không có chữ Kelly Spa, hỏi khách có đúng không.
 - Số lượng, giấy, chữ vàng in thường hay ép kim.
 - Ảnh duyệt và đường dẫn QR không để trong kho này vì kho đang công khai, chờ khách xác nhận.
+
+## 5 mẫu cho khách chọn
+Nguyên văn chủ: "Gửi 5 mẫu cho anh." / "Thì ok, gửi 5 mẫu cho anh. Để anh gửi khách."
+1. Xanh ngọc, hoa sứ. 2. Hồng, hoa sen. 3. Tím, hoa lan. 4. Đen vàng, khung viền. 5. Nâu đất, đá nóng.
+Cùng nội dung, cùng khổ 90 × 54 mm, hai mặt. Chủ tự gửi khách. Chờ khách chọn mẫu.
