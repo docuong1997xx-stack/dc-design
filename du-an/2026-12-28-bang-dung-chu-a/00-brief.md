@@ -13,3 +13,7 @@ Nguyên văn chủ: "tạo cho anh vài ảnh nhìn nhiều góc cho anh." / "T�
 ## Bỏ hộp xanh
 Nguyên văn chủ: "Bỏ cái hộp màu xanh cho anh."
 - Đã bỏ cục đè màu xanh trên đế ở mẫu 1 (ảnh nhiều góc). Ảnh 3 mẫu gửi trước vẫn còn hình cũ. Đế cần đủ nặng hoặc bơm nước, cát để không ngã.
+
+## Chỉ tấm biển
+Nguyên văn chủ: "Thiết kế bảng hiệu chữ A đó cho anh." / "Không cần phải thiết kế luôn nguyên khung, chỉ thiết kế nguyên tấm biển menu là được." / "Thiết kế mẫu là được."
+- Từ đây chỉ làm 2 tấm tranh, không vẽ khung và đế. Chưa có tên món, giá, tên tiệm.

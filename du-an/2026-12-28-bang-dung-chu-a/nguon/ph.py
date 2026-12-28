@@ -1,0 +1,4 @@
+R='#C4121A'; s=''
+for x,n,t in((50,'1a','MẶT TRƯỚC'),(1000,'1b','MẶT SAU')):
+    s+=f'<text x="{x+450}" y="180" font-size="42" fill="{R}" text-anchor="middle">{t}</text><image href="{n}.png" x="{x}" y="210" width="900" height="1800"/>'
+open('to.html','w').write(f'''<!doctype html><meta charset=utf8><style>@font-face{{font-family:B;src:url(../fonts/bevn.ttf)}}body{{margin:0}}text{{font-family:B;font-weight:800}}</style><svg id=a xmlns="http://www.w3.org/2000/svg" width="1950" height="2100"><rect width="1950" height="2100" fill="#fff"/><text x="50" y="80" font-size="46">TẤM BIỂN HAI MẶT · MẪU 1</text><text x="1900" y="80" font-size="42" fill="{R}" text-anchor="end">BẢN DUYỆT</text><path d="M50 108H1900" stroke="#1a1a1a" stroke-width="4"/>{s}<text x="50" y="2067" font-size="34">Mỗi tấm ngang 600 × cao 1200 mm · 2 tấm</text></svg>''')
