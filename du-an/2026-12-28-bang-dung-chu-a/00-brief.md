@@ -9,3 +9,7 @@ Nguyên văn chủ: gửi ảnh bảng đứng "hello SUMMER" trước tiệm De
 ## Nhìn nhiều góc
 Nguyên văn chủ: "tạo cho anh vài ảnh nhìn nhiều góc cho anh." / "Tạo một mẫu được rồi, nhìn nhiều góc."
 - Em lấy mẫu 1 vì giống bảng trong ảnh nhất, dựng 4 góc: trước, sau, ngang hông, từ trên xuống. Chủ chưa chốt.
+
+## Bỏ hộp xanh
+Nguyên văn chủ: "Bỏ cái hộp màu xanh cho anh."
+- Đã bỏ cục đè màu xanh trên đế ở mẫu 1 (ảnh nhiều góc). Ảnh 3 mẫu gửi trước vẫn còn hình cũ. Đế cần đủ nặng hoặc bơm nước, cát để không ngã.

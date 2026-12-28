@@ -16,7 +16,6 @@ Tm=Matrix.Translation; R=Matrix.Rotation; TH=math.radians(8); H=1.25; Wd=.65; Z0
 def bang(x,y,q,f,g):   # bang chu A, f o phia truoc (-y)
     B=Tm((x,y,0))@R(math.radians(q),4,'Z')
     hop(.74,.62,.075,B@Tm((0,0,.0375)),den,.03)
-    hop(.50,.20,.13,B@Tm((0,0,.14)),xanh,.02)
     for s,fi in((-1,f),(1,g)):
         d=H*math.sin(TH)+.022; P=B@Tm((0,s*d,Z0))@R(s*TH,4,'X')    # goc o day tam, truc z doc tam
         for sx in(-1,1): hop(.03,.03,H,P@Tm((sx*(Wd/2-.015),0,H/2)),den)
