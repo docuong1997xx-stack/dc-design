@@ -22,3 +22,8 @@ Nguyên văn chủ: "Thiết kế bảng hiệu chữ A đó cho anh." / "Không
 Nguyên văn chủ: "Em cho anh 5 mẫu." / "Lấy nội dung anh mới vừa gửi."
 - Đã làm 5 mẫu, mỗi mẫu 2 mặt: 1 xanh đậm, 2 vàng, 3 hồng, 4 xanh biển, 5 kem màu nước.
 - Nội dung chủ nói mới gửi: em chỉ nhận được một cái tên, không có chữ hay hình khác. Tạm dùng chữ trong ảnh bảng "hello SUMMER". [CẦN CHỦ CHO] gửi lại nội dung.
+
+## Khổ chủ chốt cho tấm biển
+Nguyên văn chủ: "Ngang 1 mét, cao 1,6 mét."
+- Mỗi tấm 1000 × 1600 mm, thay khổ 600 × 1200 em đề xuất trước. Ảnh mới: thiet-ke/bang-dung-chu-a-5-mau-1000x1600.jpg.
+- Trước khi in khổ này phải làm nét lại hình nền của mẫu được chọn, hình hiện chỉ đủ xem duyệt.
