@@ -13,6 +13,13 @@ Nguyên văn: "Chỉ tạo mỗi thứ một file, đừng tạo file nhiều qu
 - Xem trước: mỗi món gửi một ảnh. Sau khi chốt: mỗi món giao một file PDF vector (nhiều mặt thì gộp chung một PDF).
 - Không tự làm thêm SVG, hình ngày đêm, tờ kích thước riêng hay bản phụ, trừ khi chủ yêu cầu.
 
+## File phải nhẹ
+Nguyên văn: "Sau này chỉ tạo file nhẹ. Giảm 10% kích thước."
+- Hiểu là dung lượng file, không phải khổ biển, khổ in hay khổ video. Mỗi file giao phải nhẹ hơn cách làm cũ ít nhất 10%.
+- Ảnh chụp trong PDF: lưu JPEG chất lượng cao, không lưu kiểu nguyên khối. Chữ và nét giữ vector, không đổi.
+- Video: nén lại ở mức crf 23 trước khi giao. Ảnh xem trước: gửi JPG.
+- Nén xong phải so với bản cũ, chữ và hình không được mờ.
+
 ## Mẫu video quảng cáo DC Design
 Nguyên văn: "Giống hệt video trước cho anh." / "Mẫu video như vậy em ghi nhớ vào." / "Lấy hình ảnh khác cho anh nhé."
 - Chủ nói làm thêm video thì làm theo đúng mẫu này, không hỏi lại kiểu: dọc 1080 x 1920 toàn màn hình, 60 giây, không nhạc, đăng Facebook. Một file MP4.
