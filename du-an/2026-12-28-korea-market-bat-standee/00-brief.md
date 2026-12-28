@@ -1,4 +1,4 @@
-# Korea Market: bạt và standee New Year Big Sale (BẢN DUYỆT, CHƯA CHỐT)
+# Korea Market: bạt và standee New Year Big Sale (đã lên file vector, chưa gửi in)
 Nguyên văn chủ: "Thiết kế lại cho anh, những, banner này."
 - Bạt: 01 tấm, 3000 × 650 mm. Chữ: New Year / BIG SALE.
 - Standee: 01 mặt in, 800 × 1800 mm. Khách có sẵn cây standee.
@@ -10,3 +10,10 @@ Nguyên văn chủ: "Thiết kế lại cho anh, những, banner này."
 - Vật liệu, mép chừa, lỗ khoen của bạt và standee; đơn giá.
 - Tiếng Nga, tiếng Hàn: chép nguyên văn, chưa có người bản xứ xem.
 - Dán tầng 2: việc riêng, chưa rõ khổ và tiến độ.
+
+## Lên file vector
+Nguyên văn chủ: "Lên file vector cho anh." (trả lời câu hỏi chốt cả bạt và standee). Chưa phải lệnh gửi in.
+- `thiet-ke/bat-korea-market-3000x650mm.pdf`, `thiet-ke/standee-korea-market-800x1800mm.pdf`: tỷ lệ 1:1, chữ đã thành đường nét.
+- Vẫn là ảnh chụp: hộp quà, khăn, cành hoa, đèn lồng và bóng đổ dưới chữ bạt.
+- Màu RGB, chưa có mép chừa. Chưa mở thử trong CorelDRAW.
+- Logo vẫn là bản vẽ lại, thay khi có file gốc.
