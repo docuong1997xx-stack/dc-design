@@ -155,3 +155,4 @@ Nguyên văn: "Em giảm file của Kenshiba xuống giúp anh." / "Kích thư�
 
 Nguyên văn: "Thôi tách ra từng file vô anh." / "Tách ra file card cho anh." / "Card với ship." (= card visit)
 - `thiet-ke/TACH-RIENG-ken-spa/`: 4 file riêng. Biển, menu dọc, menu ngang khổ giảm 10%. Card để 90 × 54 mm đúng khổ chủ đã duyệt, chưa giảm. [CẦN CHỦ XÁC NHẬN]
+- Chủ chốt khổ card: "Card giữ 90 x 54". File đúng: `thiet-ke/TACH-RIENG-ken-spa/4-card-visit-ken-spa-90x54mm-2-mat.pdf`. Không dùng card 81 × 48,6 trong tờ gộp giảm 10%.
