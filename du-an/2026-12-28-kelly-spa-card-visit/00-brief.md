@@ -1,0 +1,10 @@
+# Kelly Spa: card visit hai mặt (BẢN DUYỆT, CHƯA CHỐT)
+Nguyên văn chủ: "Nội dung card visit Kelly Spa: KELLY SPA / MASSAGE TẠI NHÀ / Điện thoại: 0392 200 636" / "Thiết kế cặp Receive cho anh." (= card visit) / "Hai mặt."
+- Khổ em tự chọn: 90 × 54 mm, giống card Ken Spa.
+- Mặt trước: tên, dịch vụ, số điện thoại. Mặt sau: số điện thoại, mã Zalo, mã Instagram.
+- Hai mã QR vẽ lại đúng đường dẫn trong ảnh khách gửi, đã quét lại bằng máy. Chưa quét bằng điện thoại trên card in.
+- Hình hoa sứ là hình máy tạo.
+## Cần xác nhận
+- Tài khoản Instagram trong mã: tên tài khoản không có chữ Kelly Spa, hỏi khách có đúng không.
+- Số lượng, giấy, chữ vàng in thường hay ép kim.
+- Ảnh duyệt và đường dẫn QR không để trong kho này vì kho đang công khai, chờ khách xác nhận.
