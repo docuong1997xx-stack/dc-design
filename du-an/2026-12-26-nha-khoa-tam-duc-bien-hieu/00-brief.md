@@ -17,3 +17,10 @@ Nguyên văn: "Anh gửi em ảnh này và đo kích thước các chữ và cá
 - Kích thước khung thật ngoài mặt bằng.
 - Độ dày mica, chữ nổi hay chữ phẳng, có đèn không.
 - Hình trong logo tròn và file thiết kế gốc để cắt.
+
+## Bản kích thước rõ hơn, chữ nổi 5 cm (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn (nhắn bằng giọng nói): "Nổi em nổi 5 5 cm." / "Em ghi rõ kích thước, cái đường nét kích thước, chỗ nào ghi rõ giùm anh." / "Ghi rõ kích thước địa chỉ cho anh luôn." / "Rồi đo đàng hoàng từ ngoài vô, và từ ngoài vô chữ Tâm, rồi từ dưới lên trên dưới chữ Tâm."
+- Hiểu là chữ TÂM ĐỨC và NHA KHOA nổi 50 mm. Địa chỉ, số điện thoại, logo nổi hay phẳng: [CẦN CHỦ XÁC NHẬN].
+- Mép trái vào chữ T ≈1855; mép phải vào chữ C ≈1850; đáy biển lên chân chữ TÂM ≈515; nóc xuống đầu chữ TÂM ≈985 (chưa tính dấu).
+- Địa chỉ: chữ ngang ≈4375, cao ≈90, cách mép trái ≈240 (tính cả hình), cách đáy ≈165. Số điện thoại: ngang ≈1025, cao ≈110, cách mép phải ≈550.
+- Đã bỏ câu hỏi chữ nổi hay phẳng. Còn thiếu: đèn, độ dày mica, hình logo, cỡ khung thật.
