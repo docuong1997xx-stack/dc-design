@@ -15,7 +15,7 @@ Nguyên văn: "Chỉ tạo mỗi thứ một file, đừng tạo file nhiều qu
 
 ## File phải nhẹ
 Nguyên văn: "Sau này chỉ tạo file nhẹ. Giảm 10% kích thước."
-- Hiểu là dung lượng file, không phải khổ biển, khổ in hay khổ video. Mỗi file giao phải nhẹ hơn cách làm cũ ít nhất 10%.
+- File nào giao cũng phải làm nhẹ trước. Riêng câu "giảm 10% kích thước" là nói khổ của bộ Ken Spa (chủ nhắc lại ngày 28/12), không tự giảm khổ món khác.
 - Ảnh chụp trong PDF: lưu JPEG chất lượng cao, không lưu kiểu nguyên khối. Chữ và nét giữ vector, không đổi.
 - Video: nén lại ở mức crf 23 trước khi giao. Ảnh xem trước: gửi JPG.
 - Nén xong phải so với bản cũ, chữ và hình không được mờ.

@@ -146,3 +146,9 @@ Nguyên văn (nhắn bằng giọng nói): "Em tạo 4 file, gộp chung là t�
 - File: `thiet-ke/GOP-4-file-ken-spa/ken-spa-gop-4-file-co-kich-thuoc.pdf`, một trang 5080 x 2890 mm, cỡ thật 1:1: biển 5 m, menu dọc, menu ngang, card 2 mặt (đều là bản đã chốt, không đổi nội dung).
 - Kích thước màu xanh nằm ngoài hình, đã chuyển thành nét. Xóa phần xanh trước khi in, cắt.
 - Đây là PDF vector, chưa phải file .cdr. Muốn có .cdr bản X7: mở bằng Corel 2022 trên máy chủ rồi lưu xuống phiên bản 17. Chưa mở thử trong CorelDRAW.
+
+## 28/12: file nhẹ và khổ giảm 10%
+Nguyên văn: "Em giảm file của Kenshiba xuống giúp anh." / "Kích thước giảm 10%."
+- Bản khổ giảm 10%: `thiet-ke/GOP-4-file-ken-spa-giam-10-phan-tram/` (3,1 MB). Biển 4500 × 540, menu dọc 900 × 1350, menu ngang 378 × 267,3, card 81 × 48,6 mm. Số đo trên bản vẽ đã đổi theo.
+- Bản khổ cũ vẫn giữ: `thiet-ke/GOP-4-file-ken-spa/`, đã làm nhẹ từ 7,4 xuống 3,5 MB.
+- [CẦN CHỦ XÁC NHẬN] card và menu A3 có giảm theo không (card thường 90 × 54, giấy A3 420 × 297). Chưa mở thử trên Corel.
