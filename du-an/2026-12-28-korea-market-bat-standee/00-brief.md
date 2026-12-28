@@ -26,3 +26,4 @@ Nguyên văn chủ: "Rút gọn lại thành một file cho anh."
 Nguyên văn chủ: "Gửi cho anh một ảnh kích thước và số lượng in mỗi thứ một tấm, in để là in bạc." (hiểu là in bạt)
 - Bạt ngang 3000 × 650 mm: 1 tấm, in bạt. Standee 800 × 1800 mm: 1 tấm, in bạt.
 - Tờ kích thước: `thiet-ke/korea-market-kich-thuoc-so-luong.png`. Chưa gửi in.
+- File gửi thợ: `thiet-ke/korea-market-1-file-2-tam.pdf`, một file hai trang, trang 1 bạt, trang 2 standee, đúng 1:1. Nguyên văn chủ: "File PDF, một file mà 2 tấm."
