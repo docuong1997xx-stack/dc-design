@@ -21,3 +21,8 @@ Nguyên văn chủ: "Lên file vector cho anh." (trả lời câu hỏi chốt c
 ## Gộp một file
 Nguyên văn chủ: "Rút gọn lại thành một file cho anh."
 - `thiet-ke/korea-market-gop-bat-standee.pdf`: một trang 3900 × 1800 mm, bạt bên trái, standee bên phải, tỷ lệ 1:1.
+
+## Số lượng in
+Nguyên văn chủ: "Gửi cho anh một ảnh kích thước và số lượng in mỗi thứ một tấm, in để là in bạc." (hiểu là in bạt)
+- Bạt ngang 3000 × 650 mm: 1 tấm, in bạt. Standee 800 × 1800 mm: 1 tấm, in bạt.
+- Tờ kích thước: `thiet-ke/korea-market-kich-thuoc-so-luong.png`. Chưa gửi in.
