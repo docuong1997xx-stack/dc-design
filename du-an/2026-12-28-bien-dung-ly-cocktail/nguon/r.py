@@ -15,7 +15,7 @@ def ext(n,P,y0,y1,m):  # y am = ra truoc
     cu.extrude=abs(y1-y0)/2; o=bpy.data.objects.new(n,cu); sc.collection.objects.link(o); o.rotation_euler=(math.pi/2,0,0); o.location=(0,(y0+y1)/2,0); cu.materials.append(m); return o
 trang=mat('fomex','#F3F3F0',.55); ext('hong',D['de'],.12,.003,trang); ext('mat',D['de'],.003,0,mat('mica trang','#FFFFFF',.2,1))
 for i,(n,P,h,t) in enumerate(D['lop']): ext(n,P,0,-.003,mat(n,h,.2,1))
-bpy.ops.mesh.primitive_cube_add(size=1,location=((0-cx)*k,.06,.02)); o=bpy.context.object; o.scale=(.56,.36,.04); o.data.materials.append(mat('de','#1C1C1E',.4)); bv=o.modifiers.new('b','BEVEL'); bv.width=.004; bv.segments=3
+bpy.ops.mesh.primitive_cube_add(size=1,location=((0-cx)*k,.06,.02)); o=bpy.context.object; o.scale=(.60,.40,.04); o.data.materials.append(mat('de','#1C1C1E',.4)); bv=o.modifiers.new('b','BEVEL'); bv.width=.004; bv.segments=3
 def pl(sz,loc,rot,m): bpy.ops.mesh.primitive_plane_add(size=sz,location=loc,rotation=rot); bpy.context.object.data.materials.append(m); return bpy.context.object
 f=pl(14,(0,0,0),(0,0,0),mat('nen','#A9A59D',.6)); n=f.data.materials[0].node_tree; b=n.nodes['Principled BSDF']; br=n.nodes.new('ShaderNodeTexBrick'); tc=n.nodes.new('ShaderNodeTexCoord'); n.links.new(tc.outputs['Object'],br.inputs['Vector']); br.offset=0; br.inputs['Scale'].default_value=1; br.inputs['Brick Width'].default_value=.6; br.inputs['Row Height'].default_value=.6; br.inputs['Mortar Size'].default_value=.004
 br.inputs['Color1'].default_value=(.40,.38,.35,1); br.inputs['Color2'].default_value=(.36,.345,.32,1); br.inputs['Mortar'].default_value=(.2,.19,.18,1); n.links.new(br.outputs['Color'],b.inputs['Base Color'])

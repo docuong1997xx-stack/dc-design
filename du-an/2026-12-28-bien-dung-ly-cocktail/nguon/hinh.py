@@ -4,11 +4,11 @@ from shapely.ops import unary_union as U
 from shapely import affinity as A
 def rnd(g,r): return g.buffer(-r).buffer(2*r).buffer(-r)
 RIM,Z0=1150,560
-bowl=Polygon([(-380,RIM),(380,RIM),(48,Z0),(-48,Z0)]).buffer(14)
-stem=Polygon([(-48,600),(48,600),(42,300),(52,130),(-52,130),(-42,300)])
-foot=Polygon([(-52,170),(52,170),(120,112),(240,84),(240,52),(-240,52),(-240,84),(-120,112)]).buffer(12)
+bowl=Polygon([(-396.2,RIM),(396.2,RIM),(62,Z0),(-62,Z0)]).buffer(14)
+stem=Polygon([(-62,600),(62,600),(60,300),(66,130),(-66,130),(-60,300)])
+foot=Polygon([(-66,170),(66,170),(120,112),(240,84),(240,52),(-240,52),(-240,84),(-120,112)]).buffer(12)
 glass=U([bowl,stem,foot]).buffer(18).buffer(-18)
-inn=Polygon([(-380,RIM),(380,RIM),(48,Z0),(-48,Z0)]).buffer(-26)
+inn=Polygon([(-396.2,RIM),(396.2,RIM),(62,Z0),(-62,Z0)]).buffer(-26)
 def wave(z,a,n,ph): 
     p=[(x,z+a*math.sin(x/760*2*math.pi*n+ph)) for x in range(-420,421,10)]; return Polygon(p+[(420,300),(-420,300)])
 L=1065
@@ -17,7 +17,7 @@ y=l1.difference(l2.buffer(3)); o=l2.difference(l3.buffer(3)); r=l3
 ice=[A.rotate(box(-62,-62,62,62),q).buffer(9) for q in(18,-14,30)]
 ice=[A.translate(i,x,z) for i,(x,z) in zip(ice,[(-150,985),(25,1005),(175,960)])]
 ice=[i.intersection(inn) for i in ice]
-c=(-285,1205); R=158
+c=(-301.2,1205); R=158
 cam=Point(c).buffer(R,64); ruot=Point(c).buffer(R-22,64); mui=[]
 for k in range(8):
     a=math.radians(k*45+10); b=math.radians(k*45+55); w=Polygon([c]+[(c[0]+200*math.cos(a+(b-a)*t/8),c[1]+200*math.sin(a+(b-a)*t/8)) for t in range(9)])
