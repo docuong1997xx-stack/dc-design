@@ -29,3 +29,9 @@ Nguyên văn (nhắn bằng giọng nói): "Nổi em nổi 5 5 cm." / "Em ghi r�
 Nguyên văn (nhắn bằng giọng nói): "Thiết kế, cái logo của, nhà khoa Tâm Đức chứ anh." / "Của bảng, hiệu chữ nổi."
 - 5 mẫu trong thiet-ke/logo-tam-duc-5-mau.png: 1 răng và trái tim nền xanh; 2 vòng chữ NHA KHOA TÂM ĐỨC; 3 trái tim hai màu ôm răng; 4 răng chữ TĐ và nụ cười; 5 trái tim, răng và hai lá.
 - Nền mica trắng sữa theo bản vẽ gốc, hình màu xanh và đỏ cùng màu chữ. Em đề xuất mẫu 1. Chưa chốt, chưa có file cắt.
+
+## LOGO CHÍNH THỨC LÀ LOGO CHỦ GỬI (bỏ 5 mẫu em vẽ ở trên)
+Nguyên văn (nhắn bằng giọng nói): "Logo anh đã thiết kế trước đó, logo anh đã gửi cho em rồi." / "Thiết kế lại phase quarter biển hiệu này cho hình tròn này cho anh. Logo này cho anh." (em hiểu là file vector cho logo tròn này)
+- File: thiet-ke/logo-tam-duc-tron-800mm.pdf, 800 × 800 mm, tỷ lệ 1:1, 3 hình: tròn nền, phần răng trên, phần răng dưới. Trùng 98,6% phần răng trong hình gốc.
+- Em bỏ các vệt răng cưa đổi màu trong hình gốc, còn 2 màu phẳng: xanh nhạt #4FD8F6, xanh đậm #00ADEE. Hình răng khoảng 569 × 489 mm.
+- Chưa mở thử bằng CorelDRAW. [CẦN CHỦ XÁC NHẬN] hai màu xanh là mica hay decal, logo có nổi không.
