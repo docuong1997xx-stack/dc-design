@@ -1,0 +1,7 @@
+# Bảng đứng chữ A hai mặt (BẢN DUYỆT, chưa chốt)
+Nguyên văn chủ: gửi ảnh bảng đứng "hello SUMMER" trước tiệm Devi's Bakery; "Tạo lại vài mẫu bản hiệu đó giống giống bản hiệu đó hai mặt cho anh."
+- 3 mẫu, khung sắt đen chữ A, đế đen có cục đè như ảnh. Mỗi mặt một tranh: 1 xanh đậm, 2 vàng, 3 hồng.
+- Chữ lấy từ ảnh chủ gửi (hello SUMMER, Smoothie, Bánh mì, Coffee, Bakery). Dòng chữ nhỏ và tên món trên bảng gốc không đọc được nên không ghi. Chưa ghi tên tiệm.
+- Em đề xuất, chủ chưa duyệt: tranh 600 × 1200 mm mỗi mặt, khung 650 × 1250, đế 740 × 620, cao tổng khoảng 1330 mm.
+- Hình ly nước, bánh tạo bằng AI trên Canva, không phải ảnh món thật.
+- [CẦN CHỦ CHO] khách nào, khổ tranh thật, tên tiệm, tên món, giá nếu muốn ghi.

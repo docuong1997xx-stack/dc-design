@@ -1,0 +1,5 @@
+s=''
+for i in (1,2,3):
+    y=150+(i-1)*1090; s+=f'<text x="50" y="{y+45}" font-size="46">MẪU {i}</text><text x="455" y="{y+45}" font-size="36" fill="#C4121A" text-anchor="middle">MẶT TRƯỚC</text><text x="1020" y="{y+45}" font-size="36" fill="#C4121A" text-anchor="middle">MẶT SAU</text><image href="r{i}.png" x="50" y="{y+70}" width="1360" height="1000"/>'
+H=150+3*1090+140
+open('to.html','w').write(f'''<!doctype html><meta charset=utf8><style>@font-face{{font-family:B;src:url(../fonts/bevn.ttf)}}body{{margin:0}}text{{font-family:B;font-weight:800}}</style><svg id=a xmlns="http://www.w3.org/2000/svg" width="1460" height="{H}"><rect width="1460" height="{H}" fill="#fff"/><text x="50" y="85" font-size="48">BẢNG ĐỨNG CHỮ A HAI MẶT</text><text x="1410" y="85" font-size="38" fill="#C4121A" text-anchor="end">BẢN DUYỆT</text><path d="M50 115H1410" stroke="#1a1a1a" stroke-width="4"/>{s}<text x="50" y="{H-90}" font-size="32">Tranh mỗi mặt 600 × 1200 mm · Khung sắt đen 650 × 1250 mm</text><text x="50" y="{H-40}" font-size="32">Đế 740 × 620 mm, có cục đè · Cao tổng khoảng 1330 mm</text></svg>''')
