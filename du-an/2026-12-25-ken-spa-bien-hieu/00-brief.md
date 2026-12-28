@@ -159,4 +159,4 @@ Nguyên văn: "Thôi tách ra từng file vô anh." / "Tách ra file card cho an
 
 Nguyên văn: "Anh tải không được." / "Import vô Corel nó toàn là quay mà nó không có hiện nổi lên được."
 - Làm lại 4 file kiểu gọn cho Corel, thay thư mục TACH-RIENG: `thiet-ke/CHO-COREL-ken-spa/`. Không còn lớp cắt, không trong suốt, chữ gộp theo dòng (card mặt trước 138 mảnh còn 19, menu khoảng 2.460 còn 297). Card 90 × 54 mm, ba món kia khổ giảm 10%.
-- Chưa mở thử bằng Corel, chờ chủ báo lại.
+- Chủ báo 28/12: "Có rồi em." (em hiểu là file gọn đã hiện lên trong Corel). Link tải thẳng nằm trong thư mục `tai/`.
