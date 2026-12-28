@@ -1,0 +1,4 @@
+s=''
+for i,(v,t) in enumerate([('truoc','MẶT TRƯỚC'),('sau','MẶT SAU'),('ben','NHÌN NGANG HÔNG'),('tren','NHÌN TỪ TRÊN XUỐNG')]):
+    x=50+i%2*985; y=150+i//2*1200; s+=f'<text x="{x}" y="{y+45}" font-size="40" fill="#C4121A">{t}</text><image href="g1-{v}.png" x="{x}" y="{y+68}" width="945" height="1102"/>'
+open('to.html','w').write(f'''<!doctype html><meta charset=utf8><style>@font-face{{font-family:B;src:url(../fonts/bevn.ttf)}}body{{margin:0}}text{{font-family:B;font-weight:800}}</style><svg id=a xmlns="http://www.w3.org/2000/svg" width="2030" height="2640"><rect width="2030" height="2640" fill="#fff"/><text x="50" y="85" font-size="52">BẢNG ĐỨNG CHỮ A HAI MẶT · MẪU 1</text><text x="1980" y="85" font-size="42" fill="#C4121A" text-anchor="end">BẢN DUYỆT</text><path d="M50 118H1980" stroke="#1a1a1a" stroke-width="4"/>{s}<text x="50" y="2605" font-size="34">Tranh mỗi mặt 600 × 1200 mm · Khung 650 × 1250 mm · Đế 740 × 620 mm · Cao khoảng 1330 mm</text></svg>''')

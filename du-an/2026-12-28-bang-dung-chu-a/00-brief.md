@@ -5,3 +5,7 @@ Nguyên văn chủ: gửi ảnh bảng đứng "hello SUMMER" trước tiệm De
 - Em đề xuất, chủ chưa duyệt: tranh 600 × 1200 mm mỗi mặt, khung 650 × 1250, đế 740 × 620, cao tổng khoảng 1330 mm.
 - Hình ly nước, bánh tạo bằng AI trên Canva, không phải ảnh món thật.
 - [CẦN CHỦ CHO] khách nào, khổ tranh thật, tên tiệm, tên món, giá nếu muốn ghi.
+
+## Nhìn nhiều góc
+Nguyên văn chủ: "tạo cho anh vài ảnh nhìn nhiều góc cho anh." / "Tạo một mẫu được rồi, nhìn nhiều góc."
+- Em lấy mẫu 1 vì giống bảng trong ảnh nhất, dựng 4 góc: trước, sau, ngang hông, từ trên xuống. Chủ chưa chốt.
