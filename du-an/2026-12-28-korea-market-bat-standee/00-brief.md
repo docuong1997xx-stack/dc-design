@@ -17,3 +17,7 @@ Nguyên văn chủ: "Lên file vector cho anh." (trả lời câu hỏi chốt c
 - Vẫn là ảnh chụp: hộp quà, khăn, cành hoa, đèn lồng và bóng đổ dưới chữ bạt.
 - Màu RGB, chưa có mép chừa. Chưa mở thử trong CorelDRAW.
 - Logo vẫn là bản vẽ lại, thay khi có file gốc.
+
+## Gộp một file
+Nguyên văn chủ: "Rút gọn lại thành một file cho anh."
+- `thiet-ke/korea-market-gop-bat-standee.pdf`: một trang 3900 × 1800 mm, bạt bên trái, standee bên phải, tỷ lệ 1:1.
