@@ -152,3 +152,6 @@ Nguyên văn: "Em giảm file của Kenshiba xuống giúp anh." / "Kích thư�
 - Bản khổ giảm 10%: `thiet-ke/GOP-4-file-ken-spa-giam-10-phan-tram/` (3,1 MB). Biển 4500 × 540, menu dọc 900 × 1350, menu ngang 378 × 267,3, card 81 × 48,6 mm. Số đo trên bản vẽ đã đổi theo.
 - Bản khổ cũ vẫn giữ: `thiet-ke/GOP-4-file-ken-spa/`, đã làm nhẹ từ 7,4 xuống 3,5 MB.
 - [CẦN CHỦ XÁC NHẬN] card và menu A3 có giảm theo không (card thường 90 × 54, giấy A3 420 × 297). Chưa mở thử trên Corel.
+
+Nguyên văn: "Thôi tách ra từng file vô anh." / "Tách ra file card cho anh." / "Card với ship." (= card visit)
+- `thiet-ke/TACH-RIENG-ken-spa/`: 4 file riêng. Biển, menu dọc, menu ngang khổ giảm 10%. Card để 90 × 54 mm đúng khổ chủ đã duyệt, chưa giảm. [CẦN CHỦ XÁC NHẬN]
