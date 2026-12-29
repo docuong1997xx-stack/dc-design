@@ -1,0 +1,15 @@
+# Bảng 1992 LOUNGE, LED neon (BẢN DUYỆT)
+
+Nguyên văn (nhắn bằng giọng nói, kèm 1 hình bảng chữ A đang sáng):
+- "Lên mẫu biển hiệu cho anh."
+- "Anh dùng led neon á."
+- "Nếu lên kích thước là cho anh cái đó luôn." (em hiểu là ghi kích thước luôn trong mẫu)
+
+Nội dung chép từ hình: 1992 LOUNGE / Happy HOUR / BUY 1 GET 1 FREE / COCKTAILS & WINE / 12:00 – 17:00
+
+- Khổ 1000 × 1600 mm: em tự lấy theo khổ bảng chữ A chủ nói trước đó. [CẦN CHỦ XÁC NHẬN]
+- Mặt bảng, 1 mặt hay 2 mặt, dùng trong nhà hay ngoài trời: [CẦN CHỦ XÁC NHẬN]
+- Mọi nét là tim ống neon. Ống 8 mm, chi tiết nhỏ ống 6 mm (em đề xuất). Tổng khoảng 29 m, chưa tính hao hụt.
+- Số 1992 trong hình là chữ có chân dày, ở đây vẽ thành một nét ống. Phần tô màu trong ly bỏ, chỉ còn nét ống.
+- Các ống chồng hoặc chạm nhau có chủ ý ở hai cái ly, lát chanh, ống hút, chùm nho; chữ Happy có nét giao nhau.
+- Chưa xuất file cắt, chờ chủ nói "chốt".
