@@ -35,3 +35,8 @@ Nguyên văn (nhắn bằng giọng nói): "Logo anh đã thiết kế trước 
 - File: thiet-ke/logo-tam-duc-tron-800mm.pdf, 800 × 800 mm, tỷ lệ 1:1, 3 hình: tròn nền, phần răng trên, phần răng dưới. Trùng 98,6% phần răng trong hình gốc.
 - Em bỏ các vệt răng cưa đổi màu trong hình gốc, còn 2 màu phẳng: xanh nhạt #4FD8F6, xanh đậm #00ADEE. Hình răng khoảng 569 × 489 mm.
 - Chưa mở thử bằng CorelDRAW. [CẦN CHỦ XÁC NHẬN] hai màu xanh là mica hay decal, logo có nổi không.
+
+## Logo in decal
+Nguyên văn (nhắn bằng giọng nói): "Rỡ cho anh ảnh có kích thước in đề can cho anh. Để chị có in đề can." (em hiểu là gửi ảnh ghi kích thước để đưa người in decal)
+- Ảnh: `thiet-ke/logo-tam-duc-in-decal.jpg`. Tròn 800 × 800 mm, phần răng đo lại 568 × 488 mm. File in: `thiet-ke/logo-tam-duc-tron-800mm.pdf`.
+- [CẦN CHỦ XÁC NHẬN] số lượng tấm, loại decal (có đèn thì dùng decal xuyên đèn).
