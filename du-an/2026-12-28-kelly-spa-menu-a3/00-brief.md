@@ -19,3 +19,4 @@ Chủ gửi hình "MẪU 01 – KEM NÂU ĐẤT, BẢN DUYỆT R05", nguyên vă
 - Giá đối chiếu khớp hình. Logo vẽ lại thành nét từ hình mới, chữ "Kelly Spa" dùng phông Great Vibes. Zalo, WhatsApp, BANK khớp mã trong hình; mã Instagram trong hình không đọc được, dùng mã chủ gửi khi làm card.
 - Ảnh dịch vụ là ảnh minh họa, thay ảnh mờ trong hình. Chưa mở thử trong Corel.
 - Chủ xem ảnh kích thước, nói: "Hơi đỏ quá." → đổi giá, chữ tiếng Việt và nền đầu trang từ nâu đỏ sang nâu đất (#73502f, #4a352a). Trước đó: "Lên cái thứ có để chữ index số lượng 2 cho anh." → ảnh kích thước ghi IN DECAL, SỐ LƯỢNG 2 (chờ chủ xác nhận 2 hay 4 tờ).
+- "Lúc nào cũng lấy màu sim cây cho anh." / "Hai tờ thôi, màu sim cây á." → chốt số lượng 2 tờ decal; file in đổi sang CMYK (`menu-kelly-spa-A3-CMYK.pdf`), thay các file gửi trước.
