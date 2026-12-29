@@ -106,3 +106,4 @@ Nguyên văn: "Anh đưa hai món ở dưới lên trên cho anh. Ngay chỗ mũ
 Nguyên văn: "tạo cái file cho anh đi rồi với làm kích thước ra ngoài cho anh." / "Để in thì in kích thước là khổ là 3 dọc đi." (hiểu là A3 dọc)
 - `tai/menu-mr-ken-a3.pdf`: 297 × 420, chừa xén 3 mỗi cạnh, CMYK, chữ là nét, 52 ảnh 300 dpi. Ảnh kích thước: `thiet-ke/menu-mr-ken-A3-kich-thuoc.jpg`.
 - Nội dung, giá lấy nguyên bản mới nhất 70 × 100, nền cam kéo thêm hai bên cho đủ A3. Chưa mở thử trong Corel. Số lượng in: chờ chủ.
+- "Ghi trên ảnh cho anh là in một tấm đi can. Trắng sữa." → ảnh ghi IN 1 TẤM, DECAL TRẮNG SỮA.
