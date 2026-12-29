@@ -17,3 +17,7 @@ Nội dung chép từ hình: 1992 LOUNGE / Happy HOUR / BUY 1 GET 1 FREE / COCKT
 ## Sửa lần 1
 Nguyên văn (nhắn bằng giọng nói): "Bỏ chữ quay giùm anh." / "Bỏ chữ W I N E." (chủ đã đánh vần rõ)
 - Dòng COCKTAILS & WINE còn COCKTAILS, cao từ 50 lên 64 mm. Hình ly vang và chùm nho vẫn giữ.
+
+## Thêm khổ nhỏ hơn
+Nguyên văn (nhắn bằng giọng nói): "thêm cho anh kích thước nhỏ hơn một tí đi. Thêm một ảnh nữa."
+- Thêm ảnh khổ 800 × 1280 mm (em tự chọn, nhỏ hơn 20%), cùng thiết kế. Tất cả ống 6 mm, tổng khoảng 23 m chưa tính hao hụt. Chữ LOUNGE phóng thêm để còn cao 42 mm. [CẦN CHỦ CHỌN KHỔ]

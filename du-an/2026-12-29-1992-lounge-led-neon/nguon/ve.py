@@ -1,5 +1,6 @@
-"""Bang 1992 LOUNGE, LED neon, 1000 x 1600 mm. Moi net la tim ong neon (mm)."""
-import numpy as np, json
+"""Bang 1992 LOUNGE, LED neon. Ve theo kho 1000 x 1600, chay "ve.py 0.8" ra kho 800 x 1280. Moi net la tim ong neon (mm)."""
+import numpy as np, json, sys
+KT=float(sys.argv[1]) if len(sys.argv)>1 else 1.0   # ti le so voi kho 1000 x 1600
 from shapely.geometry import LineString
 from shapely.ops import unary_union
 def arc(cx,cy,rx,ry,a,b,n=40):
@@ -36,10 +37,12 @@ def vien(L,day,bo):
     return [list(r.coords) for p in getattr(g,'geoms',[g]) for r in [p.exterior,*p.interiors]]
 V,H_,T,D,X,KEM='#FFB52E','#FF2D8E','#FFFFFF','#FF2B2B','#9BE82E','#FFE2AE'
 N=[] # (nhom, mau, day ong, net)
-def add(nhom,mau,day,L): N.append((nhom,mau,day,[[(float(a),float(b)) for a,b in t] for t in L]))
+def add(nhom,mau,day,L):
+    if KT<1: day=6/KT   # kho nho: tat ca ong 6 mm
+    N.append((nhom,mau,day,[[(float(a),float(b)) for a,b in t] for t in L]))
 def hcn(x,y,w,h,r): return arc(x+w-r,y+r,r,r,-90,0,16)+arc(x+w-r,y+h-r,r,r,0,90,16)+arc(x+r,y+h-r,r,r,90,180,16)+arc(x+r,y+r,r,r,180,270,16)+[(x+w-r,y)]
 add('khung',V,8,[hcn(40,40,920,1520,75)])
-add('1992',KEM,8,chu('¹992',100,.24,310,345,78)); add('LOUNGE',KEM,6,chu('LOUNGE',44,.5,330,335,205)); add('gach',V,6,[[(185,227),(300,227)],[(700,227),(815,227)]])
+add('1992',KEM,8,chu('¹992',100,.24,310,345,78)); add('LOUNGE',KEM,6,chu('LOUNGE',44,.5,330,335,205) if KT==1 else chu('LOUNGE',52,.48,366,317,199)); add('gach',V,6,[[(185,227),(300,227)],[(700,227),(815,227)]] if KT==1 else [[(180,226),(278,226)],[(722,226),(820,226)]])
 g=lambda P:[(84+(x-58)*.5,272+(y-112)*.41) for x,y in P]
 add('Happy',H_,8,[g(cat(P)) for P in [
  [(128,430),(95,440),(66,425),(68,385),(105,325),(175,260),(275,200),(390,155),(480,134),(528,139),(546,168),(533,215),(495,282),(440,365),(385,440),(320,540),(255,632),(212,692)],
@@ -85,9 +88,10 @@ la=[(782+q*np.cos(np.radians(a)),1410+q*np.sin(np.radians(a))) for a,q in((160,2
 add('la',X,6,[[tuple(p) for p in Polygon(la).buffer(-2).buffer(5).buffer(-3).exterior.coords],[(766,1416),(804,1400)]])
 add('tia ly phai',V,8,[[(742,1262),(728,1306)],[(800,1258),(748,1322)],[(836,1296),(762,1334)],[(830,1350),(772,1346)]])
 add('tia ly trai',V,8,[[(100,1382),(162,1408)],[(92,1444),(160,1436)],[(118,1496),(176,1462)]])
-LG=lambda L:sum(LineString(t).length for t in L)
+LG=lambda L:sum(LineString(t).length for t in L)*KT
 bb=lambda *ns:(lambda A:(A[:,0].min(),A[:,1].min(),A[:,0].max(),A[:,1].max()))(np.array([p for n,_,_,L in N if n in ns for t in L for p in t]))
 if __name__=='__main__':
+    RW,RH=round(1000*KT),round(1600*KT)
     ten={V:'vàng ấm',H_:'hồng',T:'trắng',KEM:'trắng ấm',D:'đỏ',X:'xanh lá','#FFE03A':'vàng chanh'}; dai={}
     for n,mau,d,L in N: dai[ten[mau]]=dai.get(ten[mau],0)+LG(L)/1000
     print({a:round(b,1) for a,b in dai.items()},round(sum(dai.values()),1)); print({n:[round(v) for v in bb(n)] for n,*_ in N})
@@ -101,21 +105,21 @@ if __name__=='__main__':
     neon=f'<defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="20"/></filter><filter id="f2"><feGaussianBlur stdDeviation="6"/></filter></defs><rect width="1000" height="1600" rx="14" fill="#0b0a0c"/><rect x="2" y="2" width="996" height="1596" rx="13" fill="none" stroke="#3a3a3f" stroke-width="4"/><g filter="url(#f1)" opacity=".5">{B["a"]}</g><g filter="url(#f2)" opacity=".85">{B["b"]}</g>{B["c"]}{B["d"]}'
     do='#C4121A'
     def ng(a,b,y,t): w=len(t)*20+16; return f'<path d="M{a} {y}H{b}" stroke="{do}" stroke-width="4"/><path fill="{do}" d="M{a} {y}l20 -7v14zM{b} {y}l-20 -7v14z"/><path d="M{a} {y-18}V{y+60}M{b} {y-18}V{y+60}" stroke="#999" stroke-width="2"/><rect x="{(a+b)/2-w/2}" y="{y-24}" width="{w}" height="48" fill="#fff"/><text x="{(a+b)/2}" y="{y+13}" font-size="36" text-anchor="middle">{t}</text>'
-    dd=f'<path d="M-60 0V1600" stroke="{do}" stroke-width="4"/><path fill="{do}" d="M-60 0l-7 20h14zM-60 1600l-7 -20h14z"/><path d="M-78 0H0M-78 1600H0" stroke="#999" stroke-width="2"/><g transform="translate(-60 800) rotate(-90)"><rect x="-90" y="-24" width="180" height="48" fill="#fff"/><text y="13" font-size="36" text-anchor="middle">1600 mm</text></g>'
+    dd=f'<path d="M-60 0V1600" stroke="{do}" stroke-width="4"/><path fill="{do}" d="M-60 0l-7 20h14zM-60 1600l-7 -20h14z"/><path d="M-78 0H0M-78 1600H0" stroke="#999" stroke-width="2"/><g transform="translate(-60 800) rotate(-90)"><rect x="-90" y="-24" width="180" height="48" fill="#fff"/><text y="13" font-size="36" text-anchor="middle">{RH} mm</text></g>'
     rows=[('1992',('1992',)),('LOUNGE',('LOUNGE',)),('Happy',('Happy',)),('HOUR',('HOUR',)),('Khung hồng',('khung hong',)),('BUY 1 GET 1',('BUY 1 GET 1',)),('FREE',('FREE',)),('COCKTAILS',('COCKTAILS',)),('Khung giờ',('khung gio',)),('12:00 – 17:00',('12:00 – 17:00',)),('Chùm nho và lá',('nho','la'))]
     yy=[110,225,335,545,665,770,890,1055,1135,1215,1440]; call=''
     for (t,ns),y in zip(rows,yy):
         b=bb(*ns); my=min(max(y,b[1]+6),b[3]-6); x=max(p[0] for n,_,_,L in N if n in ns for u in L for q in [LineString(u).segmentize(4).coords] for p in q if abs(p[1]-my)<9)+4
-        call+=f'<path d="M{x} {my}L1035 {y}" stroke="#777" stroke-width="2.2"/><circle cx="{x}" cy="{my}" r="6" fill="{do}"/><text x="1045" y="{y-3}" font-size="29">{t.replace("&","&amp;")}</text><text x="1045" y="{y+29}" font-size="29" fill="{do}">{round(b[2]-b[0])} × {round(b[3]-b[1])}</text>'
+        call+=f'<path d="M{x} {my}L1035 {y}" stroke="#777" stroke-width="2.2"/><circle cx="{x}" cy="{my}" r="6" fill="{do}"/><text x="1045" y="{y-3}" font-size="29">{t.replace("&","&amp;")}</text><text x="1045" y="{y+29}" font-size="29" fill="{do}">{round((b[2]-b[0])*KT)} × {round((b[3]-b[1])*KT)}</text>'
     b=bb('ly cocktail','ruou cocktail'); c=bb('ly vang','ruou vang')
-    call+=f'<g text-anchor="middle"><text x="284" y="1446" font-size="25">Ly cocktail</text><text x="284" y="1474" font-size="25" fill="{do}">{round(b[2]-b[0])} × {round(b[3]-b[1])}</text></g><path d="M672 1262L700 1244H960L1035 1300" fill="none" stroke="#777" stroke-width="2.2"/><circle cx="672" cy="1262" r="6" fill="{do}"/><text x="1045" y="1307" font-size="29">Ly vang</text><text x="1045" y="1339" font-size="29" fill="{do}">{round(c[2]-c[0])} × {round(c[3]-c[1])}</text>'
+    call+=f'<g text-anchor="middle"><text x="284" y="1446" font-size="25">Ly cocktail</text><text x="284" y="1474" font-size="25" fill="{do}">{round((b[2]-b[0])*KT)} × {round((b[3]-b[1])*KT)}</text></g><path d="M672 1262L700 1244H960L1035 1300" fill="none" stroke="#777" stroke-width="2.2"/><circle cx="672" cy="1262" r="6" fill="{do}"/><text x="1045" y="1307" font-size="29">Ly vang</text><text x="1045" y="1339" font-size="29" fill="{do}">{round((c[2]-c[0])*KT)} × {round((c[3]-c[1])*KT)}</text>'
     note='Ống LED neon: '+' · '.join(f'{a} {b:.1f} m'.replace('.',',') for a,b in dai.items())+f' · tổng {sum(dai.values()):.0f} m'
-    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="2700" height="1970"><rect width="2700" height="1970" fill="#fff"/><text x="60" y="78" font-size="46">BẢNG 1992 LOUNGE · LED NEON · 1000 × 1600 mm</text><text x="2640" y="78" font-size="38" text-anchor="end" fill="{do}">BẢN DUYỆT</text><g transform="translate(60 190)">{neon}</g><g transform="translate(1290 190)">{ng(0,1000,-50,"1000 mm")}{dd}<rect width="1000" height="1600" rx="14" fill="#fff" stroke="#111" stroke-width="4"/>{net}{call}</g><text x="60" y="1860" font-size="32">{note}</text><text x="60" y="1912" font-size="32">Ống 8 mm, chữ nhỏ và chi tiết nhỏ ống 6 mm. Khung neon cách mép 40 mm. Kích thước chữ: ngang × cao (mm), tính theo tim ống.</text></svg>'
+    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="2700" height="1970"><rect width="2700" height="1970" fill="#fff"/><text x="60" y="78" font-size="46">BẢNG 1992 LOUNGE · LED NEON · {RW} × {RH} mm</text><text x="2640" y="78" font-size="38" text-anchor="end" fill="{do}">BẢN DUYỆT</text><g transform="translate(60 190)">{neon}</g><g transform="translate(1290 190)">{ng(0,1000,-50,f"{RW} mm")}{dd}<rect width="1000" height="1600" rx="14" fill="#fff" stroke="#111" stroke-width="4"/>{net}{call}</g><text x="60" y="1860" font-size="32">{note}</text><text x="60" y="1912" font-size="32">{"Ống 8 mm, chữ nhỏ và chi tiết nhỏ ống 6 mm" if KT==1 else "Tất cả dùng ống 6 mm"}. Khung neon cách mép {round(40*KT)} mm. Kích thước chữ: ngang × cao (mm), tính theo tim ống.</text></svg>'
     open('x.html','w').write('<!doctype html><meta charset=utf8><style>@import url("'+__import__('os').path.abspath('../logotd/node_modules/@fontsource/be-vietnam-pro')+'/700.css");body{margin:0}svg{display:block}text{font-family:"Be Vietnam Pro";font-weight:700;fill:#111}</style>'+svg.replace('fill="#C4121A">','style="fill:#C4121A">'))
 
     # ong khac nhom co de nhau khong
     G=[(n,d,unary_union([LineString(t) for t in L])) for n,_,d,L in N]
     for a in range(len(G)):
         for b_ in range(a):
-            z=G[a][2].distance(G[b_][2])-(G[a][1]+G[b_][1])/2
+            z=(G[a][2].distance(G[b_][2])-(G[a][1]+G[b_][1])/2)*KT
             if z<6: print('sat nhau',G[a][0],'/',G[b_][0],round(z,1))
