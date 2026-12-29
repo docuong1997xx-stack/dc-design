@@ -101,3 +101,8 @@ Nguyên văn: "Anh đưa hai món ở dưới lên trên cho anh. Ngay chỗ mũ
 - Nước ép dưa lưới 35.000 hết chỗ nên nằm ở ô cuối mục Juice Blends, dù không phải món mix.
 - Trái cây cắt sẵn: chủ dặn không ghi giá, không hỏi lại.
 - Đã kiểm: chữ, giá và số món y như bản trước, chỉ cột phải đổi chỗ.
+
+## File in khổ A3 dọc
+Nguyên văn: "tạo cái file cho anh đi rồi với làm kích thước ra ngoài cho anh." / "Để in thì in kích thước là khổ là 3 dọc đi." (hiểu là A3 dọc)
+- `tai/menu-mr-ken-a3.pdf`: 297 × 420, chừa xén 3 mỗi cạnh, CMYK, chữ là nét, 52 ảnh 300 dpi. Ảnh kích thước: `thiet-ke/menu-mr-ken-A3-kich-thuoc.jpg`.
+- Nội dung, giá lấy nguyên bản mới nhất 70 × 100, nền cam kéo thêm hai bên cho đủ A3. Chưa mở thử trong Corel. Số lượng in: chờ chủ.
