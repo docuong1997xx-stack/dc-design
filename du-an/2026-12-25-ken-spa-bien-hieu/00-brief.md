@@ -167,3 +167,8 @@ Nguyên văn (nhắn bằng giọng nói): "Tạo hai logo hai bên để anh c�
 - Nét logo tròn vẽ lại thành đường cong liền, lệch nét cũ tối đa 0,14 mm. Khe alu hẹp nhất 3,2 mm. Đường là tim nét, chưa bù dao.
 - Cắt lộng thì có miếng nhỏ rời ra, phải giữ lại dán lên mica: logo tròn 5 miếng (vương miện 2, bướm 3), khung chữ nhật 6 miếng (ruột chữ A, R, O).
 - Chưa mở thử trong Corel hay máy CNC.
+
+## File vector nguyên tấm biển
+Nguyên văn (nhắn bằng giọng nói): "Tạo luôn file Vector nguyên bản cho anh." (em hiểu là nguyên bảng, cả tấm biển)
+- File: `thiet-ke/NGUYEN-BIEN-ken-spa/bien-ken-spa-nguyen-tam-4500x540.pdf`, 1:1, không có chữ ghi kích thước. Trang 1 bản màu (14 hình), trang 2 đường cắt CNC (57 đường kín, tim nét, chưa bù dao).
+- Chưa mở thử trong Corel. Khổ 4 mét 5: chủ có nói "Bốn con rưỡi" nhưng chưa xác nhận rõ.
