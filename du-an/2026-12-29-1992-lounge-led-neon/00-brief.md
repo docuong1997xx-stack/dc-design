@@ -29,3 +29,8 @@ Nguyên văn (nhắn bằng giọng nói): "Bỏ chùm nho cho anh."
 ## Sửa lần 3 (BẢN MỚI NHẤT, CHƯA CHỐT)
 Nguyên văn (nhắn bằng giọng nói): "Ghi lại chữ Y cho anh." / "Thêm chữ Y như cũ."
 - Hiểu "chữ Y" là chữ WINE đã bỏ ở lần 1, trả lại dòng COCKTAILS & WINE như bản đầu. [CHỜ CHỦ XÁC NHẬN] Chùm nho vẫn bỏ. Ống neon khoảng 28 m và 22 m.
+
+## Chốt khổ 80 × 125 cm
+Nguyên văn (nhắn bằng giọng nói): "Một kích thước được em ơi." Em hỏi chốt khổ 1 mét và lên vector, chủ trả lời: "Không, cổ 80, 1m25." (cổ = khổ)
+- Khổ 800 × 1250 mm, ống 6 mm, tổng khoảng 22 m chưa tính hao hụt. Dồn khoảng trống cho vừa chiều cao, chữ không bóp, hai ly nhỏ lại 4%.
+- File `tai/bien-1992-lounge.pdf` đúng cỡ thật, CMYK: trang 1 xem màu, trang 2 tim ống neon. Dựng bằng `nguon/ve125.py`, `nguon/xuat125.py`. Hai ảnh khổ cũ đã bỏ. Chưa mở thử trong Corel.
