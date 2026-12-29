@@ -13,3 +13,7 @@ Nội dung chép từ hình: 1992 LOUNGE / Happy HOUR / BUY 1 GET 1 FREE / COCKT
 - Số 1992 trong hình là chữ có chân dày, ở đây vẽ thành một nét ống. Phần tô màu trong ly bỏ, chỉ còn nét ống.
 - Các ống chồng hoặc chạm nhau có chủ ý ở hai cái ly, lát chanh, ống hút, chùm nho; chữ Happy có nét giao nhau.
 - Chưa xuất file cắt, chờ chủ nói "chốt".
+
+## Sửa lần 1
+Nguyên văn (nhắn bằng giọng nói): "Bỏ chữ quay giùm anh." / "Bỏ chữ W I N E." (chủ đã đánh vần rõ)
+- Dòng COCKTAILS & WINE còn COCKTAILS, cao từ 50 lên 64 mm. Hình ly vang và chùm nho vẫn giữ.
