@@ -13,4 +13,6 @@ body{{margin:0;background:#f8efe1}}#m1 .k i{{opacity:1;color:#9c897a}}#pg{{width
 #m1 header{{background:none;border:0;gap:44px;padding:0 58px 0 62px}}.lo{{width:204px;text-align:center;flex:none}}.lo svg{{display:block;height:132px;margin:0 auto}}.lo span{{display:block;font:400 48px/50px GV;color:#f3d692;margin-top:0;white-space:nowrap}}
 #m1 h1{{font-size:142px}}</style><div id=pg><div id=hb></div><div id=hg></div><section id=m1>{P}</section></div>
 <script>document.fonts.ready.then(()=>{{let lo=[];document.querySelectorAll('.f').forEach(e=>{{let s=parseFloat(getComputedStyle(e).fontSize),s0=s;while(e.scrollWidth>e.clientWidth+.5&&s>10){{s-=.5;e.style.fontSize=s+'px'}}if(s<s0)lo.push(e.textContent+' '+s0+'>'+s)}});window.LO=lo}})</script>'''
+# tong nau dat, bot do
+for x,y in(('#8a3b12','#73502f'),('#5a3520','#4f3a2d'),('#4e2f1c','#4a352a'),('#3c2415','#33261e'),('#cf9f4d','#c2a068'),('#d9bb88','#d3bf9a'),('#e6d2b1','#e2d5bd'),('#f6e8d2','#f1e8d8'),('#f8efe1','#f5eee1')): assert x in h,x; h=h.replace(x,y)
 open('menu.html','w').write(h)
