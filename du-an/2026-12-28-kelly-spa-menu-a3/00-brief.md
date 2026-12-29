@@ -11,3 +11,10 @@ Chủ gửi ảnh 5 mẫu cũ làm từ ảnh chụp menu, chữ mờ. Nguyên v
 - Khách quét thử mã BANK, đối chiếu tên người nhận.
 - Người biết tiếng Hàn, tiếng Nga đọc lại.
 - Ảnh dịch vụ là ảnh minh họa, phần lớn dùng chung với menu Ken Spa.
+
+## File vector mẫu 1 (kem nâu đất)
+Chủ gửi hình "MẪU 01 – KEM NÂU ĐẤT, BẢN DUYỆT R05", nguyên văn (nhắn bằng giọng nói): "Thiết kế mẫu này và tạo file vector."
+- File `menu-kelly-spa-A3.pdf` gửi thẳng trong cuộc trò chuyện, KHÔNG để ở kho này vì có mã ngân hàng của khách.
+- Khổ xén 420 × 297, chừa xén mỗi cạnh 3 (trang 426 × 303). Chữ, logo, mã QR là nét; 16 ảnh dịch vụ là ảnh 300 dpi. Theo hình: 2 tấm PVC, in hai mặt giống nhau.
+- Giá đối chiếu khớp hình. Logo vẽ lại thành nét từ hình mới, chữ "Kelly Spa" dùng phông Great Vibes. Zalo, WhatsApp, BANK khớp mã trong hình; mã Instagram trong hình không đọc được, dùng mã chủ gửi khi làm card.
+- Ảnh dịch vụ là ảnh minh họa, thay ảnh mờ trong hình. Chưa mở thử trong Corel.
