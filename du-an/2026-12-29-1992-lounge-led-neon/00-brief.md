@@ -21,3 +21,7 @@ Nguyên văn (nhắn bằng giọng nói): "Bỏ chữ quay giùm anh." / "Bỏ 
 ## Thêm khổ nhỏ hơn
 Nguyên văn (nhắn bằng giọng nói): "thêm cho anh kích thước nhỏ hơn một tí đi. Thêm một ảnh nữa."
 - Thêm ảnh khổ 800 × 1280 mm (em tự chọn, nhỏ hơn 20%), cùng thiết kế. Tất cả ống 6 mm, tổng khoảng 23 m chưa tính hao hụt. Chữ LOUNGE phóng thêm để còn cao 42 mm. [CẦN CHỦ CHỌN KHỔ]
+
+## Sửa lần 2
+Nguyên văn (nhắn bằng giọng nói): "Bỏ chùm nho cho anh."
+- Bỏ chùm nho và lá ở cả hai khổ, canh hai ly ra giữa, dựng thẳng ly vang. Ống neon còn khoảng 27,5 m (khổ 1000 × 1600) và 22 m (khổ 800 × 1280), chưa tính hao hụt.

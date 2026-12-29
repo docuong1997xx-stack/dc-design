@@ -64,7 +64,7 @@ fr=aff(chu('FREE',108,.42,480,262,856),ti(262,964,.2,.08)); add('FREE',H_,8,vien
 add('COCKTAILS',T,8,chu('COCKTAILS',64,.34,600,200,1022)); add('gach 2',V,6,[[(90,1054),(165,1054)],[(835,1054),(910,1054)]])
 add('khung gio',V,8,[hcn(150,1108,700,112,56)]); add('dong ho',V,6,[arc(225,1164,36,36,-90,270,60),[(225,1142),(225,1166),(243,1166)]])
 add('12:00 – 17:00',KEM,8,aff(chu('12:00 – 17:00',62,.24,500,300,1133),ti(300,1195,.1,0)))
-k=lambda x,y:(500+(x-745)*.47,1238+(y-296)*.418); m=lambda P:[k(*p) for p in P]
+k=lambda x,y:(527+(x-745)*.47,1238+(y-296)*.418); m=lambda P:[k(*p) for p in P]
 c=m([(310,475)])[0]; R=62
 def nho(L,bo): # bo phan net nam trong hinh che
     from shapely.geometry import Polygon
@@ -78,21 +78,16 @@ add('chanh','#FFE03A',6,nho([arc(*c,R,R,0,360,70),arc(*c,R-15,R-15,0,360,60)]+[[
 e=lambda cx,cy,rx,ry,a,b:m(arc(cx,cy,rx,ry,a,b,60))
 add('ly cocktail',T,8,[e(545,480,245,38,0,360),m([(302,486),(505,690)]+arc(490,715,33,30,-40,0,8)+[(520,890)]+cat([(520,890),(505,915),(430,945),(362,968)])[1:]+[(362,988),(712,988),(712,968)]+cat([(712,968),(645,945),(575,915),(560,890)])[1:]+arc(593,715,33,30,180,220,8)+[(788,486)])])
 add('ruou cocktail',H_,6,[m(cat([(428,574),(545,592),(664,574)])+[(545,682),(428,574)])]); add('ong hut',KEM,6,[m([(652,492),(755,358),(848,300)])])
-add('ly vang',T,8,[e(1008,364,130,34,0,360),m(cat([(879,368),(840,440),(803,520),(790,572)])),m(cat([(1137,372),(1150,440),(1160,520),(1158,572)])),m([(912,752),(906,890)]+cat([(906,890),(885,925),(830,948),(780,968)])[1:]+cat([(780,968),(800,985),(910,992),(1015,985),(1040,972)])[1:]+cat([(1040,972),(990,950),(945,925),(938,890)])[1:]+[(962,752)])])
-add('ruou vang',D,8,[m(cat([(790,585),(796,640),(830,698),(885,732),(945,742),(1010,734),(1080,700),(1130,650),(1156,585)])),m(cat([(822,560),(890,584),(1000,592),(1126,570)]))])
-q=[(1176,775),(1108,843),(1246,822),(1032,910),(1100,912),(1176,905),(1258,890)]; Q=[]; tr=None
-qc=[k(*p) for p in q]; r0=24; qc=[(660+dx,1450+dy) for dx,dy in((46,-46),(22,-4),(70,-4),(-2,38),(46,38),(94,38))]
-from shapely.geometry import Point
-add('nho',H_,6,sum([nho([arc(a,b,r0,r0,0,360,50)],unary_union([Point(p).buffer(r0+2) for p in qc[:i]]) if i else Polygon()) for i,(a,b) in enumerate(qc)],[]))
-la=[(782+q*np.cos(np.radians(a)),1410+q*np.sin(np.radians(a))) for a,q in((160,20),(218,38),(243,24),(275,43),(308,26),(340,47),(12,26),(45,43),(75,24),(103,38))]
-add('la',X,6,[[tuple(p) for p in Polygon(la).buffer(-2).buffer(5).buffer(-3).exterior.coords],[(766,1416),(804,1400)]])
-add('tia ly phai',V,8,[[(742,1262),(728,1306)],[(800,1258),(748,1322)],[(836,1296),(762,1334)],[(830,1350),(772,1346)]])
+mv=lambda P:m([(x+(y-364)*.16,y) for x,y in P])   # dung thang ly vang
+add('ly vang',T,8,[mv(arc(1008,364,130,34,0,360,60)),mv(cat([(879,368),(840,440),(803,520),(790,572)])),mv(cat([(1137,372),(1150,440),(1160,520),(1158,572)])),mv([(912,752),(906,890)]+cat([(906,890),(885,925),(830,948),(780,968)])[1:]+cat([(780,968),(800,985),(910,992),(1015,985),(1040,972)])[1:]+cat([(1040,972),(990,950),(945,925),(938,890)])[1:]+[(962,752)])])
+add('ruou vang',D,8,[mv(cat([(790,585),(796,640),(830,698),(885,732),(945,742),(1010,734),(1080,700),(1130,650),(1156,585)])),mv(cat([(822,560),(890,584),(1000,592),(1126,570)]))])
+add('tia ly phai',V,8,[[(782,1272),(768,1316)],[(840,1268),(788,1332)],[(876,1306),(802,1344)],[(870,1360),(812,1356)]])
 add('tia ly trai',V,8,[[(100,1382),(162,1408)],[(92,1444),(160,1436)],[(118,1496),(176,1462)]])
 LG=lambda L:sum(LineString(t).length for t in L)*KT
 bb=lambda *ns:(lambda A:(A[:,0].min(),A[:,1].min(),A[:,0].max(),A[:,1].max()))(np.array([p for n,_,_,L in N if n in ns for t in L for p in t]))
 if __name__=='__main__':
     RW,RH=round(1000*KT),round(1600*KT)
-    ten={V:'vàng ấm',H_:'hồng',T:'trắng',KEM:'trắng ấm',D:'đỏ',X:'xanh lá','#FFE03A':'vàng chanh'}; dai={}
+    ten={V:'vàng ấm',H_:'hồng',T:'trắng',KEM:'trắng ấm',D:'đỏ','#FFE03A':'vàng chanh'}; dai={}
     for n,mau,d,L in N: dai[ten[mau]]=dai.get(ten[mau],0)+LG(L)/1000
     print({a:round(b,1) for a,b in dai.items()},round(sum(dai.values()),1)); print({n:[round(v) for v in bb(n)] for n,*_ in N})
     P=lambda t:'M'+'L'.join('%.1f %.1f'%p for p in t)
@@ -106,13 +101,13 @@ if __name__=='__main__':
     do='#C4121A'
     def ng(a,b,y,t): w=len(t)*20+16; return f'<path d="M{a} {y}H{b}" stroke="{do}" stroke-width="4"/><path fill="{do}" d="M{a} {y}l20 -7v14zM{b} {y}l-20 -7v14z"/><path d="M{a} {y-18}V{y+60}M{b} {y-18}V{y+60}" stroke="#999" stroke-width="2"/><rect x="{(a+b)/2-w/2}" y="{y-24}" width="{w}" height="48" fill="#fff"/><text x="{(a+b)/2}" y="{y+13}" font-size="36" text-anchor="middle">{t}</text>'
     dd=f'<path d="M-60 0V1600" stroke="{do}" stroke-width="4"/><path fill="{do}" d="M-60 0l-7 20h14zM-60 1600l-7 -20h14z"/><path d="M-78 0H0M-78 1600H0" stroke="#999" stroke-width="2"/><g transform="translate(-60 800) rotate(-90)"><rect x="-90" y="-24" width="180" height="48" fill="#fff"/><text y="13" font-size="36" text-anchor="middle">{RH} mm</text></g>'
-    rows=[('1992',('1992',)),('LOUNGE',('LOUNGE',)),('Happy',('Happy',)),('HOUR',('HOUR',)),('Khung hồng',('khung hong',)),('BUY 1 GET 1',('BUY 1 GET 1',)),('FREE',('FREE',)),('COCKTAILS',('COCKTAILS',)),('Khung giờ',('khung gio',)),('12:00 – 17:00',('12:00 – 17:00',)),('Chùm nho và lá',('nho','la'))]
-    yy=[110,225,335,545,665,770,890,1055,1135,1215,1440]; call=''
+    rows=[('1992',('1992',)),('LOUNGE',('LOUNGE',)),('Happy',('Happy',)),('HOUR',('HOUR',)),('Khung hồng',('khung hong',)),('BUY 1 GET 1',('BUY 1 GET 1',)),('FREE',('FREE',)),('COCKTAILS',('COCKTAILS',)),('Khung giờ',('khung gio',)),('12:00 – 17:00',('12:00 – 17:00',))]
+    yy=[110,225,335,545,665,770,890,1055,1135,1215]; call=''
     for (t,ns),y in zip(rows,yy):
         b=bb(*ns); my=min(max(y,b[1]+6),b[3]-6); x=max(p[0] for n,_,_,L in N if n in ns for u in L for q in [LineString(u).segmentize(4).coords] for p in q if abs(p[1]-my)<9)+4
         call+=f'<path d="M{x} {my}L1035 {y}" stroke="#777" stroke-width="2.2"/><circle cx="{x}" cy="{my}" r="6" fill="{do}"/><text x="1045" y="{y-3}" font-size="29">{t.replace("&","&amp;")}</text><text x="1045" y="{y+29}" font-size="29" fill="{do}">{round((b[2]-b[0])*KT)} × {round((b[3]-b[1])*KT)}</text>'
     b=bb('ly cocktail','ruou cocktail'); c=bb('ly vang','ruou vang')
-    call+=f'<g text-anchor="middle"><text x="284" y="1446" font-size="25">Ly cocktail</text><text x="284" y="1474" font-size="25" fill="{do}">{round((b[2]-b[0])*KT)} × {round((b[3]-b[1])*KT)}</text></g><path d="M672 1262L700 1244H960L1035 1300" fill="none" stroke="#777" stroke-width="2.2"/><circle cx="672" cy="1262" r="6" fill="{do}"/><text x="1045" y="1307" font-size="29">Ly vang</text><text x="1045" y="1339" font-size="29" fill="{do}">{round((c[2]-c[0])*KT)} × {round((c[3]-c[1])*KT)}</text>'
+    call+=f'<g text-anchor="middle"><text x="284" y="1446" font-size="25">Ly cocktail</text><text x="284" y="1474" font-size="25" fill="{do}">{round((b[2]-b[0])*KT)} × {round((b[3]-b[1])*KT)}</text></g><path d="M699 1262L727 1244H960L1035 1300" fill="none" stroke="#777" stroke-width="2.2"/><circle cx="699" cy="1262" r="6" fill="{do}"/><text x="1045" y="1307" font-size="29">Ly vang</text><text x="1045" y="1339" font-size="29" fill="{do}">{round((c[2]-c[0])*KT)} × {round((c[3]-c[1])*KT)}</text>'
     note='Ống LED neon: '+' · '.join(f'{a} {b:.1f} m'.replace('.',',') for a,b in dai.items())+f' · tổng {sum(dai.values()):.0f} m'
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="2700" height="1970"><rect width="2700" height="1970" fill="#fff"/><text x="60" y="78" font-size="46">BẢNG 1992 LOUNGE · LED NEON · {RW} × {RH} mm</text><text x="2640" y="78" font-size="38" text-anchor="end" fill="{do}">BẢN DUYỆT</text><g transform="translate(60 190)">{neon}</g><g transform="translate(1290 190)">{ng(0,1000,-50,f"{RW} mm")}{dd}<rect width="1000" height="1600" rx="14" fill="#fff" stroke="#111" stroke-width="4"/>{net}{call}</g><text x="60" y="1860" font-size="32">{note}</text><text x="60" y="1912" font-size="32">{"Ống 8 mm, chữ nhỏ và chi tiết nhỏ ống 6 mm" if KT==1 else "Tất cả dùng ống 6 mm"}. Khung neon cách mép {round(40*KT)} mm. Kích thước chữ: ngang × cao (mm), tính theo tim ống.</text></svg>'
     open('x.html','w').write('<!doctype html><meta charset=utf8><style>@import url("'+__import__('os').path.abspath('../logotd/node_modules/@fontsource/be-vietnam-pro')+'/700.css");body{margin:0}svg{display:block}text{font-family:"Be Vietnam Pro";font-weight:700;fill:#111}</style>'+svg.replace('fill="#C4121A">','style="fill:#C4121A">'))
