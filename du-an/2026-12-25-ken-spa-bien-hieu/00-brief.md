@@ -161,9 +161,9 @@ Nguyên văn: "Anh tải không được." / "Import vô Corel nó toàn là qua
 - Làm lại 4 file kiểu gọn cho Corel, thay thư mục TACH-RIENG: `thiet-ke/CHO-COREL-ken-spa/`. Không còn lớp cắt, không trong suốt, chữ gộp theo dòng (card mặt trước 138 mảnh còn 19, menu khoảng 2.460 còn 297). Card 90 × 54 mm, ba món kia khổ giảm 10%.
 - Chủ báo 28/12: "Có rồi em." (em hiểu là file gọn đã hiện lên trong Corel). Link tải thẳng nằm trong thư mục `tai/`.
 
-## Hai logo hai bên, cắt CNC (BẢN DUYỆT)
-Nguyên văn (nhắn bằng giọng nói): "Tạo hai logo hai bên để anh cắt CMC." (em hiểu là biển ngang Ken Spa có logo cả hai đầu, và file 2 logo để cắt CNC)
-- File cắt: `thiet-ke/LOGO-HAI-BEN-cat-cnc/2-logo-ken-spa-cat-cnc.pdf`, đúng cỡ thật của biển 4500: viền 441, mặt alu 419,4, hình logo 380 × 225. Hai logo giống nhau, không lật.
-- Nét vẽ lại thành đường cong liền, lệch nét cũ tối đa 0,14 mm. Khe alu hẹp nhất 3,2 mm. Đường là tim nét, chưa bù dao.
-- Mỗi logo có 5 miếng nhỏ rời ra khi cắt lộng (2 ở vương miện, 3 ở bướm), phải giữ lại dán lên mica.
-- Biển vẫn 4500: hộp dịch vụ thu từ 1207 còn 751, chữ HAIR SALON từ 1098 còn 641 mm. [CẦN CHỦ XÁC NHẬN]
+## Logo tròn và logo chữ nhật, cắt CNC
+Nguyên văn (nhắn bằng giọng nói): "Tạo hai logo hai bên để anh cắt CMC." / "Logo chữ nhật. Và logo tròn cho anh." (em hiểu là logo tròn bên trái và khung chữ nhật HAIR SALON, NAIL • EYELASH bên phải của biển)
+- File cắt: `thiet-ke/LOGO-TRON-VA-CHU-NHAT-cat-cnc/`, đúng cỡ thật theo biển 4500: tròn 441 (mặt trong 419), chữ nhật 1207 × 441 (mặt trong 1186 × 419). 47 đường, đều kín.
+- Nét logo tròn vẽ lại thành đường cong liền, lệch nét cũ tối đa 0,14 mm. Khe alu hẹp nhất 3,2 mm. Đường là tim nét, chưa bù dao.
+- Cắt lộng thì có miếng nhỏ rời ra, phải giữ lại dán lên mica: logo tròn 5 miếng (vương miện 2, bướm 3), khung chữ nhật 6 miếng (ruột chữ A, R, O).
+- Chưa mở thử trong Corel hay máy CNC.
