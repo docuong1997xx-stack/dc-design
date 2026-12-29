@@ -25,3 +25,7 @@ Nguyên văn (nhắn bằng giọng nói): "thêm cho anh kích thước nhỏ h
 ## Sửa lần 2
 Nguyên văn (nhắn bằng giọng nói): "Bỏ chùm nho cho anh."
 - Bỏ chùm nho và lá ở cả hai khổ, canh hai ly ra giữa, dựng thẳng ly vang. Ống neon còn khoảng 27,5 m (khổ 1000 × 1600) và 22 m (khổ 800 × 1280), chưa tính hao hụt.
+
+## Sửa lần 3 (BẢN MỚI NHẤT, CHƯA CHỐT)
+Nguyên văn (nhắn bằng giọng nói): "Ghi lại chữ Y cho anh." / "Thêm chữ Y như cũ."
+- Hiểu "chữ Y" là chữ WINE đã bỏ ở lần 1, trả lại dòng COCKTAILS & WINE như bản đầu. [CHỜ CHỦ XÁC NHẬN] Chùm nho vẫn bỏ. Ống neon khoảng 28 m và 22 m.

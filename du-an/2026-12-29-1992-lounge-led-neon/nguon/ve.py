@@ -61,7 +61,7 @@ r=lambda P:cat(P,10)
 add('khung hong',H_,8,[LineString([(86,738),(330,694),(600,664),(918,640),(856,800),(906,925),(620,968),(340,990),(76,1000),(148,866),(86,738)]).buffer(0.01) and [tuple(p) for p in __import__('shapely').geometry.Polygon([(86,738)]+cat([(86,738),(330,692),(620,658),(918,638)])[1:]+[(858,800),(908,925)]+cat([(908,925),(620,968),(340,990),(76,1000)])[1:]+[(150,868)]).buffer(-10).buffer(20).buffer(-10).exterior.coords]])
 by=aff(chu('BUY 1 GET 1',76,.24,610,190,744,{'1':1.2}),ti(190,820,.2,.09)); add('BUY 1 GET 1',T,10,by)
 fr=aff(chu('FREE',108,.42,480,262,856),ti(262,964,.2,.08)); add('FREE',H_,8,vien(fr,27,4))
-add('COCKTAILS',T,8,chu('COCKTAILS',64,.34,600,200,1022)); add('gach 2',V,6,[[(90,1054),(165,1054)],[(835,1054),(910,1054)]])
+add('COCKTAILS & WINE',T,6,chu('COCKTAILS & WINE',50,.32,640,180,1030)); add('gach 2',V,6,[[(85,1055),(145,1055)],[(855,1055),(915,1055)]])
 add('khung gio',V,8,[hcn(150,1108,700,112,56)]); add('dong ho',V,6,[arc(225,1164,36,36,-90,270,60),[(225,1142),(225,1166),(243,1166)]])
 add('12:00 – 17:00',KEM,8,aff(chu('12:00 – 17:00',62,.24,500,300,1133),ti(300,1195,.1,0)))
 k=lambda x,y:(527+(x-745)*.47,1238+(y-296)*.418); m=lambda P:[k(*p) for p in P]
@@ -101,7 +101,7 @@ if __name__=='__main__':
     do='#C4121A'
     def ng(a,b,y,t): w=len(t)*20+16; return f'<path d="M{a} {y}H{b}" stroke="{do}" stroke-width="4"/><path fill="{do}" d="M{a} {y}l20 -7v14zM{b} {y}l-20 -7v14z"/><path d="M{a} {y-18}V{y+60}M{b} {y-18}V{y+60}" stroke="#999" stroke-width="2"/><rect x="{(a+b)/2-w/2}" y="{y-24}" width="{w}" height="48" fill="#fff"/><text x="{(a+b)/2}" y="{y+13}" font-size="36" text-anchor="middle">{t}</text>'
     dd=f'<path d="M-60 0V1600" stroke="{do}" stroke-width="4"/><path fill="{do}" d="M-60 0l-7 20h14zM-60 1600l-7 -20h14z"/><path d="M-78 0H0M-78 1600H0" stroke="#999" stroke-width="2"/><g transform="translate(-60 800) rotate(-90)"><rect x="-90" y="-24" width="180" height="48" fill="#fff"/><text y="13" font-size="36" text-anchor="middle">{RH} mm</text></g>'
-    rows=[('1992',('1992',)),('LOUNGE',('LOUNGE',)),('Happy',('Happy',)),('HOUR',('HOUR',)),('Khung hồng',('khung hong',)),('BUY 1 GET 1',('BUY 1 GET 1',)),('FREE',('FREE',)),('COCKTAILS',('COCKTAILS',)),('Khung giờ',('khung gio',)),('12:00 – 17:00',('12:00 – 17:00',))]
+    rows=[('1992',('1992',)),('LOUNGE',('LOUNGE',)),('Happy',('Happy',)),('HOUR',('HOUR',)),('Khung hồng',('khung hong',)),('BUY 1 GET 1',('BUY 1 GET 1',)),('FREE',('FREE',)),('COCKTAILS & WINE',('COCKTAILS & WINE',)),('Khung giờ',('khung gio',)),('12:00 – 17:00',('12:00 – 17:00',))]
     yy=[110,225,335,545,665,770,890,1055,1135,1215]; call=''
     for (t,ns),y in zip(rows,yy):
         b=bb(*ns); my=min(max(y,b[1]+6),b[3]-6); x=max(p[0] for n,_,_,L in N if n in ns for u in L for q in [LineString(u).segmentize(4).coords] for p in q if abs(p[1]-my)<9)+4
