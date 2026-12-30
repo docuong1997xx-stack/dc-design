@@ -1,0 +1,1 @@
+r(){ ../bvenv/bin/python mk.py -- $1 $2 $PWD/r/$3.exr $4 $5 $6 2>&1 | grep -E "RENDER|Error|error|line"; PYTHONPATH=../work ../venv/bin/python ../work/post.py r/$3.exr r/$3.png $([ $2 = ngay ] && echo ngay || echo dem); }
