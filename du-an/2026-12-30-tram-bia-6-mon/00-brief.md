@@ -10,3 +10,4 @@
 - Chủ nói: "Lên Firefighter cho anh." (hiểu là: lên file vector). File: `tai/tram-bia-6-mon.pdf`, đúng khổ thật, CMYK.
 - Chữ và khung là nét vector; hình chụp, nền, logo là ảnh đã làm nét gấp 4 bằng máy. Chưa mở thử trong Corel.
 - 30/12: sửa chữ "fish" bị lệch chữ i, bản đúng trong `tai/`. "Gỏi cá giỏi" vẫn chờ khách xác nhận.
+- Chủ xác nhận 30/12: tên món "Gỏi cá giỏi" viết đúng. File trong `tai/` giữ nguyên.
