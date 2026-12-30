@@ -47,3 +47,4 @@ Nguyên văn (nhắn bằng giọng nói): "Làm cái bản vẽ gia công sắt
 - Em đề xuất, [CẦN CHỦ XÁC NHẬN]: chân thừa 120, xòe 600, sắt dày 1,2 ly, kiểu gấp. Vẽ bằng `nguon/khung-sat-25.py`.
 - Sửa 30/12: "Hở cái chân, từ, dưới lên, mấy cây ngang là 2 tấc cho anh. Còn cái khung trên là 1 mét, 25." Hở chân 200, khung trên 1250, cây đứng 1450 (4 cây), cây ngang 750 (6 cây), cao đứng 1428, xích 237. Vẫn hết 2 cây 6 mét. Thay các số ở trên.
 - Chủ duyệt 30/12: em hỏi "xòe chân 6 tấc được chưa", chủ trả lời "Đúng rồi." Còn sắt dày 1,2 ly là em đề xuất.
+- 30/12: "Em bỏ hình chính giữa đi em ơi." / "Để hình chính giữa nhìn lộn á." Đã bỏ hình nhìn ngang hông, số xòe chân và dây xích ghi thẳng lên hình ráp xong. Kích thước không đổi.

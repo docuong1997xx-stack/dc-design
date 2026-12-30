@@ -18,35 +18,21 @@ hop=lambda x,y,w,h,m='#cfd6dc':o.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{
 t(60,86,'KHUNG CHÂN CHỮ A · SẮT VUÔNG 25 · BẢNG NEON 1992 LOUNGE 800 × 1250',50,'#111','start'); t(2640,86,'CHỦ DUYỆT 30/12',42,D,'end')
 t(60,142,'Đơn vị mm. Làm 2 khung giống hệt nhau, nối bản lề ở trên.',36,'#444','start')
 # 1. nhin thang
-k=.81; x0,y0=300,330; Y=lambda v:y0+v*k; Z=lambda v:x0+v*k
+k=.81; x0,y0=420,330; Y=lambda v:y0+v*k; Z=lambda v:x0+v*k
 t(Z(W/2),225,'1. MỘT KHUNG, NHÌN THẲNG',38)
 for x in(0,W-T): hop(Z(x),Y(0),T*k,L*k)
 for y in(0,H/2-T/2,H-T): hop(Z(T),Y(y),NG*k,T*k)
 for x in(0,W): l(Z(x),256,Z(x),Y(0)-6,'#999',2)
 do(Z(0),284,Z(W),284,f'{W}')
-for y in(0,L): l(140,Y(y),Z(0)-6,Y(y),'#999',2)
-do(165,Y(0),165,Y(L),f'{L}'); l(210,Y(H),Z(0)-6,Y(H),'#999',2); do(235,Y(0),235,Y(H),f'{H}'); do(235,Y(H),235,Y(L),f'{CH}',34)
+for y in(0,L): l(260,Y(y),Z(0)-6,Y(y),'#999',2)
+do(285,Y(0),285,Y(L),f'{L}'); l(330,Y(H),Z(0)-6,Y(H),'#999',2); do(355,Y(0),355,Y(H),f'{H}'); do(355,Y(H),355,Y(L),f'{CH}',34)
 for a in(T,H/2+T/2): do(Z(W/2),Y(a),Z(W/2),Y(a+HO),vn(HO,1),36)
 do(Z(T),Y(H)+48,Z(W-T),Y(H)+48,f'{NG}',36)
 t(Z(200),Y(120)+0,'3 cây ngang',34,X); t(Z(200),Y(120)+42,'cắt thẳng, lọt lòng',27,X)
 t(Z(600),Y(900),'2 cây đứng',34,X); t(Z(600),Y(900)+42,'suốt từ trên xuống',27,X)
-# 2. nhin hong
-cx,yt=1420,330+T*s*k; q=lambda e,a,b:(cx+e*(a*s+b*c)*k,yt+(a*c-b*s)*k)   # a: doc cay tu dinh, b: be day ra ngoai
-t(cx,225,'2. NHÌN NGANG HÔNG',38)
-for e in(-1,1):
-    o.append('<path fill="#cfd6dc" stroke="#111" stroke-width="3" d="M'+'L'.join('%.1f %.1f'%q(e,*p) for p in((0,0),(L,0),(L,T),(0,T)))+'z"/>')
-    o.append(f'<path stroke="{X}" stroke-width="7" d="M'+'L'.join('%.1f %.1f'%q(e,*p) for p in((0,T+4),(H,T+4)))+'"/>')
-yd=q(1,L,0)[1]; l(cx-330,yd,cx+400,yd,'#111',4)
-o.append(f'<circle cx="{cx}" cy="{yt}" r="11" fill="{D}"/>'); l(cx+10,yt-6,cx+90,yt+30,'#111',2); t(cx+98,yt+42,'Bản lề',32,'#111','start')
-a,b=q(-1,H/2,0),q(1,H/2,0); l(*a,*b,'#111',5,'stroke-dasharray="4 9" stroke-linecap="round"'); t(cx,a[1]-22,'Dây xích',30); t(cx,a[1]+44,f'{XICH:.0f}',34,D)
-p=q(1,430,T+8); l(p[0]+4,p[1],p[0]+60,p[1]-30,X,2); t(p[0]+66,p[1]-34,'Mặt bảng',32,X,'start'); t(p[0]+66,p[1]+4,'bắn vào khung',30,X,'start')
-l(cx,yt+16,cx,yt+620*k*.0+250,'#999',2,'stroke-dasharray="10 8"'); t(cx-122,yt+215,'nghiêng',30,D,'end'); t(cx-122,yt+255,f'{vn(GOC,1)}°'.replace(',0',''),34,D,'end')
-for e in(-1,1): l(q(e,L,T)[0],q(e,L,T)[1]+4,q(e,L,T)[0],yd+82,'#999',2)
-do(q(-1,L,T)[0],yd+56,q(1,L,T)[0],yd+56,f'{XOE}')
-xc=cx-345; l(xc-18,330,cx-22,330,'#999',2); l(xc-18,yd,cx-330,yd,'#999',2); do(xc,330,xc,yd,f'{CAO:.0f}')
 # 3. hinh khoi
 def ph(v):   # nhin cheo tu truoc ben phai
-    x,y,z=v; g=math.radians(32); e=math.radians(12); u=x*math.cos(g)-y*math.sin(g); w=x*math.sin(g)+y*math.cos(g); return (2235+(u-340)*.69,1410-(z*math.cos(e)+w*math.sin(e))*.69,w*math.cos(e)-z*math.sin(e))
+    x,y,z=v; g=math.radians(32); e=math.radians(12); u=x*math.cos(g)-y*math.sin(g); w=x*math.sin(g)+y*math.cos(g); return (1900+(u-340)*.76,1470-(z*math.cos(e)+w*math.sin(e))*.76,w*math.cos(e)-z*math.sin(e))
 M=[]
 def thanh(e,x1,x2,a1,a2,dau=1,cuoi=1,doc=0):   # hop trong he toa do cua khung nghieng e (-1 la mat truoc)
     G=[[(x,e*(a*s+b*c),CAO-T*s-(a*c-b*s)) for b in(0,T)] for x in(x1,x2) for a in(a1,a2)]
@@ -58,10 +44,17 @@ for e in(1,-1):
     for a in(0,H/2-T/2,H-T):
         for i in range(10): thanh(e,T+NG*i/10,T+NG*(i+1)/10,a,a+T,i==0,i==9)
 for _,f,m in sorted(M,key=lambda v:-v[0]): g=int(205*m); o.append(f'<path fill="rgb({g},{g+5},{g+10})" stroke="rgb({g},{g+5},{g+10})" stroke-width="2" stroke-linejoin="round" d="M'+'L'.join('%.1f %.1f'%ph(v)[:2] for v in f)+'z"/>')
-t(2235,225,'3. HÌNH KHỐI',38)
+t(1900,225,'2. RÁP XONG',38)
+n=[ph((-60,e*(L*s+T*c),0)) for e in(-1,1)]; m=[ph((0,e*(L*s+T*c),0)) for e in(-1,1)]
+for a,b in zip(m,n): l(a[0]-6,a[1],b[0]-14,b[1],'#999',2)
+n.sort(); do(*n[0][:2],*n[1][:2],f'{XOE}',36)
+m=[ph((-T*0,e*(H/2)*s,CAO-T*s-H/2*c)) for e in(-1,1)]; l(*m[0][:2],*m[1][:2],'#111',6,'stroke-dasharray="3 9" stroke-linecap="round"')
+l(m[1][0]-8,m[1][1]-14,m[1][0]-70,m[1][1]-60,X,2); t(m[1][0]-78,m[1][1]-72,'Dây xích',32,X,'end'); t(m[1][0]-78,m[1][1]-32,f'{XICH:.0f}',34,D,'end')
+h=ph((0,0,CAO)); l(h[0]-6,h[1]-2,h[0]-70,h[1]-30,X,2); t(h[0]-78,h[1]-24,'Bản lề',32,X,'end')
+t(2310,900,f'Đứng cao {CAO:.0f}',34,D,'start')
 # 4. cat sat
 y=1700; kk=1560/6000
-t(60,y-62,'4. CẮT SẮT: 2 CÂY 6 MÉT LÀ ĐỦ',38,'#111','start')
+t(60,y-62,'3. CẮT SẮT: 2 CÂY 6 MÉT LÀ ĐỦ',38,'#111','start')
 for i,(n,d) in enumerate(((4,L),(6,NG))):
     yy=y-28+i*92; du=6000-n*(d+MACH); t(60,yy+42,f'Cây {i+1}',34,'#111','start')
     for j in range(n): x=190+j*(d+MACH)*kk; hop(x,yy,d*kk,60); t(x+d*kk/2,yy+42,f'{d}',36,D)
