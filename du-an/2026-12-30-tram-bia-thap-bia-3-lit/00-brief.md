@@ -6,3 +6,7 @@
 - Đã sửa lỗi trên ảnh gốc: "BA MIẾN" thành "BA MIỀN".
 - Chữ, bảng treo vẽ lại; tháp bia, ly, bàn gỗ, lá lấy từ ảnh nhỏ 936 × 1681, cần ảnh gốc để in nét.
 - [CẦN CHỦ XÁC NHẬN] có thêm hotline, địa chỉ không; chất liệu; số tấm. Chưa có file in, chờ chủ chốt.
+
+## File vector (30/12)
+- Chủ nói: "Lên Firefighter cho anh." (hiểu là: lên file vector). File: `tai/thap-bia-3-lit.pdf`, đúng khổ thật, CMYK.
+- Chữ và khung là nét vector; hình chụp, nền, logo là ảnh đã làm nét gấp 4 bằng máy. Chưa mở thử trong Corel.

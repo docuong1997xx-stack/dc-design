@@ -5,4 +5,8 @@
 - Nội dung chép theo ảnh, mở bán 31/12/2026: việc gấp.
 - Đã sửa: logo không còn đè chữ BIA, chữ lớn hơn.
 - Ảnh quán và logo phóng từ ảnh nhỏ 1200 × 1800. Cần ảnh gốc trước khi in 2 × 3 mét.
-- Chưa có file in, chờ chủ chốt.
+
+
+## File vector (30/12)
+- Chủ nói: "Lên Firefighter cho anh." (hiểu là: lên file vector). File: `tai/tram-bia-mo-ban.pdf`, đúng khổ thật, CMYK.
+- Chữ và khung là nét vector; hình chụp, nền, logo là ảnh đã làm nét gấp 4 bằng máy. Chưa mở thử trong Corel.

@@ -103,7 +103,7 @@ def lam(src,dst,dpi,khung=None):   # khung: o cua tung anh (pt), gop cac manh an
             if e[0]=='i':
                 n=add(b'<</Type/XObject/Subtype/Image/Width %d/Height %d/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length %d>>stream\n'%(*e[2],len(e[1]))+e[1]+b'\nendstream'); xo.append(n); x0,y0,x1,y1=e[3]; out.append(f'q {f(x1-x0)} 0 0 {f(y1-y0)} {f(x0)} {f(H-y1)} cm /I{n} Do Q'); continue
             out.append(' '.join(f(v) for v in e[1])+(' rg' if e[0]=='f' else ' RG'))
-            if e[0]=='s': out.append(f(e[2][0])+' w')
+            if e[0]=='s': out.append(f(e[2][0])+' w 1 J 1 j')
             for a,L in e[3]:
                 out.append(Z(a)+' m'); out+=[Z(x[0])+' l' if len(x)==1 else ' '.join(map(Z,x))+' c' for x in L]
                 if e[0]=='f' or e[2][1]: out.append('h')
