@@ -28,8 +28,8 @@ for n,p in enumerate(d,1):
     if p.get_fonts(): loi.append(T+f'con {len(p.get_fonts())} phong chu, chua chuyen thanh net')
     s=b''.join(d.xref_stream(x) or b'' for x in p.get_contents()); r=len(re.findall(rb'\s(?:rg|RG)\s',s))
     if r: loi.append(T+f'con {r} mau RGB, chua phai CMYK')
-    elif 'OutputIntents' not in d.xref_object(d.pdf_catalog()): y.append(T+'CMYK chua gan bang mau, vao Corel se bi doi mau: chay gan-bang-mau.py')
     for i in p.get_images(full=True):
+        if d.xref_get_key(i[0],'Filter')[1]=='/DCTDecode' and i[5] in('DeviceCMYK','ICCBased'): loi.append(T+'anh JPEG CMYK, vao Corel bi dao mau: chay anh-cho-corel.py')
         if i[5] not in('DeviceCMYK','DeviceGray','ICCBased'): loi.append(T+f'anh con mau {i[5]}')
         if i[5]=='ICCBased':
             z=d.xref_get_key(i[0],'ColorSpace')[1]; z=re.search(r'ICCBased (\d+) 0 R',z if z.startswith('[') else d.xref_object(int(z.split()[0])))
