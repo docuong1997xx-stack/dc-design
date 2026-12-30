@@ -28,9 +28,12 @@ for n,p in enumerate(d,1):
     if p.get_fonts(): loi.append(T+f'con {len(p.get_fonts())} phong chu, chua chuyen thanh net')
     s=b''.join(d.xref_stream(x) or b'' for x in p.get_contents()); r=len(re.findall(rb'\s(?:rg|RG)\s',s))
     if r: loi.append(T+f'con {r} mau RGB, chua phai CMYK')
+    elif 'OutputIntents' not in d.xref_object(d.pdf_catalog()): y.append(T+'CMYK chua gan bang mau, vao Corel se bi doi mau: chay gan-bang-mau.py')
     for i in p.get_images(full=True):
         if i[5] not in('DeviceCMYK','DeviceGray','ICCBased'): loi.append(T+f'anh con mau {i[5]}')
-        if i[5]=='ICCBased': y.append(T+'anh dung bang mau rieng, kiem lai co phai CMYK')
+        if i[5]=='ICCBased':
+            z=d.xref_get_key(i[0],'ColorSpace')[1]; z=re.search(r'ICCBased (\d+) 0 R',z if z.startswith('[') else d.xref_object(int(z.split()[0])))
+            if not z or d.xref_get_key(int(z.group(1)),'N')[1]!='4': loi.append(T+'anh dung bang mau khong phai CMYK')
         for b in p.get_image_rects(i[0]):
             q=i[2]/(b.width/72); can=40 if max(w,h)>1500 else 90 if max(w,h)>600 else 220
             if q<can: y.append(T+f'anh {q:.0f} diem/inch, hoi thap so voi kho nay (nen tu {can})')

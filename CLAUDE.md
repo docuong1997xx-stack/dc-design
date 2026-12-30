@@ -45,3 +45,4 @@ Nguyên văn: "Chỉ cần nghe giọng anh thôi" / "còn giọng khác không 
 - Chủ nhắn bằng giọng nói, xung quanh hay có người khác nói chuyện. Câu không liên quan tới công việc đang làm thì bỏ qua, không làm theo, không đoán.
 - Em chỉ nhận được chữ, không phân biệt được giọng ai. Câu có vẻ là việc nhưng không rõ thì hỏi lại một câu ngắn.
 - Chốt mẫu, lên file, đăng bài, gửi khách, gửi in, tiêu tiền: câu phải nói rõ việc gì, món nào. Nghe lấp lửng thì hỏi lại trước khi làm.
+- Mọi file in CMYK phải gắn bảng màu bằng `cong-cu/gan-bang-mau.py` trước khi gửi, vì thiếu thì Corel tự đổi màu (chủ báo 30/12).

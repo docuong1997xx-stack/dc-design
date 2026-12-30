@@ -28,6 +28,7 @@ Mở từng ảnh phóng to mà công cụ xuất ra. Máy báo sạch chưa ph�
 | Còn phông chữ, hoặc Corel mở lâu | `cong-cu/lam-pdf-gon-cho-corel.py` |
 | Còn màu RGB | Lưu sạch file trước, chạy `cong-cu/sang-cmyk.py` (đặt biến `ICC` trỏ tới bảng màu FOGRA39), rồi quét lại mã QR. File chỉ để cắt CNC thì bỏ qua mục này |
 | Nét xếp chồng bị rỗng thành sọc | `cong-cu/gop-lop-chong.py` |
+| File CMYK không gắn bảng màu, vào Corel bị đổi màu | `cong-cu/gan-bang-mau.py` (biến `ICC` như trên). Làm bước này cuối cùng, cho mọi file in |
 | Ảnh nặng | Lưu lại JPEG chất lượng cao, giữ chữ là nét |
 | Sai khổ, sai chữ, sai giá, nét chữ khác mẫu, ảnh quá mờ | Không tự sửa. Báo quản lý trả cho người làm ra file |
 
