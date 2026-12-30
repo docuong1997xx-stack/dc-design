@@ -34,3 +34,9 @@ Nguyên văn (nhắn bằng giọng nói): "Ghi lại chữ Y cho anh." / "Thêm
 Nguyên văn (nhắn bằng giọng nói): "Một kích thước được em ơi." Em hỏi chốt khổ 1 mét và lên vector, chủ trả lời: "Không, cổ 80, 1m25." (cổ = khổ)
 - Khổ 800 × 1250 mm, ống 6 mm, tổng khoảng 22 m chưa tính hao hụt. Dồn khoảng trống cho vừa chiều cao, chữ không bóp, hai ly nhỏ lại 4%.
 - File `tai/bien-1992-lounge.pdf` đúng cỡ thật, CMYK: trang 1 xem màu, trang 2 tim ống neon. Dựng bằng `nguon/ve125.py`, `nguon/xuat125.py`. Hai ảnh khổ cũ đã bỏ. Chưa mở thử trong Corel.
+
+## Mẫu mới (BẢN DUYỆT, 30/12)
+Chủ gửi ảnh bảng chữ A 1992 Lounge bố cục mới, nói: "Thiết kế lại cái này cho anh."
+- Hai ly đưa lên giữa, HOUR một nét, ly cocktail xanh, ly vang trắng và đỏ, thêm nét cong dưới HOUR. Giữ khổ đã chốt 800 × 1250 mm.
+- Em đề xuất: HOUR ống 12 mm, BUY 1 GET 1 ống 8 mm, còn lại 6 mm; phần nước trong ly dán màu xanh, đỏ. [CẦN CHỦ XÁC NHẬN]
+- Vẽ bằng `nguon/ve2.py`. Chưa lên file vector, chờ chủ chốt. `tai/bien-1992-lounge.pdf` là mẫu CŨ.
