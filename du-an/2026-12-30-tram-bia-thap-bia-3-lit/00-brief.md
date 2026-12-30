@@ -11,3 +11,4 @@
 - Chủ nói: "Lên Firefighter cho anh." (hiểu là: lên file vector). File: `tai/thap-bia-3-lit.pdf`, đúng khổ thật, CMYK.
 - Chữ và khung là nét vector; hình chụp, nền, logo là ảnh đã làm nét gấp 4 bằng máy. Chưa mở thử trong Corel.
 - Soát lại 30/12: bóng đổ số "3" bị sọc trong file đầu tiên, đã sửa thành khối đặc. Bản đúng là bản trong `tai/` sau lần sửa này.
+- 30/12 lần 2: file đầu còn lấy nhầm kiểu chữ "p", "h", đã sửa cho khớp ảnh mẫu. Chủ yêu cầu tiếp: "Chỉnh cái phông chữ một tháp 3 lít thì hơi ít, cho anh." (chờ duyệt phông mới)

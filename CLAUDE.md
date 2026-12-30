@@ -26,6 +26,12 @@ Nguyên văn (nhắn bằng giọng nói): "Lúc nào cũng lấy màu sim cây 
 - Mọi file giao để in phải là màu CMYK, không còn RGB. Làm phẳng cho Corel xong thì chạy `cong-cu/sang-cmyk.py` (bảng màu FOGRA39), rồi quét lại mã QR.
 - Ảnh xem trước dựng từ file CMYK để chủ thấy gần đúng màu in. Video và ảnh đăng mạng vẫn dùng RGB.
 
+## Soát lỗi file trước khi gửi
+Nguyên văn: "tạo cho anh thêm một nhân viên để sửa lỗi file, trước khi, gỡ. Nhân viên AI" (gỡ = gửi)
+- File PDF để in hay để cắt nào cũng phải qua nhân viên `sua-loi-file` (`.claude/agents/sua-loi-file.md`) rồi mới gửi chủ và đưa vào `tai/`. Gọi được agent phụ thì gọi, đây là việc chủ đã dặn; không gọi được thì tự làm đúng các bước trong file đó.
+- Gom nhiều file vào một lần gọi cho đỡ tốn. Ảnh xem trước thì không cần gọi, tự xem lại là được.
+- Kết quả "CHƯA GỬI ĐƯỢC" thì không gửi, báo chủ lỗi gì.
+
 ## Mẫu video quảng cáo DC Design
 Nguyên văn: "Giống hệt video trước cho anh." / "Mẫu video như vậy em ghi nhớ vào." / "Lấy hình ảnh khác cho anh nhé."
 - Chủ nói làm thêm video thì làm theo đúng mẫu này, không hỏi lại kiểu: dọc 1080 x 1920 toàn màn hình, 60 giây, không nhạc, đăng Facebook. Một file MP4.

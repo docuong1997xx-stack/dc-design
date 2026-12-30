@@ -1,4 +1,4 @@
-import json,sys,os,pathops
+import json,sys,os,re,pathops
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont as iv
 from fontTools.pens.transformPen import TransformPen
@@ -12,16 +12,23 @@ def phong(f,w,s):
         if D[f][1]: t=iv(t,{'wght':w,**{a.axisTag:a.defaultValue for a in t['fvar'].axes if a.axisTag!='wght'}})
         C[k]=(t.getGlyphSet(),t.getBestCmap(),t['head'].unitsPerEm)
     return C[k]
+import io,uharfbuzz as hb
+HB={}
+def bien_the(f,w,chu):   # phong viet tay doi kieu chu theo chu dung canh (calt): lay dung kieu trinh duyet da ve trong anh mau
+    if (f,w) not in HB: b=io.BytesIO(); t=TTFont(D[f][0]%'latin'); t.flavor=None; t.save(b); HB[f,w]=(hb.Font(hb.Face(b.getvalue())),t.getGlyphOrder())
+    F,G=HB[f,w]; b=hb.Buffer(); b.add_str(chu); b.guess_segment_properties(); hb.shape(F,b,{}); return {i.cluster:G[i.codepoint] for i in b.glyph_infos}
+GOC={'hoi Ít'}   # cum nay anh mau dung kieu chu goc. Cum moi thi chong len anh mau (cong-cu/chong-mau.py) roi chon
 o=[]; Q=[]; J=json.load(open(f'{T}-chu.json'))
 for t in J:
     A=pathops.Path()
-    for ch,(x,y,_) in zip(t['s'],t['P']):
+    kieu=bien_the(t['f'],t['w'],t['s']) if t['f']=='Sr' and t['s'] not in GOC else {}
+    for n,(ch,(x,y,_)) in enumerate(zip(t['s'],t['P'])):
         if ch==' ': continue
         for s in('latin','vietnamese'):
             g,c,u=phong(t['f'],t['w'],s)
             if ord(ch) in c: break
         else: raise SystemExit('thieu '+ch)
-        k=t['z']/u; q=pathops.Path(); g[c[ord(ch)]].draw(TransformPen(q.getPen(glyphSet=g),(k*t['sx'],0,0,-k,x,y))); q.simplify(fix_winding=True)
+        k=t['z']/u; q=pathops.Path(); ten=c[ord(ch)]; ten=kieu.get(n,ten) if s=='latin' else ten; g[ten].draw(TransformPen(q.getPen(glyphSet=g),(k*t['sx'],0,0,-k,x,y))); q.simplify(fix_winding=True)
         if t['sw']: r=pathops.Path(q); r.stroke(t['sw'],pathops.LineCap.ROUND_CAP,pathops.LineJoin.ROUND_JOIN,4); r.convertConicsToQuads(.02); q=pathops.op(q,r,pathops.PathOp.UNION)
         A=pathops.op(A,q,pathops.PathOp.UNION)
     Q.append(A)
