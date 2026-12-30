@@ -1,4 +1,5 @@
 """Doi file PDF phang (da chay lam-pdf-gon-cho-corel.py) tu RGB sang CMYK.  python sang-cmyk.py vao.pdf ra.pdf [xem.jpg]
+THEO_ANH=1: dung khi anh nam lien tren nen phang, de quanh anh khong hien mang mo.
 Bang mau: FOGRA39L Coated, lay tu goi Ubuntu colord-data (apt-get download colord-data; dpkg -x), dat duong dan vao bien ICC."""
 import sys,re,io,os,itertools,numpy as np,pymupdf
 from PIL import Image,ImageCms
@@ -11,6 +12,7 @@ def lab(m,t,v): a=np.array(ImageCms.applyTransform(Image.fromarray(np.array(v,np
 def mau(c):   # cong thuc muc gan mau goc nhat, uu tien muc den thay cho xanh/do cho chu net
     if min(c)>.995: return (0,0,0,0),0
     if max(c)<.02: return (0,0,0,100),0
+    if os.environ.get('THEO_ANH'): return tuple(round(v/2.55,1) for v in ImageCms.applyTransform(Image.new('RGB',(1,1),tuple(round(v*255) for v in c)),di).getpixel((0,0))),0   # nen phang cung cong thuc muc voi anh
     g=[round(v*255) for v in c]; dich=lab('RGB',r2l,g)[0]; x=np.array(ImageCms.applyTransform(Image.new('RGB',(1,1),tuple(g)),di).getpixel((0,0)))/2.55; tot=None
     for buoc in (12,6,3,1):
         X=[x+np.array(d)*buoc for d in itertools.product((-2,-1,0,1,2),repeat=4)] if tot is None or 1 else []
@@ -23,7 +25,7 @@ def doi(vao,ra,xem=None):
     d=pymupdf.open(vao); nho={}
     def ch(m):
         c=tuple(float(v) for v in m.group(1,2,3))
-        if c not in nho: nho[c]=mau(c); print('#%02x%02x%02x'%tuple(round(v*255) for v in c),'-> C%d M%d Y%d K%d'%nho[c][0],'lech %.1f'%nho[c][1])
+        if c not in nho: nho[c]=mau(c); print('#%02x%02x%02x'%tuple(round(v*255) for v in c),'-> C%g M%g Y%g K%g'%nho[c][0],'lech %.1f'%nho[c][1])
         return ' '.join('%g'%(v/100) for v in nho[c][0])+(' k' if m.group(4)=='rg' else ' K')
     for p in d:
         assert not p.get_fonts(),'con phong chu'
