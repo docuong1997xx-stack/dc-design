@@ -40,3 +40,4 @@ Nguyên văn (nhắn bằng giọng nói): "Logo anh đã thiết kế trước 
 Nguyên văn (nhắn bằng giọng nói): "Rỡ cho anh ảnh có kích thước in đề can cho anh. Để chị có in đề can." (em hiểu là gửi ảnh ghi kích thước để đưa người in decal)
 - Ảnh: `thiet-ke/logo-tam-duc-in-decal.jpg`. Tròn 800 × 800 mm, phần răng đo lại 568 × 488 mm. File in: `thiet-ke/logo-tam-duc-tron-800mm.pdf`.
 - [CẦN CHỦ XÁC NHẬN] số lượng tấm, loại decal (có đèn thì dùng decal xuyên đèn).
+- 30/12: chủ nói "Không cần làm lại file tâm đức đâu em." Giữ bản cũ (RGB) trong `tai/logo-tam-duc.pdf`, không đổi sang CMYK.

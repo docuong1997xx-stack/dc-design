@@ -22,7 +22,7 @@ o=[]; Q=[]; J=json.load(open(f'{T}-chu.json'))
 for t in J:
     A=pathops.Path()
     kieu=bien_the(t['f'],t['w'],t['s']) if t['f']=='Sr' and t['s'] not in GOC else {}
-    ghepchu=bien_the(t['f'],t['w'],t['s']) if t['f'] in('Se','SeI','Sa') and 'fi' in t['s'] else None   # chu ghep fi: mot net chung
+    ghepchu=bien_the(t['f'],t['w'],t['s']) if t['f'] in('Se','SeI','Sa') and 'fi' in t['s'] and not t.get('ls') else None   # chu ghep fi: mot net chung
     for n,(ch,(x,y,_)) in enumerate(zip(t['s'],t['P'])):
         if ch==' ': continue
         if ghepchu and n and t['s'][n-1]+ch=='fi' and n not in ghepchu: continue
@@ -47,13 +47,18 @@ while i<len(J):
             b=dich(J[k]); q=pathops.Path(); Q[k].draw(TransformPen(q.getPen(),(1,0,0,1,b[0]-a[0],b[1]-a[1]))); Q[i]=pathops.op(Q[i],q,pathops.PathOp.UNION); Q[k]=pathops.Path()
         print('gop',j-i,'lop',J[i]['s'])
     i=j
-for A in Q:
+from lat import lat
+H=open(f'../{T}/xs.html').read(); g=re.search(r'id="v".*?</linearGradient>',H); DM=[(float('0'+a if a[0]=='.' else a),c) for a,c in re.findall(r'offset="([\d.]+)" stop-color="(#\w+)"',g[0])] if g else None
+for t,A in zip(J,Q):
+    if T[0]=='g' and t['m']=='url(#v)': o.append(lat(A,DM,t['bb'][0],t['bb'][1])); continue
     d=''
     for v,p in A.segments:
         f=lambda q:'%.3f %.3f'%tuple(q)
         if v=='moveTo': d+='M'+f(p[0])
         elif v=='lineTo': d+='L'+f(p[0])
         elif v=='curveTo': d+='C'+' '.join(map(f,p))
+        elif v=='qCurveTo' and p[-1] is None:   # vong kin toan diem dieu khien
+            p=p[:-1]; g_=lambda i:((p[i][0]+p[(i+1)%len(p)][0])/2,(p[i][1]+p[(i+1)%len(p)][1])/2); d+='M'+f(g_(-1)); d+=''.join('Q'+f(p[i])+' '+f(g_(i)) for i in range(len(p)))
         elif v=='qCurveTo':
             for i in range(len(p)-2): e=((p[i][0]+p[i+1][0])/2,(p[i][1]+p[i+1][1])/2); d+='Q'+f(p[i])+' '+f(e)
             d+='Q'+f(p[-2])+' '+f(p[-1])

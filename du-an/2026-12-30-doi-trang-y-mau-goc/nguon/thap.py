@@ -52,15 +52,18 @@ giot=lambda x,y,r,l,w,c=V:f'<path transform="translate({x:.1f} {y:.1f}) rotate({
 def khung(w,h,c):
     a,b=w/2,h/2; r=c*.45; return f'M{-a+c} {-b}H{a-c}Q{a-c+r*.5} {-b} {a-c+r*.6} {-b+r*.9}Q{a-c+r*.9} {-b+c*.8} {a-r*.6} {-b+c}Q{a} {-b+c*1.12} {a} {-b+c*1.5}V{b-c*1.5}Q{a} {b-c*1.12} {a-r*.6} {b-c}Q{a-c+r*.9} {b-c*.8} {a-c+r*.6} {b-r*.9}Q{a-c+r*.5} {b} {a-c} {b}H{-a+c}Q{-a+c-r*.5} {b} {-a+c-r*.6} {b-r*.9}Q{-a+c-r*.9} {b-c*.8} {-a+r*.6} {b-c}Q{-a} {b-c*1.12} {-a} {b-c*1.5}V{-b+c*1.5}Q{-a} {-b+c*1.12} {-a+r*.6} {-b+c}Q{-a+c-r*.9} {-b+c*.8} {-a+c-r*.6} {-b+r*.9}Q{-a+c-r*.5} {-b} {-a+c} {-b}Z'
 P=lambda x,y:((200+x/2.4)*Q,(y/2.4)*Q+DB)
+import sys; sys.path.insert(0,'../net4'); from lat import lat
+def cm(d,a,b,y,h): return ''.join(f'<path d="{p}" fill="{c}" fill-rule="evenodd"/>' for p,c in lat(d,[(0,a),(1,b)],y,h))
+vien=lambda x,y,w,h,r:f'M{x+r} {y}H{x+w-r}A{r} {r} 0 0 1 {x+w-r} {y+h}H{x+r}A{r} {r} 0 0 1 {x+r} {y}Z'
 cx,cy=P(630,330); r1,r2=P(201,168),P(1064,104)
 o+='<g filter="url(#b)">'+''.join(f'<path d="M{x:.1f} -5V{y:.1f}" stroke="#8A4F16" stroke-width="7.5"/><path d="M{x:.1f} -5V{y:.1f}" stroke="#D08F3C" stroke-width="3"/>' for x,y in(r1,r2))
-o+=f'<g transform="translate({cx:.1f} {cy:.1f}) rotate(-3.7)"><path d="{khung(482,176,40)}" fill="url(#k)"/><path d="{khung(466,160,37)}" fill="url(#g)"/><path d="{khung(455,149,35)}" fill="none" stroke="#CDB15F" stroke-width="1.3"/></g>'
+o+=f'<g transform="translate({cx:.1f} {cy:.1f}) rotate(-3.7)">{cm(khung(482,176,40),'#FBE9AE','#D9AC55',-88,176)}{cm(khung(466,160,37),'#083F20','#053218',-80,160)}<path d="{khung(455,149,35)}" fill="none" stroke="#CDB15F" stroke-width="1.3"/></g>'
 o+=''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="#06341C" stroke="#C98A38" stroke-width="4.6"/>' for x,y in(r1,r2))
-px,py=P(636,566); o+=f'<g transform="translate({px:.1f} {py:.1f}) rotate(-2.6)"><rect x="-168" y="-23.5" width="336" height="47" rx="23.5" fill="url(#k)"/><rect x="-164" y="-19.5" width="328" height="39" rx="19.5" fill="none" stroke="#B98A3C" stroke-width="1"/></g>'
+px,py=P(636,566); o+=f'<g transform="translate({px:.1f} {py:.1f}) rotate(-2.6)">{cm(vien(-168,-23.5,336,47,23.5),'#FBE9AE','#D9AC55',-23.5,47)}<rect x="-164" y="-19.5" width="328" height="39" rx="19.5" fill="none" stroke="#B98A3C" stroke-width="1"/></g>'
 Bg=(222,52,708,206); kk,vv=tach(khoi(lop(*Bg,lambda B,G,R:G>125,.8),30),Bg)
 for m,a,b in((kk,310,630),): m[:,:(a-Bg[0])*Z]=0; m[:,(b-Bg[0])*Z:]=0
 vv[:,(300-Bg[0])*Z:(632-Bg[0])*Z]=0; vv[:,:(243-Bg[0])*Z]=0; vv[:,(690-Bg[0])*Z:]=0; vv[:(95-Bg[1])*Z]=0
-o+=f'<path d="{do(kk,Bg[0],Bg[1],DB,(564,110,585,128,-2.5,-4.5),.6)}" fill="#FFF1D2"/><path d="{do(vv,Bg[0],Bg[1],DB,None,.6)}" fill="{V}"/>'
+o+=f'<path d="{do(kk,Bg[0],Bg[1],DB,(564,110,585,128,-1,-2.2),.6)}" fill="#FFF1D2"/><path d="{do(vv,Bg[0],Bg[1],DB,None,.6)}" fill="{V}"/>'
 pi=khoi(lop(296,205,628,262,lambda B,G,R:(R<120),.7,((296,205,322,262),(606,205,628,262))),20); n,l,s,_=cv2.connectedComponentsWithStats(pi)
 for i in range(1,n):   # bo nen ngoai vien thuoc
     if s[i,0]==0 or s[i,1]==0 or s[i,0]+s[i,2]>=pi.shape[1] or s[i,1]+s[i,3]>=pi.shape[0]: pi[l==i]=0
