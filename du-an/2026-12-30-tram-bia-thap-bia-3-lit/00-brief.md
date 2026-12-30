@@ -13,3 +13,4 @@
 - Soát lại 30/12: bóng đổ số "3" bị sọc trong file đầu tiên, đã sửa thành khối đặc. Bản đúng là bản trong `tai/` sau lần sửa này.
 - 30/12 lần 2: file đầu còn lấy nhầm kiểu chữ "p", "h", đã sửa cho khớp ảnh mẫu. Chủ yêu cầu tiếp: "Chỉnh cái phông chữ một tháp 3 lít thì hơi ít, cho anh." (chờ duyệt phông mới)
 - Phông mới (BẢN DUYỆT): chữ Mali 700, số Playpen Sans 800, nghiêng theo mẫu gốc của khách. Bản vẽ `nguon/ve2.py`. Chưa chốt nên `tai/thap-bia-3-lit.pdf` vẫn là phông cũ.
+- Chủ nói "Tạo 4 file PDF vector cho anh." sau khi xem phông mới: `tai/thap-bia-3-lit.pdf` đã là phông mới, đã qua nhân viên sửa lỗi file.

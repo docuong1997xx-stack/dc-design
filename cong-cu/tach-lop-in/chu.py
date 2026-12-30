@@ -3,7 +3,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont as iv
 from fontTools.pens.transformPen import TransformPen
 T=sys.argv[1]; V='../dt79/node_modules/@fontsource-variable/'; F_='../thap/node_modules/@fontsource/'
-D={'Se':(V+'noto-serif/files/noto-serif-%s-wght-normal.woff2',1),'SeI':(V+'noto-serif/files/noto-serif-%s-wght-italic.woff2',1),'Sa':(V+'noto-sans/files/noto-sans-%s-wght-normal.woff2',1),'Sr':(F_+'sriracha/files/sriracha-%s-400-normal.woff2',0),'Ba':(F_+'baloo-2/files/baloo-2-%s-800-normal.woff2',0)}
+D={'Se':(V+'noto-serif/files/noto-serif-%s-wght-normal.woff2',1),'SeI':(V+'noto-serif/files/noto-serif-%s-wght-italic.woff2',1),'Sa':(V+'noto-sans/files/noto-sans-%s-wght-normal.woff2',1),'Sr':(F_+'sriracha/files/sriracha-%s-400-normal.woff2',0),'Ma':(F_+'mali/files/mali-%s-700-normal.woff2',0),'Pp':(F_+'playpen-sans/files/playpen-sans-%s-800-normal.woff2',0),'Ba':(F_+'baloo-2/files/baloo-2-%s-800-normal.woff2',0)}
 C={}
 def phong(f,w,s):
     k=(f,w,s)
@@ -22,13 +22,15 @@ o=[]; Q=[]; J=json.load(open(f'{T}-chu.json'))
 for t in J:
     A=pathops.Path()
     kieu=bien_the(t['f'],t['w'],t['s']) if t['f']=='Sr' and t['s'] not in GOC else {}
+    ghepchu=bien_the(t['f'],t['w'],t['s']) if t['f'] in('Se','SeI','Sa') and 'fi' in t['s'] else None   # chu ghep fi: mot net chung
     for n,(ch,(x,y,_)) in enumerate(zip(t['s'],t['P'])):
         if ch==' ': continue
+        if ghepchu and n and t['s'][n-1]+ch=='fi' and n not in ghepchu: continue
         for s in('latin','vietnamese'):
             g,c,u=phong(t['f'],t['w'],s)
             if ord(ch) in c: break
         else: raise SystemExit('thieu '+ch)
-        k=t['z']/u; q=pathops.Path(); ten=c[ord(ch)]; ten=kieu.get(n,ten) if s=='latin' else ten; g[ten].draw(TransformPen(q.getPen(glyphSet=g),(k*t['sx'],0,0,-k,x,y))); q.simplify(fix_winding=True)
+        k=t['z']/u; q=pathops.Path(); ten=c[ord(ch)]; ten=kieu.get(n,ten) if s=='latin' else ten; ten=ghepchu[n] if ghepchu and t['s'][n:n+2]=='fi' and n+1 not in ghepchu else ten; g[ten].draw(TransformPen(q.getPen(glyphSet=g),(k*t['sx'],0,0,-k,x,y))); q.simplify(fix_winding=True)
         if t['sw']: r=pathops.Path(q); r.stroke(t['sw'],pathops.LineCap.ROUND_CAP,pathops.LineJoin.ROUND_JOIN,4); r.convertConicsToQuads(.02); q=pathops.op(q,r,pathops.PathOp.UNION)
         A=pathops.op(A,q,pathops.PathOp.UNION)
     Q.append(A)

@@ -38,8 +38,8 @@ def tu(x0,x1,y,s,t,mau,w,day,bong,ph='Ma'):   # cum chu nam vua tu x0 toi x1, ch
     a,b=rong(t,ph); k=(x1-x0)/((b-a)*s*.99); yy=y-(x0-640)*.1405; n=8
     A=f'x="{-a*s:.2f}" y="0" font-size="{s}" font-family="{ph}" stroke-linejoin="round" stroke-linecap="round"'
     r=f'<g transform="translate({x0} {yy:.1f}) rotate(-8) skewX(-17)">'
-    def lop(m,W,dx,dy): return f'<g transform="translate({dx:.2f} {dy:.2f}) scale({k:.4f} 1)"><text {A} fill="{m}" stroke="{m}" stroke-width="{W}">{t}</text></g>'
-    return r+''.join(lop(day,w,bong[0]*q/n,bong[1]*q/n) for q in range(n,0,-1))+lop(mau,w,0,0)+'</g>'
+    lop=lambda m,W,dx,dy: f'<text {A} fill="{m}" stroke="{m}" stroke-width="{W}"'+(f' transform="translate({dx/k:.4f} {dy:.4f})"' if dx or dy else '')+f'>{t}</text>'
+    return r+f'<g transform="scale({k:.4f} 1)">'+''.join(lop(day,w,bong[0]*q/n,bong[1]*q/n) for q in range(n,0,-1))+lop(mau,w,0,0)+'</g></g>'
 D1='#B9A46C'
 o+=tu(420,484,668,184,'1',K,9,D1,(3,5),'Pp')+tu(520,852,668,164,'Tháp',K,10,D1,(3,5))
 o+=tu(402,518,862,204,'3',K,10,D1,(3,5),'Pp')+tu(546,686,856,150,'Lít',K,9,D1,(3,5))+tu(720,862,856,140,'thì',K,9,D1,(3,5))
