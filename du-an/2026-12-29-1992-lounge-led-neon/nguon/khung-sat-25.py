@@ -15,7 +15,7 @@ def do(x1,y1,x2,y2,q,f=38):   # duong kich thuoc, chu nam giua
     mx,my=(x1+x2)/2,(y1+y2)/2; w=len(q)*f*.6+16; g=math.degrees(math.atan2(uy,ux)); g=g-180 if g>=89 else g
     o.append(f'<g transform="translate({mx:.1f} {my:.1f}) rotate({g:.2f})"><rect x="{-w/2}" y="{-f*.65}" width="{w}" height="{f*1.3}" fill="#fff"/><text y="{f*.35}" font-size="{f}" text-anchor="middle" style="fill:{D}">{q}</text></g>')
 hop=lambda x,y,w,h,m='#cfd6dc':o.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{m}" stroke="#111" stroke-width="3"/>')
-t(60,86,'KHUNG CHÂN CHỮ A · SẮT VUÔNG 25 · BẢNG NEON 1992 LOUNGE 800 × 1250',50,'#111','start'); t(2640,86,'BẢN DUYỆT',42,D,'end')
+t(60,86,'KHUNG CHÂN CHỮ A · SẮT VUÔNG 25 · BẢNG NEON 1992 LOUNGE 800 × 1250',50,'#111','start'); t(2640,86,'CHỦ DUYỆT 30/12',42,D,'end')
 t(60,142,'Đơn vị mm. Làm 2 khung giống hệt nhau, nối bản lề ở trên.',36,'#444','start')
 # 1. nhin thang
 k=.81; x0,y0=300,330; Y=lambda v:y0+v*k; Z=lambda v:x0+v*k
@@ -68,7 +68,7 @@ for i,(n,d) in enumerate(((4,L),(6,NG))):
     x=190+n*(d+MACH)*kk; o.append(f'<rect x="{x:.1f}" y="{yy}" width="{du*kk:.1f}" height="60" fill="#fff" stroke="#999" stroke-width="2" stroke-dasharray="8 6"/>'); t(x+du*kk/2,yy+40,f'dư {du}' if du*kk>110 else f'{du}',28 if du*kk>110 else 22,'#777')
 bx=1840; t(bx,y-62,'SỐ LƯỢNG CHO 1 BẢNG',38,'#111','start')
 for i,(a,b) in enumerate((('4 cây',f'{L} (cây đứng)'),('6 cây',f'{NG} (cây ngang)'),('2 cái','bản lề, cách mép 100'),('2 sợi',f'xích {XICH:.0f}, hai bên hông'),('4 cái','nút cao su bịt chân'))): t(bx,y-14+i*42,a,34,D,'start'); t(bx+115,y-14+i*42,b,34,'#111','start')
-t(60,1912,f'Theo chủ: bảng 800 × 1250, hở chân {CH}, sắt vuông 25. Em đề xuất, chờ duyệt: xòe chân {XOE}, sắt dày 1,2 ly, kiểu gấp chữ A.',33,D,'start')
+t(60,1912,'Chủ duyệt: bảng 800 × 1250, hở chân 200, xòe chân 600, sắt vuông 25. Sắt dày 1,2 ly là em đề xuất.',33,D,'start')
 F='/tmp/claude-0/s/706593541384/scratchpad/logotd/node_modules/@fontsource/be-vietnam-pro'
 open(sys.argv[1],'w').write(f'<meta charset=utf8><style>@import url("{F}/700.css");body{{margin:0}}svg{{display:block}}text{{font-family:"Be Vietnam Pro";font-weight:700}}</style><svg xmlns="http://www.w3.org/2000/svg" width="2700" height="1940" fill="none"><rect width="2700" height="1940" fill="#fff"/>{"".join(o)}</svg>')
 print('goc',GOC,'cao',CAO,'xich',XICH,'lot long',HO,'tong sat',4*L+6*NG)
