@@ -40,3 +40,8 @@ Chủ gửi ảnh bảng chữ A 1992 Lounge bố cục mới, nói: "Thiết k�
 - Hai ly đưa lên giữa, HOUR một nét, ly cocktail xanh, ly vang trắng và đỏ, thêm nét cong dưới HOUR. Giữ khổ đã chốt 800 × 1250 mm.
 - Em đề xuất: HOUR ống 12 mm, BUY 1 GET 1 ống 8 mm, còn lại 6 mm; phần nước trong ly dán màu xanh, đỏ. [CẦN CHỦ XÁC NHẬN]
 - Vẽ bằng `nguon/ve2.py`. Chưa lên file vector, chờ chủ chốt. `tai/bien-1992-lounge.pdf` là mẫu CŨ.
+
+## Khung chân sắt vuông 25 (BẢN DUYỆT, 30/12)
+Nguyên văn (nhắn bằng giọng nói): "Làm cái bản vẽ gia công sắt vuông 25 để của bản hiệu bản hiệu LED neon cho anh nè." (em hiểu "để" = đế, chân đứng chữ A như ảnh chủ gửi)
+- 2 khung giống nhau 800 × 1370, nối bản lề, xòe chân 600, cao đứng 1347. Sắt: 4 cây 1370, 6 cây 750, hết 2 cây 6 mét.
+- Em đề xuất, [CẦN CHỦ XÁC NHẬN]: chân thừa 120, xòe 600, sắt dày 1,2 ly, kiểu gấp. Vẽ bằng `nguon/khung-sat-25.py`.
