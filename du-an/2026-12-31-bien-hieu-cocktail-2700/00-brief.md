@@ -49,3 +49,11 @@ Chủ gửi tờ ghi tay: trên "1992 LOUNGE" (khung sắt), dưới nền alu "
 - Giữ dáng cong (đuôi uốn trái) như bản trước, thêm dải dưới WINE · COCKTAILS · WINE · COCKTAILS.
 - File: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg (nguon/ve-cong.py).
 - Chưa chốt hẳn, chờ chủ duyệt dáng + chữ. Chưa lên file in.
+
+## Chốt dáng (31/12) + 3D từ dưới
+- Lấy "biển trên" (tấm thẳng ngang): trên 1992 LOUNGE (có ly cocktail), dưới WINE · COCKTAILS · WINE · COCKTAILS.
+- Bẻ cong vô BÊN TRÁI ngay chỗ 1992, cong vô 1,4m. Khung sắt cong theo, nền alu, chữ nổi vàng.
+- Chủ xác nhận độ cong đúng như tờ ghi tay.
+- File dáng/khổ: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg (nguon/ve-cong.py).
+- Góc nhìn 3D từ dưới lên: thiet-ke/bien-1992-lounge-3D-tu-duoi.jpg (nguon/ve-cong.py clean + cong/scene.html).
+- BẢN DUYỆT. Chưa chốt, chưa lên file in.

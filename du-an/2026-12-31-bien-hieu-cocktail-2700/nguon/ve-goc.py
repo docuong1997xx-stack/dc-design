@@ -11,8 +11,8 @@ def bottle(bx,by,bw,bh):
     o.append(f'<path d="M{bx-bw*0.28} {by-bh*0.5} h{bw*0.56} v{bh*0.12} q0 {bh*0.07} {bw*0.22} {bh*0.14} q{bw*0.22} {bh*0.07} {bw*0.22} {bh*0.2} V{by+bh*0.5} h{-bw*1.84} V{by-bh*0.07} q0 {-bh*0.13} {bw*0.22} {-bh*0.2} q{bw*0.22} {-bh*0.07} {bw*0.22} {-bh*0.14} Z" fill="none" stroke="{GOLD}" stroke-width="5" stroke-linejoin="round" filter="url(#g)"/>')
     o.append(f'<rect x="{bx-bw*0.58}" y="{by+bh*0.08}" width="{bw*1.16}" height="{bh*0.3}" rx="3" fill="{GOLD}" opacity="0.85" filter="url(#g)"/>')
 # ====== 1. MAT CHINH (thang) ======
-tx(120,120,'MẶT CHÍNH (tấm thẳng)',46,INK,'start',700,gl=False)
-X,Y,W,H=120,170,2000,470
+tx(120,110,'MẶT CHÍNH (tấm thẳng)',46,INK,'start',700,gl=False)
+X,Y,W,H=120,210,2000,470
 # khung sat tren
 for yy in (Y-56,Y-34): o.append(f'<path d="M{X} {yy} H{X+W}" stroke="{STEEL}" stroke-width="14" stroke-linecap="round"/>')
 for xx in range(X+120,X+W,300): o.append(f'<line x1="{xx}" y1="{Y-50}" x2="{xx}" y2="{Y}" stroke="{STEEL2}" stroke-width="9"/>')
