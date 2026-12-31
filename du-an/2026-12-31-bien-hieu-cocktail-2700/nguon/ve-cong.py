@@ -22,7 +22,7 @@ o.append(f'<rect x="{bx-bw*0.58}" y="{by+bh*0.08}" width="{bw*1.16}" height="{bh
 t(1210,560,'1992',360,GOLD,'start',sp=2)
 t(2080,470,'LOUNGE',150,GOLD,'start',sp=2)
 o.append(f'<line x1="2080" y1="515" x2="2700" y2="515" stroke="{GOLD2}" stroke-width="3" opacity="0.8"/>')
-t(1900,700,'WINE  ·  COCKTAILS',118,GOLD,'middle',wt=700,sp=6)
+t(1800,700,'WINE · COCKTAILS · WINE · COCKTAILS',92,GOLD,'middle',wt=700,sp=2)
 o.append(f'<text x="{Wd/2}" y="{Hd-34}" font-size="30" text-anchor="middle" style="fill:#3c3f44;font-family:Be Vietnam Pro;font-weight:700">Biển 1992 LOUNGE cong theo mái (đuôi uốn trái) · nền alu · khung sắt cong trên · chữ nổi vàng · bản duyệt</text>')
 F='/tmp/claude-0/s/706593541384/scratchpad/logotd/node_modules/@fontsource/be-vietnam-pro'
 open(sys.argv[1],'w').write(f'<meta charset=utf8><style>@import url("{F}/400.css");@import url("{F}/600.css");@import url("{F}/700.css");@import url("{F}/800.css");body{{margin:0}}</style><svg xmlns="http://www.w3.org/2000/svg" width="{Wd}" height="{Hd}" viewBox="0 0 {Wd} {Hd}">{"".join(o)}</svg>')

@@ -43,3 +43,9 @@ Chủ: "Em sai rồi. Thấy biển ngang dưới chai 1992 không? ... vòng cu
 - Nội dung giữ: 1992 LOUNGE / WINE · COCKTAILS, chữ nổi vàng (chỗ sai là dáng, không phải nội dung).
 - Không cần ghép 3D. Bản vẽ cong: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg (nguon/ve-cong.py).
 - [CHỜ CHỦ] xác nhận nội dung (LOUNGE hay WINE STORE), độ cong, kích thước. Chưa chốt.
+
+## Chốt dáng cong + nội dung 2 dải (31/12)
+Chủ gửi tờ ghi tay: trên "1992 LOUNGE" (khung sắt), dưới nền alu "WINE · COCKTAILS · WINE · COCKTAILS" (lặp lại). Và "giữ độ cong bản vừa gửi".
+- Giữ dáng cong (đuôi uốn trái) như bản trước, thêm dải dưới WINE · COCKTAILS · WINE · COCKTAILS.
+- File: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg (nguon/ve-cong.py).
+- Chưa chốt hẳn, chờ chủ duyệt dáng + chữ. Chưa lên file in.
