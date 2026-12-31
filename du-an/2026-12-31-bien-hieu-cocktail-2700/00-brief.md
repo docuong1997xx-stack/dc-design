@@ -29,3 +29,10 @@ Chủ gửi ảnh mặt tiền thật và nói (giọng): "Biển hiệu khác, 
 - Mẫu phẳng: `thiet-ke/bien-cocktail-2700-BAN-DUYET.jpg` (tên thư mục cũ, vẫn giữ).
 - CHỜ: chủ gửi ảnh chỗ lắp để em ghép mẫu lên, dựng 3D tại chỗ.
 - [CẦN CHỦ CHO] chiều cao (đang 900). Chưa chốt, chưa lên file.
+
+## Sửa: nội dung là 1992 LOUNGE / Wine · Cocktails, style chữ nổi (31/12)
+Chủ gửi lại ảnh overlay "1992 LOUNGE / Wine · Cocktails" và nói: "Nội dung như này:".
+- NỘI DUNG đúng: logo chai + 1992 LOUNGE / WINE · COCKTAILS. Bỏ "wine liquor cigars tobacco" và địa chỉ/SĐT.
+- STYLE: chữ nổi vàng trên nền đậm (như biển 1992 WINE STORE chủ chỉ làm mẫu).
+- Mẫu phẳng: thiet-ke/bien-cocktail-2700-BAN-DUYET.jpg. Ghép 3D: thiet-ke/bien-wine-store-3D-tai-cho.jpg (đặt trên mặt tiền tòa nhà góc chủ gửi).
+- [CẦN CHỦ CHO] chiều cao (đang 900); vị trí lắp (đang để mặt phải, trên chỗ biển cũ, trước biển hàng xóm). Chưa chốt.
