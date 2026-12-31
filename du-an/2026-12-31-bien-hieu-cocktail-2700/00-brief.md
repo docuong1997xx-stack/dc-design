@@ -36,3 +36,10 @@ Chủ gửi lại ảnh overlay "1992 LOUNGE / Wine · Cocktails" và nói: "N�
 - STYLE: chữ nổi vàng trên nền đậm (như biển 1992 WINE STORE chủ chỉ làm mẫu).
 - Mẫu phẳng: thiet-ke/bien-cocktail-2700-BAN-DUYET.jpg. Ghép 3D: thiet-ke/bien-wine-store-3D-tai-cho.jpg (đặt trên mặt tiền tòa nhà góc chủ gửi).
 - [CẦN CHỦ CHO] chiều cao (đang 900); vị trí lắp (đang để mặt phải, trên chỗ biển cũ, trước biển hàng xóm). Chưa chốt.
+
+## Sửa quan trọng: biển CONG theo mái, không phải tấm vuông bo góc (31/12)
+Chủ: "Em sai rồi. Thấy biển ngang dưới chai 1992 không? ... vòng cung của cái mái màu đỏ đỏ. Ở dưới là biển hiệu cong nền alu, cong theo cái mái cong đó. Ở trên là khung sắt cong theo." / "Thôi em lên ảnh cái bản cong cho anh được rồi. Không cần lên 3D đâu."
+- Hình dáng: biển CONG theo vòng cung của mái gỗ (đỏ), phần đuôi phải uốn xuống. Nền ALU cong. Phía TRÊN có KHUNG SẮT cong theo (đỡ biển). Gắn ngay dưới cái chai 1992.
+- Nội dung giữ: 1992 LOUNGE / WINE · COCKTAILS, chữ nổi vàng (chỗ sai là dáng, không phải nội dung).
+- Không cần ghép 3D. Bản vẽ cong: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg (nguon/ve-cong.py).
+- [CHỜ CHỦ] xác nhận nội dung (LOUNGE hay WINE STORE), độ cong, kích thước. Chưa chốt.
