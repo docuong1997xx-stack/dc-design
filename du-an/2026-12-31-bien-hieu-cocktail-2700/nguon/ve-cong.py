@@ -5,7 +5,7 @@ CLEAN = len(sys.argv)>2 and sys.argv[2]=='clean'
 GOLD='#F3C537'; GOLD2='#E8B21E'; ALU='#1c1c1f'; STEEL='#9a9ea6'; STEEL2='#6d7178'; WALL='#b9bcc1'; INK='#3a3d44'
 Wd,Hd=2680,1600; TH=476
 # tim tuong: ngang 270cm (phai), cong len 140cm (trai)
-C="M2412,1120 H900 A150 150 0 0 1 750,970 V186"
+C="M2412,1120 H900 A150 150 0 0 1 750,970 V130"
 o=['<defs><filter id="g" x="-14%" y="-14%" width="128%" height="128%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>']
 if not CLEAN: o.append(f'<rect width="{Wd}" height="{Hd}" fill="{WALL}"/>')
 # bong
@@ -39,11 +39,11 @@ if not CLEAN:
     o.append(f'<line x1="900" y1="1452" x2="2412" y2="1452" stroke="{INK}" stroke-width="3"/>')
     for xx in (900,2412): o.append(f'<line x1="{xx}" y1="1438" x2="{xx}" y2="1466" stroke="{INK}" stroke-width="3"/>')
     T(1656,1500,'270 cm',44,INK,'middle',800,gl=False)
-    o.append(f'<line x1="470" y1="970" x2="470" y2="186" stroke="{INK}" stroke-width="3"/>')
-    for yy in (186,970): o.append(f'<line x1="456" y1="{yy}" x2="484" y2="{yy}" stroke="{INK}" stroke-width="3"/>')
-    T(430,578,'140 cm',44,INK,'middle',800,gl=False,rot=-90)
-    o.append(f'<text x="{Wd/2}" y="{Hd-22}" font-size="28" text-anchor="middle" style="fill:#555;font-family:Be Vietnam Pro;font-weight:700">1992 LOUNGE · ngang 270cm, bẻ cong lên trái 140cm · nền alu · khung sắt cong theo · chữ nổi vàng · bản duyệt</text>')
-VB = '480 150 1960 1260' if CLEAN else f'0 0 {Wd} {Hd}'
-VW,VH = (1960,1260) if CLEAN else (Wd,Hd)
+    o.append(f'<line x1="470" y1="970" x2="470" y2="130" stroke="{INK}" stroke-width="3"/>')
+    for yy in (130,970): o.append(f'<line x1="456" y1="{yy}" x2="484" y2="{yy}" stroke="{INK}" stroke-width="3"/>')
+    T(430,550,'150 cm',44,INK,'middle',800,gl=False,rot=-90)
+    o.append(f'<text x="{Wd/2}" y="{Hd-22}" font-size="28" text-anchor="middle" style="fill:#555;font-family:Be Vietnam Pro;font-weight:700">1992 LOUNGE · ngang 270cm, cạnh đứng (khung) cao 150cm · nền alu · khung sắt cong theo · chữ nổi vàng · bản duyệt</text>')
+VB = '480 95 1960 1330' if CLEAN else f'0 0 {Wd} {Hd}'
+VW,VH = (1960,1330) if CLEAN else (Wd,Hd)
 F='/tmp/claude-0/s/706593541384/scratchpad/logotd/node_modules/@fontsource/be-vietnam-pro'
 open(sys.argv[1],'w').write(f'<meta charset=utf8><style>@import url("{F}/400.css");@import url("{F}/700.css");@import url("{F}/800.css");body{{margin:0}}</style><svg xmlns="http://www.w3.org/2000/svg" width="{VW}" height="{VH}" viewBox="{VB}">{"".join(o)}</svg>')
