@@ -19,3 +19,13 @@ Chủ gửi ảnh mặt tiền quán, ghi chữ: "1992 LOUGE" (hiểu là 1992 L
 - Tông màu lấy theo bảng neon 1992 LOUNGE đã làm: nền đen, 1992 vàng kem, LOUNGE vàng có gạch hai bên, chữ phụ hồng, ly cocktail xanh + ly vang đỏ, viền vàng.
 - Đã cập nhật mẫu `thiet-ke/bien-cocktail-2700-BAN-DUYET.jpg`.
 - [CẦN CHỦ CHO] chiều cao (đang để 900), chất liệu (alu/mica/hộp đèn có đèn), 1 hay 2 mặt. Chưa chốt, chưa lên file.
+
+## Sửa: đúng là 1992 WINE STORE, chữ nổi (31/12)
+Chủ gửi ảnh mặt tiền thật và nói (giọng): "Biển hiệu khác, không phải cái đó." / "Chữ nổi á." / "Để anh đưa lên chỗ lắp luôn cho em, lên 3D."
+- Biển làm theo mặt tiền 1992 WINE STORE, KHÔNG phải mẫu cocktail/lounge. Bỏ ly cocktail.
+- Nội dung: logo chai + 1992 WINE STORE / WINE · LIQUOR · CIGARS · TOBACCO / Lô SS19 S01, Khu tổ hợp du lịch Sonasea, Đặc khu Phú Quốc / ☎ 086 679 2292.
+- Chất liệu: CHỮ NỔI (chữ nổi sáng, vàng trên nền đậm).
+- Địa chỉ và số điện thoại đọc từ ảnh — [CẦN CHỦ XÁC NHẬN]: 086 679 2292.
+- Mẫu phẳng: `thiet-ke/bien-cocktail-2700-BAN-DUYET.jpg` (tên thư mục cũ, vẫn giữ).
+- CHỜ: chủ gửi ảnh chỗ lắp để em ghép mẫu lên, dựng 3D tại chỗ.
+- [CẦN CHỦ CHO] chiều cao (đang 900). Chưa chốt, chưa lên file.
