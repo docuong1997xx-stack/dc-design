@@ -1,40 +1,49 @@
-"""Bien 1992 LOUNGE: tam thang ngang, ngay cho 1992 (ben trai) be cong vo 1,4m. BAN DUYET."""
+"""Bien 1992 LOUNGE. Dang chu L cong mem: ngang 270cm + ben trai cong len 140cm (theo to ghi tay 31/12).
+   python ve-cong.py ra.(html|svg) [clean]"""
 import sys
 CLEAN = len(sys.argv)>2 and sys.argv[2]=='clean'
 GOLD='#F3C537'; GOLD2='#E8B21E'; ALU='#1c1c1f'; STEEL='#9a9ea6'; STEEL2='#6d7178'; WALL='#b9bcc1'; INK='#3a3d44'
-Wd,Hd=3340,1520; TH=560
-o=['<defs><filter id="g" x="-18%" y="-18%" width="136%" height="136%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>']
+Wd,Hd=2680,1600; TH=476
+# tim tuong: ngang 270cm (phai), cong len 140cm (trai)
+C="M2412,1120 H900 A150 150 0 0 1 750,970 V186"
+o=['<defs><filter id="g" x="-14%" y="-14%" width="128%" height="128%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>']
 if not CLEAN: o.append(f'<rect width="{Wd}" height="{Hd}" fill="{WALL}"/>')
-C="M3170,430 H1240 Q770,430 640,1140"
-Fr1="M3170,120 H1230 Q750,120 600,880"
-Fr2="M3170,176 H1235 Q760,176 625,905"
-# bong + than bien
-o.append(f'<path d="{C}" fill="none" stroke="#000" stroke-width="{TH+20}" opacity="0.18" transform="translate(16,22)"/>')
+# bong
+o.append(f'<path d="{C}" fill="none" stroke="#000" stroke-width="{TH+70}" opacity="0.16" transform="translate(16,20)"/>')
+# khung sat bao quanh
+o.append(f'<path d="{C}" fill="none" stroke="{STEEL}" stroke-width="{TH+64}"/>')
+o.append(f'<path d="{C}" fill="none" stroke="{STEEL2}" stroke-width="{TH+64}" stroke-dasharray="2 148" opacity="0.5"/>')
+# vien vang + mat alu
 o.append(f'<path d="{C}" fill="none" stroke="{GOLD2}" stroke-width="{TH+14}"/>')
 o.append(f'<path d="{C}" fill="none" stroke="{ALU}" stroke-width="{TH}"/>')
-# khung sat cong theo (tren)
-for p in (Fr1,Fr2): o.append(f'<path d="{p}" fill="none" stroke="{STEEL}" stroke-width="15"/>')
-for xx in (3020,2620,2220,1820,1420): o.append(f'<line x1="{xx}" y1="60" x2="{xx}" y2="150" stroke="{STEEL2}" stroke-width="11"/>')
-def T(x,y,s,f,c=GOLD,a='start',wt=800,sp=0,gl=True):
-    o.append(f'<text x="{x}" y="{y}" font-size="{f}" text-anchor="{a}" style="fill:{c};font-family:Be Vietnam Pro;font-weight:{wt};letter-spacing:{sp}px;{"filter:url(#g)" if gl else ""}">{s}</text>')
-# ly cocktail ngay truoc 1992
-cx,cy,r=1420,400,150
+# gia do tren canh ngang
+rail=840
+o.append(f'<line x1="1050" y1="{rail}" x2="2360" y2="{rail}" stroke="{STEEL}" stroke-width="13" stroke-linecap="round"/>')
+for xx in (1150,1500,1850,2200): o.append(f'<line x1="{xx}" y1="{rail}" x2="{xx}" y2="882" stroke="{STEEL2}" stroke-width="10"/>')
+def T(x,y,s,f,c=GOLD,a='start',wt=800,sp=0,gl=True,rot=None):
+    tr=f' transform="rotate({rot} {x} {y})"' if rot is not None else ''
+    o.append(f'<text x="{x}" y="{y}" font-size="{f}" text-anchor="{a}"{tr} style="fill:{c};font-family:Be Vietnam Pro;font-weight:{wt};letter-spacing:{sp}px;{"filter:url(#g)" if gl else ""}">{s}</text>')
+# ly cocktail
+cx,cy,r=1065,1000,130
 o.append(f'<path d="M{cx-r} {cy-r} L{cx} {cy+r*0.15} L{cx+r} {cy-r} Z" fill="none" stroke="{GOLD}" stroke-width="12" stroke-linejoin="round" filter="url(#g)"/>')
 o.append(f'<line x1="{cx}" y1="{cy+r*0.15}" x2="{cx}" y2="{cy+r*0.95}" stroke="{GOLD}" stroke-width="12" filter="url(#g)"/>')
 o.append(f'<line x1="{cx-r*0.5}" y1="{cy+r*0.95}" x2="{cx+r*0.5}" y2="{cy+r*0.95}" stroke="{GOLD}" stroke-width="12" stroke-linecap="round" filter="url(#g)"/>')
 o.append(f'<line x1="{cx+r*0.35}" y1="{cy-r*0.72}" x2="{cx+r*0.78}" y2="{cy-r*1.05}" stroke="{GOLD}" stroke-width="9" stroke-linecap="round" filter="url(#g)"/>')
 o.append(f'<circle cx="{cx+r*0.82}" cy="{cy-r*1.08}" r="{r*0.14}" fill="{GOLD}" filter="url(#g)"/>')
-# chu
-T(1600,540,'1992',320,GOLD,'start',800,2)
-T(2470,455,'LOUNGE',140,GOLD,'start',800,6)
-T(2205,665,'WINE · COCKTAILS · WINE · COCKTAILS',92,GOLD,'middle',700,2)
-# kich thuoc cong vo 1,4m (duong goi y tren tuong)
+# chu tren canh ngang
+T(1200,1080,'1992',270,GOLD,'start',800,2)
+T(1850,1008,'LOUNGE',100,GOLD,'start',800,4)
+T(1640,1300,'WINE · COCKTAILS · WINE · COCKTAILS',76,GOLD,'middle',700,2)
+# kich thuoc
 if not CLEAN:
-    o.append(f'<path d="M1240 1300 Q900 1300 700 1180" fill="none" stroke="{INK}" stroke-width="4" stroke-dasharray="14 10"/>')
-    o.append(f'<text x="980" y="1360" font-size="46" text-anchor="middle" style="fill:{INK};font-family:Be Vietnam Pro;font-weight:800">bẻ cong vô 1,4 m</text>')
-if not CLEAN:
-    o.append(f'<text x="{Wd/2}" y="{Hd-24}" font-size="30" text-anchor="middle" style="fill:#555;font-family:Be Vietnam Pro;font-weight:700">1992 LOUNGE · biển ngang, bẻ cong vô bên trái chỗ 1992 (1,4m) · nền alu · khung sắt cong theo · chữ nổi vàng · bản duyệt</text>')
-VB = '300 40 2960 1200' if CLEAN else f'0 0 {Wd} {Hd}'
-VW,VH = (2960,1200) if CLEAN else (Wd,Hd)
+    o.append(f'<line x1="900" y1="1452" x2="2412" y2="1452" stroke="{INK}" stroke-width="3"/>')
+    for xx in (900,2412): o.append(f'<line x1="{xx}" y1="1438" x2="{xx}" y2="1466" stroke="{INK}" stroke-width="3"/>')
+    T(1656,1500,'270 cm',44,INK,'middle',800,gl=False)
+    o.append(f'<line x1="470" y1="970" x2="470" y2="186" stroke="{INK}" stroke-width="3"/>')
+    for yy in (186,970): o.append(f'<line x1="456" y1="{yy}" x2="484" y2="{yy}" stroke="{INK}" stroke-width="3"/>')
+    T(430,578,'140 cm',44,INK,'middle',800,gl=False,rot=-90)
+    o.append(f'<text x="{Wd/2}" y="{Hd-22}" font-size="28" text-anchor="middle" style="fill:#555;font-family:Be Vietnam Pro;font-weight:700">1992 LOUNGE · ngang 270cm, bẻ cong lên trái 140cm · nền alu · khung sắt cong theo · chữ nổi vàng · bản duyệt</text>')
+VB = '480 150 1960 1260' if CLEAN else f'0 0 {Wd} {Hd}'
+VW,VH = (1960,1260) if CLEAN else (Wd,Hd)
 F='/tmp/claude-0/s/706593541384/scratchpad/logotd/node_modules/@fontsource/be-vietnam-pro'
 open(sys.argv[1],'w').write(f'<meta charset=utf8><style>@import url("{F}/400.css");@import url("{F}/700.css");@import url("{F}/800.css");body{{margin:0}}</style><svg xmlns="http://www.w3.org/2000/svg" width="{VW}" height="{VH}" viewBox="{VB}">{"".join(o)}</svg>')

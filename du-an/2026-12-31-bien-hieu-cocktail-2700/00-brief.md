@@ -57,3 +57,9 @@ Chủ gửi tờ ghi tay: trên "1992 LOUNGE" (khung sắt), dưới nền alu "
 - File dáng/khổ: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg (nguon/ve-cong.py).
 - Góc nhìn 3D từ dưới lên: thiet-ke/bien-1992-lounge-3D-tu-duoi.jpg (nguon/ve-cong.py clean + cong/scene.html).
 - BẢN DUYỆT. Chưa chốt, chưa lên file in.
+
+## Số đo chốt khuôn (31/12, chủ gửi tờ ghi tay)
+- Chữ L cong mềm: cạnh NGANG 270cm (chứa chữ), bên TRÁI cong LÊN 140cm (theo mái).
+- Trên: ly cocktail + 1992 LOUNGE. Dưới: WINE · COCKTAILS · WINE · COCKTAILS. Nền alu, khung sắt cong theo, chữ nổi vàng.
+- File: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg (có số đo), thiet-ke/bien-1992-lounge-3D-tu-duoi.jpg. Nguồn nguon/ve-cong.py.
+- BẢN DUYỆT. Chưa chốt, chưa lên file in.
