@@ -70,3 +70,9 @@ Chủ gửi tờ ghi tay: trên "1992 LOUNGE" (khung sắt), dưới nền alu "
 - File: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg. Nguồn: nguon/ve-vongcung.py.
 - Các bản chữ L trước (ve-cong.py) BỎ, không dùng.
 - BẢN DUYỆT. Chưa chốt, chưa lên file in.
+
+## Chủ vẽ chữ lên mẫu thật (video 2, 31/12) — CHỮ ĐỂ THẲNG
+- Tấm cong vòng cung theo mái, NHƯNG chữ viết NẰM NGANG (thẳng), không uốn theo vành.
+- 1992 LOUNGE (trên), WINE·COCKTAILS·WINE·COCKTAILS (dưới). Chưa thấy ly cocktail trên mẫu → tạm bỏ icon, chờ chủ.
+- File: thiet-ke/bien-1992-lounge-cong-theo-mai.jpg. Nguồn: nguon/ve-vongcung.py.
+- BẢN DUYỆT. Chưa chốt, chưa lên file in.
