@@ -11,5 +11,5 @@ Chủ dặn thêm: giữ bố cục mẫu gốc; chữ "1992 LOUNGE" nổi phía
 4. Teal + Vàng — Yeseva
 5. Hồng + Xanh ngọc — Playfair
 
-Viền LED full color (RGB) quanh nền ALU đen, chữ nổi có LED sáng. Băng 2700×500 mm. Chính tả để "LOUNGE".
+Chữ "1992 LOUNGE" nổi gắn trên 2 cây sắt ngang (trên + dưới) sơn đen. Viền LED full color (RGB) quanh nền ALU đen, chữ nổi có LED sáng. Băng 2700×500 mm. Chính tả để "LOUNGE".
 Trạng thái: BẢN DUYỆT — chờ chủ chốt 1 mẫu (màu + kiểu chữ) rồi chốt chiều cao/chất liệu/1-2 mặt để lên file.
