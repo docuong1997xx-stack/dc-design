@@ -13,3 +13,6 @@ Nguyên văn chủ: "Nội dung card visit Kelly Spa: KELLY SPA / MASSAGE TẠI 
 Nguyên văn chủ: "Gửi 5 mẫu cho anh." / "Thì ok, gửi 5 mẫu cho anh. Để anh gửi khách."
 1. Xanh ngọc, hoa sứ. 2. Hồng, hoa sen. 3. Tím, hoa lan. 4. Đen vàng, khung viền. 5. Nâu đất, đá nóng.
 Cùng nội dung, cùng khổ 90 × 54 mm, hai mặt. Chủ tự gửi khách. Chờ khách chọn mẫu.
+
+## Chốt (2/1)
+ĐÃ CHỐT mẫu 05 Nâu đất, bản R06: mặt trước logo + ảnh nến/đá + QR Zalo/Instagram + SĐT; mặt sau 6 dịch vụ có ảnh (Massage Body, Foot, Thái, Nối mi, Giác hơi, Nail). Khổ 90×54 + 3mm xén. File in CMYK (có QR thật) giao riêng chủ, KHÔNG để kho công khai.

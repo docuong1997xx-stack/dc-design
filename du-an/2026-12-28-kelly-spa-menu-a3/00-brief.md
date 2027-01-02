@@ -3,7 +3,7 @@ Chủ gửi ảnh 5 mẫu cũ làm từ ảnh chụp menu, chữ mờ. Nguyên v
 - Khổ 420 × 297 mm. Theo ảnh cũ: 2 tấm PVC in hai mặt, nội dung mặt còn lại chưa xác nhận.
 - Nội dung gõ lại từ ảnh: 16 dịch vụ, 5 mục nails, giá giữ nguyên, 4 ngôn ngữ Anh, Việt, Hàn, Nga. Điện thoại 0392 200 636. Bốn mã QR: Zalo, Instagram, WhatsApp, BANK.
 - 5 mẫu: 1 kem nâu đất, 2 xanh thiên nhiên, 3 navy vàng, 4 ruby hồng (không ảnh, chữ to nhất), 5 xanh ngọc hiện đại.
-- Trạng thái: BẢN DUYỆT, chưa chốt, chưa có file in.
+- Trạng thái: ĐÃ CHỐT mẫu 1 (Kem nâu đất) ngày 2/1. File in CMYK (ảnh + 4 QR thật) giao riêng chủ, KHÔNG để trong kho công khai. Trước khi gửi in: khách xác nhận mã Instagram, tên người nhận QR bank, và đọc lại tiếng Hàn/Nga.
 
 ## Cần xác nhận
 - Logo dựng lại từ ảnh nhỏ, cần file logo gốc trước khi in.
