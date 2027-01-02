@@ -1,0 +1,45 @@
+<meta charset=utf8>
+<style>
+@font-face{font-family:Alfa;src:url(../logotd/node_modules/@fontsource/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2)}
+@font-face{font-family:Fra;src:url(../fonts/fraunces.ttf)}
+body{margin:0}
+</style>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2600 900" width="2600" height="900">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#fbe9a6"/><stop offset="0.45" stop-color="#e9c964"/>
+ <stop offset="0.75" stop-color="#c79a33"/><stop offset="1" stop-color="#9c7320"/>
+</linearGradient>
+<radialGradient id="bg" cx="0.5" cy="0.38" r="0.9">
+ <stop offset="0" stop-color="#241d14"/><stop offset="1" stop-color="#110c07"/>
+</radialGradient>
+</defs>
+<rect width="2600" height="900" fill="url(#bg)"/>
+<rect x="24" y="24" width="2552" height="852" fill="none" stroke="#caa23f" stroke-width="5" opacity="0.5"/>
+<g id="grp">
+ <path id="bot" fill="url(#gold)" d="M196 110 L244 110 L244 146 Q244 196 236 210 Q226 230 272 298 Q292 326 292 374 L292 566 Q292 606 252 606 L188 606 Q148 606 148 566 L148 374 Q148 326 168 298 Q214 230 204 210 Q196 196 196 146 Z"/>
+ <rect id="lab" x="148" y="432" width="144" height="96" fill="#110c07" opacity="0.92"/>
+ <rect x="148" y="432" width="144" height="96" fill="none" stroke="url(#gold)" stroke-width="4"/>
+ <text id="h" x="360" y="470" font-family="Alfa" fill="url(#gold)"><tspan font-size="330">1992</tspan><tspan font-size="188" dx="55">WINE STORE</tspan></text>
+</g>
+<line id="rule" x1="300" y1="660" x2="2300" y2="660" stroke="url(#gold)" stroke-width="5"/>
+<text id="sub" x="1300" y="800" text-anchor="middle" font-family="Fra" font-size="150" fill="url(#gold)" font-weight="600" letter-spacing="8">wine &#183; liquor &#183; cigars &#183; tobacco</text>
+<script>
+window.onload=async()=>{await document.fonts.ready;await new Promise(r=>setTimeout(r,350));
+const grp=document.getElementById('grp');
+let bb=grp.getBBox();
+const avail=2120, top=150;
+const sc=Math.min(1.0, avail/bb.width);
+const tx=(2600-bb.width*sc)/2 - bb.x*sc;
+const ty=top - bb.y*sc;
+grp.setAttribute('transform',`translate(${tx.toFixed(1)},${ty.toFixed(1)}) scale(${sc.toFixed(4)})`);
+// rule + sub theo be rong thuc
+const nb=grp.getBoundingClientRect();
+// tinh lai theo toa do svg: dung bb*sc
+const left=tx+bb.x*sc, right=tx+(bb.x+bb.width)*sc, bottom=ty+(bb.y+bb.height)*sc;
+const r=document.getElementById('rule'); r.setAttribute('x1',left); r.setAttribute('x2',right); r.setAttribute('y1',bottom+40); r.setAttribute('y2',bottom+40);
+const sub=document.getElementById('sub'); sub.setAttribute('x',(left+right)/2); sub.setAttribute('y',bottom+190);
+window.__done=true;
+};
+</script>
+</svg>
