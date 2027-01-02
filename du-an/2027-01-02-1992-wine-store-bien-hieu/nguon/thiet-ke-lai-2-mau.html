@@ -1,0 +1,48 @@
+<meta charset=utf8>
+<style>
+@font-face{font-family:Alfa;src:url(../logotd/node_modules/@fontsource/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2)}
+@font-face{font-family:Pf;src:url(../fonts/playfair.ttf)}
+@font-face{font-family:Mar;src:url(../fonts/marcellus.ttf)}
+@font-face{font-family:Fra;src:url(../fonts/fraunces.ttf)}
+@font-face{font-family:Cor;src:url(../fonts/great-vibes.ttf)}
+body{margin:0}
+</style>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2600 1980" width="2600" height="1980">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#fbe9a6"/><stop offset="0.45" stop-color="#e9c964"/><stop offset="0.78" stop-color="#c79a33"/><stop offset="1" stop-color="#9c7320"/></linearGradient>
+<radialGradient id="blk" cx="0.5" cy="0.4" r="0.95"><stop offset="0" stop-color="#20190f"/><stop offset="1" stop-color="#0d0a06"/></radialGradient>
+<linearGradient id="burg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d2236"/><stop offset="1" stop-color="#3c0f1d"/></linearGradient>
+</defs>
+<rect width="2600" height="1980" fill="#000"/>
+
+<!-- ===== MAU 1: den/vang co dien ===== -->
+<g>
+<rect x="0" y="0" width="2600" height="900" fill="url(#blk)"/>
+<rect x="34" y="34" width="2532" height="832" fill="none" stroke="url(#gold)" stroke-width="4" opacity="0.6"/>
+<rect x="54" y="54" width="2492" height="792" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.4"/>
+<!-- chai + ly line -->
+<g transform="translate(1300,150)" stroke="url(#gold)" stroke-width="5" fill="none">
+ <path d="M-26 10 L-26 48 Q-26 66 -40 86 Q-54 104 -54 140 L-54 210 Q-54 226 -38 226 L-14 226 Q2 226 2 210 L2 140 Q2 104 -12 86 Q-26 66 -26 48 Z"/>
+ <path d="M34 60 L92 60 L78 150 Q76 168 63 168 L63 210 M44 210 L82 210 M78 150 L48 150 L34 60"/>
+</g>
+<text x="1300" y="520" text-anchor="middle" font-family="Pf" font-size="250" font-weight="900" fill="url(#gold)" letter-spacing="6">1992</text>
+<text x="1300" y="650" text-anchor="middle" font-family="Mar" font-size="132" fill="url(#gold)" letter-spacing="34">WINE STORE</text>
+<line x1="760" y1="712" x2="1090" y2="712" stroke="url(#gold)" stroke-width="3"/>
+<line x1="1510" y1="712" x2="1840" y2="712" stroke="url(#gold)" stroke-width="3"/>
+<text x="1300" y="792" text-anchor="middle" font-family="Fra" font-size="72" fill="url(#gold)" letter-spacing="14" font-weight="600">WINE &#183; LIQUOR &#183; CIGARS &#183; TOBACCO</text>
+<text x="70" y="120" font-family="Mar" font-size="40" fill="url(#gold)" opacity="0.8" letter-spacing="6">MẪU 1</text>
+</g>
+
+<!-- ===== MAU 2: ruou vang dam ===== -->
+<g transform="translate(0,1040)">
+<rect x="0" y="0" width="2600" height="900" fill="url(#burg)"/>
+<rect x="40" y="40" width="2520" height="820" fill="none" stroke="url(#gold)" stroke-width="5" opacity="0.85"/>
+<!-- chai vang ben trai -->
+<path transform="translate(150,150) scale(1.15)" fill="url(#gold)" d="M196 90 L244 90 L244 126 Q244 176 236 190 Q226 210 272 278 Q292 306 292 354 L292 520 Q292 560 252 560 L188 560 Q148 560 148 520 L148 354 Q148 306 168 278 Q214 210 204 190 Q196 176 196 126 Z"/>
+<text x="1430" y="400" text-anchor="middle" font-family="Fra" font-size="300" font-weight="900" fill="url(#gold)" letter-spacing="4">1992</text>
+<text x="1430" y="560" text-anchor="middle" font-family="Mar" font-size="150" fill="#f6e3c5" letter-spacing="40">WINE STORE</text>
+<text x="1430" y="690" text-anchor="middle" font-family="Fra" font-size="74" fill="#f0cf9b" letter-spacing="12" font-weight="600" font-style="italic">wine &#183; liquor &#183; cigars &#183; tobacco</text>
+<text x="70" y="120" font-family="Mar" font-size="40" fill="#f6e3c5" opacity="0.85" letter-spacing="6">MẪU 2</text>
+</g>
+</svg>
